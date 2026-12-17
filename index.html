@@ -21,7 +21,8 @@
 #round83 .roundactions button[hidden]{display:none}
 #round83 #roundNext83{background:#ffdf42;color:#261638}
 #round83 #roundRetry83,#round83 #roundHome83{background:#594572;color:white}
-</style><section id="round83" hidden><article aria-label="게임 결과"><h2 id="roundTitle83">ROUND REPORT</h2><p class="roundhint" id="roundHint83"></p><div class="roundmetrics"><div><b id="roundTime83">0:00</b><small>생존 시간</small></div><div><b id="roundScore83">0</b><small>이번 판 점수</small></div><div><b id="roundCount83">0</b><small>완성 단어</small></div></div><h3>오늘 건진 단어</h3><div class="roundwords" id="roundList83"></div><div class="roundactions"><button id="roundNext83">NEXT STAGE ▶</button><button id="roundRetry83">RETRY THIS STAGE</button><button id="roundHome83">STAGE SELECT</button></div></article></section><style>#intro .specialButton86,#guide54 .specialButton86{display:block;width:100%;margin:10px 0 12px;background:#ccf4e3;color:#39245a;border:3px solid #f8f8cc;box-shadow:3px 4px #bd5b9b;font:bold 15px/1.3 Arial,sans-serif;padding:12px 8px;text-align:center}.specialButton86 small{display:block;font:600 11px/1.4 sans-serif;margin-top:5px}#roundCount83{font-size:clamp(12px,4vw,20px)!important}</style><style>
+#round83 #roundShare83{background:#4bd4dd;color:#17132a}
+</style><section id="round83" hidden><article aria-label="게임 결과"><h2 id="roundTitle83">ROUND REPORT</h2><p class="roundhint" id="roundHint83"></p><div class="roundmetrics"><div><b id="roundTime83">0:00</b><small>생존 시간</small></div><div><b id="roundScore83">0</b><small>이번 판 점수</small></div><div><b id="roundCount83">0</b><small>완성 단어</small></div></div><h3>오늘 건진 단어</h3><div class="roundwords" id="roundList83"></div><div class="roundactions"><button id="roundNext83">NEXT STAGE ▶</button><button id="roundRetry83">RETRY THIS STAGE</button><button id="roundShare83">📋 결과 공유하기 · SHARE RESULT</button><button id="roundHome83">STAGE SELECT</button></div></article></section><style>#intro .specialButton86,#guide54 .specialButton86{display:block;width:100%;margin:10px 0 12px;background:#ccf4e3;color:#39245a;border:3px solid #f8f8cc;box-shadow:3px 4px #bd5b9b;font:bold 15px/1.3 Arial,sans-serif;padding:12px 8px;text-align:center}.specialButton86 small{display:block;font:600 11px/1.4 sans-serif;margin-top:5px}#roundCount83{font-size:clamp(12px,4vw,20px)!important}</style><style>
 /* V8.6.7 intro: close number/label spacing, legible business-English identity. */
 #intro .panel{padding:10px 8px 14px}
 #intro header{padding:9px 4px}
@@ -628,11 +629,31 @@ function showRound83(cleared,reason="time"){
  $('roundNext83').hidden=!cleared;
  $('roundNext83').textContent=special86?'NEW SPECIAL RUN':lv===18?'NEW GAME · 1-1':'NEXT STAGE ▶';$('roundRetry83').textContent=special86?'RETRY SPECIAL':'RETRY THIS STAGE';
  $('roundRetry83').hidden=cleared;
+ clearTimeout(shareTimer83);$('roundShare83').textContent=SHARE_LABEL83;
  $('round83').hidden=false;
 }
 $('roundNext83').onclick=()=>{audio(true);if(mode==='clear'){lv++;setup(false)}else if(mode==='win'){selected66=1;setup(true)}};
 $('roundRetry83').onclick=()=>{audio(true);if(special86){selected66=1;setup(true);return}score=stageBase66;hp=3;armor=0;setup(false)};
 $('roundHome83').onclick=()=>{$('round83').hidden=true;menu66()};
+// V8.6.7 result share: native share sheet on mobile, clipboard copy elsewhere.
+var SHARE_LABEL83='📋 결과 공유하기 · SHARE RESULT',shareTimer83=0;
+function roundShareText83(){
+ const cleared=mode==='clear'||mode==='win';
+ const stage=special86?'SPECIAL FANTASY LAND · LEVEL '+lv+' · '+seasons86[specialSeason86()]:'STAGE '+stageName67(lv)+' · WORLD '+(w()+1);
+ const n=roundWords83.length,preview=n?roundWords83.slice(0,6).map(a=>a[0]).join(', ')+(n>6?' …':''):'';
+ return '🐯 타이거 월드 V8.6.7 · '+stage+' '+(cleared?'ROUND CLEAR!':'ROUND OVER')+'\nSCORE '+Math.max(0,score-stageBase66).toLocaleString('en-US')+' · 오늘 건진 비즈니스 단어 '+n+'개'+(n?' ('+preview+')':'')+'\n1분 킬링타임 웹게임 👉 https://justin1700.github.io/tiger-world/';
+}
+function roundShareLabel83(text,ms){var b=$('roundShare83');if(!b)return;clearTimeout(shareTimer83);b.textContent=text;if(ms)shareTimer83=setTimeout(()=>{b.textContent=SHARE_LABEL83},ms);}
+function copyResultLegacy83(text){var t=document.createElement('textarea');t.value=text;t.setAttribute('readonly','');t.style.cssText='position:fixed;top:0;left:-9999px;opacity:0';document.body.append(t);t.select();t.setSelectionRange(0,text.length);var ok=false;try{ok=document.execCommand('copy')}catch(e){}t.remove();return ok;}
+function copyResult83(text){if(navigator.clipboard&&navigator.clipboard.writeText)return navigator.clipboard.writeText(text).then(()=>true,()=>copyResultLegacy83(text));return Promise.resolve(copyResultLegacy83(text));}
+function shareResult83(){
+ var text=roundShareText83();
+ var mobile=typeof navigator.share==='function'&&((window.matchMedia&&window.matchMedia('(pointer:coarse)').matches)||/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent||''));
+ var done=ok=>roundShareLabel83(ok?'✅ 복사 완료!':'⚠️ 복사 실패 — 다시 시도해 주세요',ok?1800:2200);
+ if(mobile)return navigator.share({title:'타이거 월드 V8.6.7 · 게임 결과',text:text}).catch(e=>{if(e&&e.name==='AbortError')return;return copyResult83(text).then(done)});
+ return copyResult83(text).then(done);
+}
+$('roundShare83').onclick=shareResult83;
 
 readyIntro82();
 try{document.fonts?.load('italic 900 48px "Tiger Pop"').catch(()=>{})}catch(e){}

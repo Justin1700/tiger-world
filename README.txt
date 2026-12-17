@@ -1,20 +1,20 @@
-JUMP OR DIE! — 16-BIT TIGER WORLD V9.4
+JUMP OR DIE! — 16-BIT TIGER WORLD V9.5
 팝아트 여행·생활영어 / WORD REPLAY 업데이트
 
 [실행]
 웹 배포 ZIP을 풀고 index.html을 정적 웹 호스팅 루트에 배포합니다.
-HTML은 단일 파일이며 2,000 단어, 배경, 아이템, 2,027개 고정 음성
-(영단어 2,000 + 알파벳 26 + Sound on)까지 모두 내장되어 있습니다.
+HTML은 단일 파일이며 2,000 단어, 배경, 아이템, 2,001개 고정 음성
+(영단어 2,000 + Sound on)까지 모두 내장되어 있습니다.
 브라우저 소리 자동 재생 제한으로 첫 터치 이후 자동으로 BGM, 효과음,
 발음 재생을 시도합니다. SOUND TEST 버튼도 이용할 수 있습니다.
 
 [변경]
-- V9.3 기준 단어 161개 교체: 너무 단순한 단어를 일상·여행의 실용 표현으로 교체.
+- V9.4 기준 단어 481개 교체 및 418개 수준 재분류: 중학교 후반 이상을 목표로 너무 기초적인 단어를 일상·여행의 실용 표현으로 교체.
   전체 2,000개(여행 550·생활 1,450), 영문 최대 10글자, 중복 없음.
   ADDRESS=주소, TRAFFIC=교통·차량 통행 등 앞선 검수 뜻 유지.
-- 실용 입문 508 / 생활 실전 882 / 고급 표현 610. 자체 편집 분류(공인 CEFR 아님).
+- 쉬움 672 / 중간 618 / 어려움 710. 자체 편집 분류(공인 CEFR 아님).
   일반 게임은 설정한 수준에서만 출제하고, 같은 수준 단어 소진 후에만 다시 순환.
-  AUTO는 입문에서 시작해 해당 수준 퀴즈 최근 8문제 중 7개 이상 정답 시 상승,
+  AUTO는 쉬움에서 시작해 해당 수준 퀴즈 최근 8문제 중 7개 이상 정답 시 상승,
   3개 이하 정답 시 하향(상하한 적용). 게임 점수·알파벳 수집 성공은 영어 실력의
   직접 측정에 사용하지 않음. 특수 스테이지는 종전처럼 전 단어 중복 없이 출제.
 - WORD REPLAY: 인트로·스테이지 선택·스테이지 결과에서 열기.
@@ -27,17 +27,22 @@ HTML은 단일 파일이며 2,000 단어, 배경, 아이템, 2,027개 고정 음
   실제 플레이 소요시간은 플레이 방식에 따라 달라짐.
 - 음성: Flite SLT 미국식 여성 합성 음성을 MP3 32개 스프라이트에 내장.
   Web Audio 활성화 후 같은 음원으로 재생, 기기 TTS는 설정이나 실패 시 대체.
+  음성 자체 길이 12% 늘림, 앞뒤 여백·부드러운 페이드·음량 정규화 적용.
+  기기 TTS 피치를 낮추고 첫 단어 발음 음량을 조절. 일반/레인보우/오답 알파벳의
+  획득 소리와 개별 철자 읽기는 모두 제거. 전체 단어 시작·완성 발음, 발음듣기,
+  기존 BGM·다른 아이템 효과는 유지.
   고정 합성 음원은 자연스러운 사람 녹음이 아니며 동형이의어 등 발음 검수 필요.
 - iPhone 대응: 안전 영역 여백, 작은 화면 게임판 크기 조정, 최소 터치 목표 크기,
   탭 숨김 시 자동 일시정지, 오디오 활성화·복구, 기기 음성 대체.
   실제 iPhone Safari와 모바일 브라우저 실행 확인은 미완료.
 - 예전 팝아트 디자인·캐릭터·18배경·공격/아이템·스페셜 사계절 유지.
-  같은 호스팅 주소에서 이전 최고점수 키 유지, 복습기록은 V9.4부터 별도 저장.
+  같은 호스팅 주소에서 이전 최고점수 키 유지, 복습 기록은 V9.4 키 유지. 제거 단어 기록은 제외하고 새 어휘분류 적용, AUTO 최근 퀴즈 판정 이력만 초기화.
 
 [테스트]
 Node VM+DOM 대체 환경, 실제 Canvas 렌더링, 기존 게임·오디오 회귀 테스트 통과.
 세 수준 출제·풀 소진·자동 상하향·복습 오답 기록/저장·간격·퀴즈 UI 핸들러 확인.
-32개 MP3 스프라이트 실제 FFmpeg 디코딩 및 2,027개 구간 검사.
+32개 MP3 스프라이트 실제 FFmpeg 디코딩 및 2,001개 구간 검사.
+일반/오답/레인보우 글자 무음, 전체 단어 발음, 고정 음원 재생 경로를 테스트 더블로 확인.
 브라우저 실행 시도는 설치된 실행기 연결 대상이 없어 실패. iPhone 실기기에서
 아래 확인 필수:
 1) Safari에서 새 배포 주소를 열고 인트로/버튼/게임 HUD가 화면에 모두 보이는가?
@@ -61,18 +66,18 @@ src/04-menus-and-results.js: 메뉴, 스테이지, 결과, 초기화 및 연결.
 src/review.css, src/review.html: 복습 패널.
 index-template.html: 승인된 HTML/CSS·팝아트 UI.
 build.py: 외부 요청 없이 단일 HTML 조립. python build.py [출력 폴더]로 실행.
-prepare_vocabulary.py, basic-words.txt, word-upgrades.tsv:
-검수 V9.3 CSV에서 V9.4 목록 재생성. 어휘 편집 후 prepare_vocabulary.py 실행.
+prepare_vocabulary.py, TRAVEL-EVERYDAY-WORDS-V95.csv, VOCABULARY-CHANGES-V95.csv:
+최종 CSV에서 JS 어휘 목록을 재생성. 481개 교체·418개 수준 재분류 목록 포함.
+어휘 변경 후 prepare_vocabulary.py 및 generate_voice.py 실행.
 generate_voice.py: 로컬 Flite 라이브러리/NumPy/FFmpeg가 있는 환경에서 음원 재생성.
 함수명 70개를 의미 중심으로 정리하고 setup/update의 중첩 패치 래퍼 제거.
 일부 기존 DOM ID/게임 상태 변수에는 호환성을 위해 버전 숫자 접미사가 남아 있음.
 단일 HTML 런타임의 공용 상태를 완전한 독립 클래스로 바꾸는 추가 리팩터링 여지 있음.
 기존 게임 코드 및 그래픽 자체 제작, Barlow 폰트 및 Flite 사용 고지 포함.
 상용화 전 상표/저작권 및 음성 퀄리티 추가 검수 권장.
-
 ---
-GitHub Pages 배포본 추가 사항 (V9.4)
+GitHub Pages 배포본 추가 사항 (V9.5)
 - index.html에 결과 공유 버튼(📋 결과 공유하기 · SHARE RESULT)을 추가했습니다. 결과창에서 그 판 점수·완성 단어와 함께 https://justin1700.github.io/tiger-world/ 링크가 담긴 문구가 모바일에서는 공유 시트로, 데스크톱에서는 클립보드 복사로 전달됩니다.
-- PWA hook 유지: manifest.json 링크, theme-color #0d0d1a, icon-192.png, sw.js 서비스워커 등록. V9.4의 iPhone 대응을 위해 viewport-fit=cover는 그대로 두었습니다.
-- manifest.json·sw.js·icon-192.png·icon-512.png·privacy.html은 Microsoft Store 패키징용으로 저장소에 함께 두며, 새 빌드를 올릴 때 삭제하지 마세요.
-- TRAVEL-EVERYDAY-WORDS-V94.csv: 이번 V9.4 여행·생활영어판 어휘 전체(2,000개) 검토용 파일. VOCABULARY-CHANGES-V94.csv: V9.3 대비 교체·수정 내역. 실행에는 필요하지 않습니다.
+- PWA hook 유지: manifest.json 링크, theme-color #0d0d1a, icon-192.png, sw.js 서비스워커 등록. V9.5의 iPhone 대응을 위해 viewport-fit=cover는 그대로 두었습니다.
+- manifest.json·sw.js·icon-192.png·icon-512.png·privacy.html은 Microsoft Store 패키징용으로 저장소에 함께 두며, 새 빌드를 올릴 때 삭제하지 마세요(앱 이름이 예약되어 있어 사명 그대로 유지).
+- TRAVEL-EVERYDAY-WORDS-V95.csv: 이번 V9.5 여행·생활영어판 어휘 전체(2,000개) 검토용 파일. VOCABULARY-CHANGES-V95.csv: V9.4 대비 교체 481개·수준 재분류 418개 목록. 실행에는 필요하지 않습니다.

@@ -1,0 +1,900 @@
+﻿Old word,Old meaning,Topic,Old tier,New word,New meaning,New tier,Reason
+ADAPTER,전원 어댑터·변환기,Travel,2,ADAPTER,전원 어댑터·변환기,1,수준 재분류
+ADDITIONAL,추가적인,Travel,2,ADDITIONAL,추가적인,1,수준 재분류
+AIRCRAFT,항공기,Travel,2,AIRCRAFT,항공기,1,수준 재분류
+AIRLINE,항공사,Travel,2,AIRLINE,항공사,1,수준 재분류
+AIRPLANE,비행기,Travel,1,CONGESTED,혼잡한,2,교체
+AIRPORT,공항,Travel,1,COMMUTER,통근자,2,교체
+AISLE,통로,Travel,2,AISLE,통로,1,수준 재분류
+ALARM,경보·알람,Travel,1,COMMUTING,통근·통학,1,교체
+AMENITY,편의 시설,Travel,2,AMENITY,편의 시설,1,수준 재분류
+APOLOGIZE,사과하다,Travel,2,APOLOGIZE,사과하다,1,수준 재분류
+AROUND,주변에,Travel,1,NAVIGATION,길 안내·항법,2,교체
+ASSEMBLY,집합·조립,Travel,2,ASSEMBLY,집합·조립,1,수준 재분류
+ATM,현금 자동 입출금기,Travel,1,REDIRECT,경로를 변경하다,2,교체
+AVAILABLE,이용 가능한,Travel,2,AVAILABLE,이용 가능한,1,수준 재분류
+AVENUE,대로,Travel,2,AVENUE,대로,1,수준 재분류
+BACKPACK,배낭,Travel,1,REROUTE,경로를 변경하다,2,교체
+BACKPACKER,배낭여행객,Travel,2,BACKPACKER,배낭여행객,1,수준 재분류
+BAG,가방,Travel,1,RELOCATE,이전하다·이주하다,2,교체
+BASEMENT,지하층,Travel,2,BASEMENT,지하층,1,수준 재분류
+BATHROOM,욕실·화장실,Travel,1,DISRUPTION,운행 중단·차질,3,교체
+BENCH,벤치,Travel,1,DISRUPT,차질을 빚게 하다,2,교체
+BICYCLE,자전거,Travel,1,GROUNDED,운항이 중지된,2,교체
+BILL,계산서,Travel,1,HELICOPTER,헬리콥터,1,교체
+BOAT,배,Travel,1,AIRBORNE,공중에 떠 있는,2,교체
+BOOK,예약하다·책,Travel,1,AIRLINER,여객기,2,교체
+BREAKFAST,아침 식사,Travel,1,COCKPIT,조종실,2,교체
+BRIDGE,다리,Travel,1,BLIZZARD,눈보라,2,교체
+BROCHURE,안내 책자,Travel,2,BROCHURE,안내 책자,1,수준 재분류
+BROKEN,부서진,Travel,1,MONSOON,계절풍·우기,2,교체
+BUS,버스,Travel,1,HEATWAVE,폭염,1,교체
+CAFE,카페,Travel,1,RAINFALL,강수량,1,교체
+CAMPER,캠핑객·캠핑카,Travel,2,CAMPER,캠핑객·캠핑카,1,수준 재분류
+CAMPGROUND,캠핑장,Travel,2,CAMPGROUND,캠핑장,1,수준 재분류
+CAMPSITE,야영지,Travel,2,CAMPSITE,야영지,1,수준 재분류
+CANYON,협곡,Travel,2,CANYON,협곡,1,수준 재분류
+CARAVAN,캠핑용 트레일러·행렬,Travel,2,CARAVAN,캠핑용 트레일러·행렬,1,수준 재분류
+CARD,카드,Travel,1,DOWNPOUR,폭우,2,교체
+CARPOOL,합승,Travel,2,CARPOOL,합승,1,수준 재분류
+CARRIAGE,객차·마차,Travel,2,CARRIAGE,객차·마차,1,수준 재분류
+CASH,현금,Travel,1,DRIZZLE,이슬비,1,교체
+CASHLESS,현금 없이 결제하는,Travel,2,CASHLESS,현금 없이 결제하는,1,수준 재분류
+CASINO,카지노,Travel,2,CASINO,카지노,1,수준 재분류
+CATALOG,상품 목록,Travel,2,CATALOG,상품 목록,1,수준 재분류
+CAVE,동굴,Travel,1,HAILSTORM,우박을 동반한 폭풍,2,교체
+CENTRAL,중앙의,Travel,1,LANDSLIDE,산사태,2,교체
+CHAPEL,예배당,Travel,2,CHAPEL,예배당,1,수준 재분류
+CHECK,확인하다·계산서,Travel,1,EROSION,침식,2,교체
+CHECKPOINT,검문소·검사 지점,Travel,2,CHECKPOINT,검문소·검사 지점,1,수준 재분류
+CHURCH,교회,Travel,1,TSUNAMI,쓰나미,1,교체
+CINEMA,영화관,Travel,1,TREMOR,미세한 진동·지진,3,교체
+CITY,도시,Travel,1,TYPHOON,태풍,1,교체
+CLAIM,수령하다·청구하다,Travel,2,CLAIM,수령하다·청구하다,1,수준 재분류
+SEALED,밀봉된,Travel,2,SEALED,밀봉된,1,수준 재분류
+CLOSED,닫힌·영업 종료,Travel,1,HURRICANE,허리케인,1,교체
+COASTAL,해안의,Travel,2,COASTAL,해안의,1,수준 재분류
+COASTLINE,해안선,Travel,2,COASTLINE,해안선,1,수준 재분류
+COMPETE,경쟁하다,Travel,2,COMPETE,경쟁하다,1,수준 재분류
+COMPLAIN,불평하다,Travel,2,COMPLAIN,불평하다,1,수준 재분류
+COMPLAINT,불만,Travel,2,COMPLAINT,불만,1,수준 재분류
+CONNECTING,환승하는,Travel,2,CONNECTING,환승하는,1,수준 재분류
+CONTAINER,용기,Travel,2,CONTAINER,용기,1,수준 재분류
+CONTINENT,대륙,Travel,2,CONTINENT,대륙,1,수준 재분류
+CORNER,모퉁이,Travel,1,CYCLONE,열대성 저기압,3,교체
+COURIER,택배 기사·배송업체,Travel,2,COURIER,택배 기사·배송업체,1,수준 재분류
+CRUISE,유람선 여행,Travel,2,CRUISE,유람선 여행,1,수준 재분류
+DANGER,위험,Travel,1,BYPASS,우회하다·우회로,2,교체
+DEBIT,계좌 인출·직불,Travel,2,DEBIT,계좌 인출·직불,1,수준 재분류
+DECK,갑판·테라스,Travel,2,DECK,갑판·테라스,1,수준 재분류
+DEPOSIT,보증금·입금,Travel,2,DEPOSIT,보증금·입금,1,수준 재분류
+DESIGN,디자인,Travel,1,INTERSTATE,주간 고속도로·주 사이의,2,교체
+DETOUR,우회로,Travel,2,DETOUR,우회로,1,수준 재분류
+DIAMOND,다이아몬드,Travel,2,EXPRESSWAY,자동차 전용 고속도로,1,교체
+DINNER,저녁 식사,Travel,1,GRIDLOCK,극심한 교통 정체,3,교체
+DISTRICT,구역,Travel,2,DISTRICT,구역,1,수준 재분류
+DOLLAR,달러,Travel,1,JAYWALK,무단 횡단하다,3,교체
+BEACH,해변,Travel,1,RAILROAD,철도,1,교체
+DRIVE,운전하다,Travel,1,DERAIL,탈선하다,2,교체
+DRIVER,운전사,Travel,1,BOARDWALK,해변 등의 널빤지 산책로,2,교체
+ECONOMY,일반석·경제,Travel,2,ECONOMY,일반석·경제,1,수준 재분류
+EMPTY,빈,Travel,1,CROSSROAD,교차로,1,교체
+EQUIPMENT,장비,Travel,2,EQUIPMENT,장비,1,수준 재분류
+ESCALATOR,에스컬레이터,Travel,2,ESCALATOR,에스컬레이터,1,수준 재분류
+EXHIBITION,전시회,Travel,2,EXHIBITION,전시회,1,수준 재분류
+EXIT,출구,Travel,1,ROUNDABOUT,회전 교차로,2,교체
+EXPRESS,표현하다·급행의,Travel,2,EXPRESS,표현하다·급행의,1,수준 재분류
+EXTENSION,연장,Travel,2,EXTENSION,연장,1,수준 재분류
+EXTERIOR,외부,Travel,2,EXTERIOR,외부,1,수준 재분류
+FARE,교통 요금,Travel,2,FARE,교통 요금,1,수준 재분류
+FAREWELL,작별 인사,Travel,2,FAREWELL,작별 인사,1,수준 재분류
+BARRIER,장벽·차단막,Travel,2,BARRIER,장벽·차단막,1,수준 재분류
+FOOTPATH,보행로·오솔길,Travel,2,FOOTPATH,보행로·오솔길,1,수준 재분류
+FOUNTAIN,분수,Travel,2,FOUNTAIN,분수,1,수준 재분류
+FREEDOM,자유,Travel,2,PATHWAY,통로·경로,1,교체
+FREEWAY,고속도로,Travel,2,FREEWAY,고속도로,1,수준 재분류
+FULL,가득 찬,Travel,1,OVERPASS,고가도로·육교,2,교체
+COURTYARD,안뜰,Travel,2,COURTYARD,안뜰,1,수준 재분류
+GATE,탑승구·문,Travel,1,FOOTBRIDGE,보행자용 다리,2,교체
+GATEWAY,관문,Travel,2,GATEWAY,관문,1,수준 재분류
+GUARD,경비원,Travel,1,DRAWBRIDGE,도개교,2,교체
+GUIDEBOOK,여행 안내서,Travel,2,GUIDEBOOK,여행 안내서,1,수준 재분류
+GUIDED,안내를 받는,Travel,2,GUIDED,안내를 받는,1,수준 재분류
+HALL,홀,Travel,1,CAUSEWAY,둑길·제방 도로,3,교체
+HANDHELD,휴대용,Travel,2,HANDHELD,휴대용,1,수준 재분류
+HANDRAIL,손잡이 난간,Travel,2,HANDRAIL,손잡이 난간,1,수준 재분류
+HARBOR,항구,Travel,2,HARBOR,항구,1,수준 재분류
+HAZARD,위험 요소,Travel,2,HAZARD,위험 요소,1,수준 재분류
+HERITAGE,문화유산·유산,Travel,2,HERITAGE,문화유산·유산,1,수준 재분류
+HIKING,등산·도보 여행,Travel,2,HIKING,등산·도보 여행,1,수준 재분류
+HISTORY,역사,Travel,1,DOCKSIDE,부두 주변,2,교체
+HOMESTAY,가정집 숙박,Travel,2,HOMESTAY,가정집 숙박,1,수준 재분류
+HOSPITAL,병원,Travel,1,SEAFRONT,해안가,2,교체
+HOSTEL,호스텔,Travel,2,HOSTEL,호스텔,1,수준 재분류
+HOTEL,호텔,Travel,1,SEASHORE,해안,1,교체
+HOTLINE,긴급 직통전화,Travel,2,HOTLINE,긴급 직통전화,1,수준 재분류
+HUMIDITY,습도,Travel,2,HUMIDITY,습도,1,수준 재분류
+IMMIGRANT,이민자,Travel,2,IMMIGRANT,이민자,1,수준 재분류
+INCIDENT,사건,Travel,2,INCIDENT,사건,1,수준 재분류
+INCLUDED,포함된,Travel,2,INCLUDED,포함된,1,수준 재분류
+INSURED,보험에 가입한,Travel,2,INSURED,보험에 가입한,1,수준 재분류
+INTERNET,인터넷,Travel,1,SEAPORT,항구,1,교체
+JACKET,재킷,Travel,1,SHIPWRECK,난파선·난파,2,교체
+JUNCTION,교차로·분기점,Travel,2,JUNCTION,교차로·분기점,1,수준 재분류
+JUNGLE,정글,Travel,2,JUNGLE,정글,1,수준 재분류
+KAYAK,카약,Travel,2,KAYAK,카약,1,수준 재분류
+KEY,열쇠,Travel,1,FERRYBOAT,나룻배·연락선,1,교체
+KIOSK,무인 단말기,Travel,2,KIOSK,무인 단말기,1,수준 재분류
+LANDMARK,명소·대표 건축물,Travel,2,LANDMARK,명소·대표 건축물,1,수준 재분류
+LANTERN,등불,Travel,2,LANTERN,등불,1,수준 재분류
+LATE,늦은·늦게,Travel,1,CATAMARAN,쌍동선,3,교체
+LAWYER,변호사,Travel,2,LAWYER,변호사,1,수준 재분류
+LEAVE,떠나다,Travel,1,WATERWAY,수로,1,교체
+LEFT,왼쪽·남은,Travel,1,REEF,암초·산호초,2,교체
+LEFTOVER,남은 음식,Travel,2,LEFTOVER,남은 음식,1,수준 재분류
+LIBRARY,도서관,Travel,1,LAGOON,석호·산호초 안쪽의 바다,2,교체
+LIFEGUARD,인명 구조원,Travel,2,LIFEGUARD,인명 구조원,1,수준 재분류
+LIGHT,빛·가벼운,Travel,1,ESTUARY,강어귀,3,교체
+LOBBY,로비,Travel,2,LOBBY,로비,1,수준 재분류
+LOST,길을 잃은·분실한,Travel,1,PENINSULA,반도,2,교체
+LUNCH,점심,Travel,1,ISLET,작은 섬,2,교체
+LUXURY,사치·고급품,Travel,2,LUXURY,사치·고급품,1,수준 재분류
+MACHINE,기계,Travel,1,COVE,작은 만,2,교체
+MAP,지도,Travel,1,INLET,좁은 만·입구,2,교체
+MARKET,시장,Travel,1,HIGHLAND,고지대,1,교체
+MENU,메뉴,Travel,1,PLATEAU,고원,2,교체
+METRO,지하철,Travel,2,METRO,지하철,1,수준 재분류
+MIDWAY,중간에,Travel,2,MIDWAY,중간에,1,수준 재분류
+MILEAGE,주행거리·마일리지,Travel,2,MILEAGE,주행거리·마일리지,1,수준 재분류
+MONUMENT,기념비,Travel,2,MONUMENT,기념비,1,수준 재분류
+MOTEL,모텔,Travel,2,MOTEL,모텔,1,수준 재분류
+MOTION,움직임,Travel,2,FOOTHILL,산기슭의 낮은 언덕,2,교체
+MOTORWAY,자동차 전용도로,Travel,2,MOTORWAY,자동차 전용도로,1,수준 재분류
+MOUNTAIN,산,Travel,1,MEADOW,초원,2,교체
+MUSEUM,박물관,Travel,1,GROVE,작은 숲,2,교체
+NATIONAL,국가의,Travel,1,DUNES,모래 언덕들,2,교체
+NATURAL,자연의,Travel,1,RAVINE,깊은 골짜기,3,교체
+NATURE,자연,Travel,1,GORGE,협곡,2,교체
+NIGHTLIFE,야간 유흥·활동,Travel,2,NIGHTLIFE,야간 유흥·활동,1,수준 재분류
+NONSTOP,무정차·직항의,Travel,2,NONSTOP,무정차·직항의,1,수준 재분류
+NORTH,북쪽,Travel,1,CAVERN,큰 동굴,2,교체
+ORDER,주문하다·순서,Travel,1,GEYSER,간헐천,2,교체
+OUTLET,콘센트·매장,Travel,2,OUTLET,콘센트·매장,1,수준 재분류
+OVERHEAD,머리 위의,Travel,2,OVERHEAD,머리 위의,1,수준 재분류
+OVERNIGHT,하룻밤 동안,Travel,2,OVERNIGHT,하룻밤 동안,1,수준 재분류
+OVERSEAS,해외의·해외로,Travel,2,OVERSEAS,해외의·해외로,1,수준 재분류
+OVERVIEW,개요·전체적인 설명,Travel,2,OVERVIEW,개요·전체적인 설명,1,수준 재분류
+PALACE,궁전,Travel,2,PALACE,궁전,1,수준 재분류
+PANEL,판·조작판,Travel,2,PANEL,판·조작판,1,수준 재분류
+PARKING,주차,Travel,1,WATERFALL,폭포,1,교체
+PASSWORD,비밀번호,Travel,1,WETLAND,습지,2,교체
+PAVEMENT,보도(영)·포장도로(미),Travel,2,PAVEMENT,보도(영)·포장도로(미),1,수준 재분류
+PAY,지불하다,Travel,1,RUSTIC,시골풍의,2,교체
+PEAK,정상·절정,Travel,2,PEAK,정상·절정,1,수준 재분류
+PETROL,휘발유,Travel,2,PETROL,휘발유,1,수준 재분류
+PHONE,전화,Travel,1,MEDIEVAL,중세의,2,교체
+PICKPOCKET,소매치기,Travel,2,PICKPOCKET,소매치기,1,수준 재분류
+PIER,부두,Travel,2,PIER,부두,1,수준 재분류
+MEETING,만남·회의,Travel,2,ANCIENT,고대의·오래된,1,교체
+POLICE,경찰,Travel,1,ARTIFACT,유물·인공 유물,2,교체
+POOL,수영장,Travel,1,RELIC,유물,2,교체
+PORCH,현관 앞 베란다,Travel,2,PORCH,현관 앞 베란다,1,수준 재분류
+PORT,항구,Travel,2,PORT,항구,1,수준 재분류
+POSTAGE,우편 요금,Travel,2,POSTAGE,우편 요금,1,수준 재분류
+POSTCARD,엽서,Travel,2,POSTCARD,엽서,1,수준 재분류
+PRICE,가격,Travel,1,CITADEL,성채,3,교체
+ARRIVE,도착하다,Travel,1,FORTRESS,요새,2,교체
+PRINT,인쇄하다·인쇄물,Travel,1,CATHEDRAL,대성당,2,교체
+PURCHASE,구매하다,Travel,2,PURCHASE,구매하다,1,수준 재분류
+PYRAMID,피라미드,Travel,2,PYRAMID,피라미드,1,수준 재분류
+QUEUE,대기 줄,Travel,2,QUEUE,대기 줄,1,수준 재분류
+RACK,선반,Travel,2,RACK,선반,1,수준 재분류
+RADAR,레이더,Travel,2,RADAR,레이더,1,수준 재분류
+RAILWAY,철도,Travel,2,RAILWAY,철도,1,수준 재분류
+RAMP,경사로,Travel,2,RAMP,경사로,1,수준 재분류
+RECEPTION,안내 데스크·접수,Travel,2,RECEPTION,안내 데스크·접수,1,수준 재분류
+REMIND,상기시키다,Travel,2,REMIND,상기시키다,1,수준 재분류
+RENT,빌리다·임대료,Travel,1,MONASTERY,수도원,2,교체
+RENTAL,대여,Travel,2,RENTAL,대여,1,수준 재분류
+RESORT,휴양지,Travel,2,RESORT,휴양지,1,수준 재분류
+RETURN,돌아오다·반품하다,Travel,1,CONVENT,수녀원,2,교체
+RIDE,타다·승차,Travel,1,MOSAIC,모자이크,2,교체
+RIGHT,오른쪽·옳은,Travel,1,FRESCO,프레스코 벽화,3,교체
+ROAD,길,Travel,1,MURAL,벽화,2,교체
+ROADBLOCK,도로 차단·장애물,Travel,2,ROADBLOCK,도로 차단·장애물,1,수준 재분류
+ROADMAP,도로 지도,Travel,2,ROADMAP,도로 지도,1,수준 재분류
+ROADSIDE,도로변,Travel,2,ROADSIDE,도로변,1,수준 재분류
+ROAMING,해외 통신 로밍,Travel,2,ROAMING,해외 통신 로밍,1,수준 재분류
+ROOFTOP,옥상,Travel,2,ROOFTOP,옥상,1,수준 재분류
+ROOM,방,Travel,1,SCULPTURE,조각품,2,교체
+RUIN,폐허·망치다,Travel,2,RUIN,폐허·망치다,1,수준 재분류
+RULE,규칙,Travel,1,CURATOR,전시 기획자·관리자,3,교체
+RUNWAY,활주로,Travel,2,RUNWAY,활주로,1,수준 재분류
+SAFE,안전한,Travel,1,GALLERY,전시관·갤러리,1,교체
+SAILBOAT,범선,Travel,2,SAILBOAT,범선,1,수준 재분류
+SAILOR,선원,Travel,2,SAILOR,선원,1,수준 재분류
+SCENERY,풍경,Travel,2,SCENERY,풍경,1,수준 재분류
+SCENIC,경치가 아름다운,Travel,2,SCENIC,경치가 아름다운,1,수준 재분류
+SEA,바다,Travel,1,MEMENTO,기념품·추억의 물건,2,교체
+SEATING,좌석 배치,Travel,2,SEATING,좌석 배치,1,수준 재분류
+SENIOR,연장자·고령자,Travel,2,SENIOR,연장자·고령자,1,수준 재분류
+SHIP,큰 배,Travel,1,GUIDANCE,안내·지도,1,교체
+SHOWER,샤워,Travel,1,GUIDEPOST,이정표,2,교체
+SHUTTLE,셔틀버스,Travel,2,SHUTTLE,셔틀버스,1,수준 재분류
+SIGHTSEE,관광하다,Travel,2,SIGHTSEE,관광하다,1,수준 재분류
+SIGNPOST,이정표,Travel,2,SIGNPOST,이정표,1,수준 재분류
+SKYLINE,도시의 스카이라인,Travel,2,SKYLINE,도시의 스카이라인,1,수준 재분류
+SMOKE,연기,Travel,1,INTERPRET,통역하다·해석하다,2,교체
+SNORKEL,스노클·스노클링하다,Travel,2,SNORKEL,스노클·스노클링하다,1,수준 재분류
+SOURCE,출처,Travel,2,SOURCE,출처,1,수준 재분류
+SOUTH,남쪽,Travel,1,DIALECT,방언·사투리,2,교체
+SOUVENIR,기념품,Travel,2,SOUVENIR,기념품,1,수준 재분류
+SPECTATOR,관람객,Travel,2,SPECTATOR,관람객,1,수준 재분류
+HOLIDAY,휴일·휴가,Travel,2,LOCALIZE,현지화하다,2,교체
+STADIUM,경기장,Travel,2,STADIUM,경기장,1,수준 재분류
+STAIRS,계단,Travel,1,ETIQUETTE,예절,2,교체
+STORM,폭풍,Travel,1,COURTESY,예의·정중함,2,교체
+STRAIGHT,직진·곧게,Travel,1,ROOMMATE,룸메이트,1,교체
+STREET,거리,Travel,1,ENQUIRY,문의,2,교체
+STROLLER,유모차,Travel,2,STROLLER,유모차,1,수준 재분류
+STRUCTURE,구조,Travel,2,STRUCTURE,구조,1,수준 재분류
+SUNSCREEN,자외선 차단제,Travel,2,SUNSCREEN,자외선 차단제,1,수준 재분류
+SUNBLOCK,자외선 차단제,Travel,2,SUNBLOCK,자외선 차단제,1,수준 재분류
+SURFBOARD,서핑보드,Travel,2,SURFBOARD,서핑보드,1,수준 재분류
+SURROUND,둘러싸다,Travel,2,SURROUND,둘러싸다,1,수준 재분류
+SWIM,수영하다,Travel,1,CHECKLIST,점검표,1,교체
+SYSTEM,체계,Travel,2,SYSTEM,체계,1,수준 재분류
+TAKEOFF,이륙,Travel,2,TAKEOFF,이륙,1,수준 재분류
+TAXI,택시,Travel,1,REDUCTION,감소·할인,2,교체
+TEMPLE,사원,Travel,1,EXEMPTION,면제,3,교체
+TERMINAL,터미널,Travel,2,TERMINAL,터미널,1,수준 재분류
+TERRACE,테라스,Travel,2,TERRACE,테라스,1,수준 재분류
+TERRITORY,영토·지역,Travel,2,TERRITORY,영토·지역,1,수준 재분류
+TICKET,표·승차권,Travel,1,CONCESSION,할인 혜택·양보,3,교체
+TIDE,밀물과 썰물,Travel,2,TIDE,밀물과 썰물,1,수준 재분류
+TIMETABLE,시간표,Travel,2,TIMETABLE,시간표,1,수준 재분류
+TOLL,통행료,Travel,2,TOLL,통행료,1,수준 재분류
+TOURISM,관광업,Travel,2,TOURISM,관광업,1,수준 재분류
+TOWEL,수건,Travel,1,REMITTANCE,송금액·송금,3,교체
+TOWN,마을,Travel,1,CASHBACK,구매 금액 일부 환급,2,교체
+TRAIL,산책로·등산로,Travel,2,TRAIL,산책로·등산로,1,수준 재분류
+TRAIN,기차,Travel,1,TARIFF,관세·요금표,3,교체
+TRAM,노면전차,Travel,2,TRAM,노면전차,1,수준 재분류
+TRANSIT,통과·환승,Travel,2,TRANSIT,통과·환승,1,수준 재분류
+TRANSLATOR,번역가·번역기,Travel,2,TRANSLATOR,번역가·번역기,1,수준 재분류
+TRAVEL,여행하다,Travel,1,AFFIDAVIT,선서 진술서,3,교체
+TRIP,여행,Travel,1,CERTIFY,증명하다·인증하다,2,교체
+ATTRACTION,관광 명소·매력,Travel,2,ATTRACTION,관광 명소·매력,1,수준 재분류
+UMBRELLA,우산,Travel,1,LEGALIZE,합법화하다,3,교체
+UNDERPASS,지하통로,Travel,2,UNDERPASS,지하통로,1,수준 재분류
+UNLOAD,짐을 내리다,Travel,2,UNLOAD,짐을 내리다,1,수준 재분류
+UNPACK,짐을 풀다,Travel,2,UNPACK,짐을 풀다,1,수준 재분류
+VACANT,비어 있는,Travel,2,VACANT,비어 있는,1,수준 재분류
+VALID,유효한,Travel,2,VALID,유효한,1,수준 재분류
+VALLEY,계곡,Travel,2,RESIDENCY,거주 자격·거주,3,교체
+VENUE,행사 장소,Travel,2,VENUE,행사 장소,1,수준 재분류
+LANDING,착륙,Travel,2,LANDING,착륙,1,수준 재분류
+VISION,시력·비전,Travel,2,VISION,시력·비전,1,수준 재분류
+VOLCANO,화산,Travel,2,REPATRIATE,본국으로 송환하다,3,교체
+STROLL,산책하다,Travel,2,STROLL,산책하다,1,수준 재분류
+WALKWAY,보행로,Travel,2,WALKWAY,보행로,1,수준 재분류
+WALKABLE,걸어서 다닐 수 있는,Travel,2,WALKABLE,걸어서 다닐 수 있는,1,수준 재분류
+WANDER,거닐다·헤매다,Travel,2,WANDER,거닐다·헤매다,1,수준 재분류
+WARDROBE,옷장,Travel,2,WARDROBE,옷장,1,수준 재분류
+WATERFRONT,수변 지역,Travel,2,WATERFRONT,수변 지역,1,수준 재분류
+WEATHER,날씨,Travel,1,EVACUEE,대피자,2,교체
+WEEKEND,주말,Travel,1,RESCUER,구조대원,1,교체
+WHEELCHAIR,휠체어,Travel,2,WHEELCHAIR,휠체어,1,수준 재분류
+WHISTLE,휘파람을 불다,Travel,2,RESCUE,구조하다·구조,1,교체
+SPACIOUS,넓고 쾌적한,Travel,2,SPACIOUS,넓고 쾌적한,1,수준 재분류
+WIFI,와이파이,Travel,1,BEACHFRONT,해변에 접한 지역,2,교체
+SNOWFALL,강설·눈이 내림,Travel,2,SNOWFALL,강설·눈이 내림,1,수준 재분류
+WOODLAND,삼림지,Travel,2,ISOLATION,격리·고립,2,교체
+ABOARD,탑승한·탑승하여,Travel,2,ABOARD,탑승한·탑승하여,1,수준 재분류
+ZIPLINE,짚라인,Travel,2,ZIPLINE,짚라인,1,수준 재분류
+ZOO,동물원,Travel,1,EXPOSURE,노출,2,교체
+ABSORB,흡수하다,Everyday,2,ABSORB,흡수하다,1,수준 재분류
+ACCOMPLISH,성취하다,Everyday,2,ACCOMPLISH,성취하다,1,수준 재분류
+ACCURATE,정확한,Everyday,2,ACCURATE,정확한,1,수준 재분류
+ACCUSE,비난하다·고발하다,Everyday,2,ACCUSE,비난하다·고발하다,1,수준 재분류
+ACQUIRE,얻다·습득하다,Everyday,2,ACQUIRE,얻다·습득하다,1,수준 재분류
+ACTUALLY,사실은,Everyday,1,AFFORDABLE,가격이 적당한,1,교체
+ADMIRE,존경하다,Everyday,2,ADMIRE,존경하다,1,수준 재분류
+ADVANCE,전진하다·진전,Everyday,2,ADVANCE,전진하다·진전,1,수준 재분류
+ADVISE,조언하다,Everyday,2,ADVISE,조언하다,1,수준 재분류
+AFFECT,영향을 미치다,Everyday,2,AFFECT,영향을 미치다,1,수준 재분류
+AFFORD,~할 여유가 있다,Everyday,2,AFFORD,~할 여유가 있다,1,수준 재분류
+AFTERWARD,그 후에,Everyday,2,AFTERWARD,그 후에,1,수준 재분류
+AGREE,동의하다,Everyday,1,AWARENESS,인식·자각,1,교체
+ALLERGIC,알레르기가 있는,Everyday,2,ALLERGIC,알레르기가 있는,1,수준 재분류
+ALMOND,아몬드,Everyday,2,DEADLINE,마감 기한,1,교체
+ALMOST,거의,Everyday,1,GUIDELINE,지침,1,교체
+ALREADY,이미,Everyday,1,IMPATIENT,참을성 없는,1,교체
+AMAZE,놀라게 하다,Everyday,2,AMAZE,놀라게 하다,1,수준 재분류
+ANGRY,화난,Everyday,1,MECHANICAL,기계의,1,교체
+ANKLE,발목,Everyday,1,OBSTACLE,장애물,1,교체
+ANNOUNCE,발표하다,Everyday,2,ANNOUNCE,발표하다,1,수준 재분류
+ANNOY,짜증 나게 하다,Everyday,2,ANNOY,짜증 나게 하다,1,수준 재분류
+APOLOGY,사과,Everyday,2,APOLOGY,사과,1,수준 재분류
+APPEAR,나타나다,Everyday,1,OPTIMISTIC,낙관적인,1,교체
+APPETITE,식욕,Everyday,2,APPETITE,식욕,1,수준 재분류
+APPLAUD,박수를 보내다,Everyday,2,APPLAUD,박수를 보내다,1,수준 재분류
+APPOINT,임명하다·정하다,Everyday,2,APPOINT,임명하다·정하다,1,수준 재분류
+APPROVAL,승인·찬성,Everyday,2,APPROVAL,승인·찬성,1,수준 재분류
+APRICOT,살구,Everyday,2,PROPOSAL,제안,1,교체
+ARRANGE,정리하다·준비하다,Everyday,2,ARRANGE,정리하다·준비하다,1,수준 재분류
+ASHAMED,부끄러운,Everyday,2,ASHAMED,부끄러운,1,수준 재분류
+ATTACHMENT,첨부물·애착,Everyday,2,ATTACHMENT,첨부물·애착,1,수준 재분류
+ATTENDANT,직원·안내원,Everyday,2,ATTENDANT,직원·안내원,1,수준 재분류
+ATTRACT,끌어당기다,Everyday,2,ATTRACT,끌어당기다,1,수준 재분류
+AVOID,피하다,Everyday,2,AVOID,피하다,1,수준 재분류
+AWAY,떨어져,Everyday,1,STABILITY,안정성,1,교체
+BAKER,제빵사,Everyday,1,SUSPICIOUS,의심스러운,1,교체
+BAKERY,빵집,Everyday,1,VARIATION,변화·변형,1,교체
+BALANCE,잔액·균형,Everyday,2,BALANCE,잔액·균형,1,수준 재분류
+BALCONY,발코니,Everyday,2,BALCONY,발코니,1,수준 재분류
+BANDAGE,붕대,Everyday,2,BANDAGE,붕대,1,수준 재분류
+BASKET,바구니,Everyday,1,BACKACHE,요통·등 통증,1,교체
+BATHTUB,욕조,Everyday,1,INACTIVE,비활성의,1,교체
+BATTERY,배터리,Everyday,1,SUMMARIZE,요약하다,1,교체
+BEAN,콩,Everyday,1,UNNOTICED,눈에 띄지 않은,1,교체
+BEARD,턱수염,Everyday,2,QUALIFY,자격을 갖추다,1,교체
+BEAST,야수,Everyday,2,TRENDY,유행하는,1,교체
+BEDDING,침구,Everyday,2,BEDDING,침구,1,수준 재분류
+BEEF,소고기,Everyday,1,GENEROUS,관대한,1,교체
+BEER,맥주,Everyday,1,COMMERCIAL,상업적인·광고,1,교체
+BEGIN,시작하다,Everyday,1,FREELANCE,프리랜서의,1,교체
+BEHAVE,행동하다·예의 바르게 굴다,Everyday,2,BEHAVE,행동하다·예의 바르게 굴다,1,수준 재분류
+BELONG,속하다·제자리에 있다,Everyday,2,BELONG,속하다·제자리에 있다,1,수준 재분류
+BITTER,쓴맛의·괴로운,Everyday,1,ALTOGETHER,완전히·모두 합쳐,1,교체
+BLAME,비난하다,Everyday,2,BLAME,비난하다,1,수준 재분류
+BLENDER,믹서기,Everyday,2,WORKFORCE,노동력·전체 직원,1,교체
+BLISTER,물집,Everyday,2,BLISTER,물집,1,수준 재분류
+BLOOD,피,Everyday,1,VERBAL,말로 하는,1,교체
+BLOW,불다,Everyday,2,DURATION,지속 시간,1,교체
+BLUETOOTH,블루투스,Everyday,2,BLUETOOTH,블루투스,1,수준 재분류
+BOILED,삶은,Everyday,1,KNEEL,무릎을 꿇다,1,교체
+BOND,유대·채권,Everyday,2,BOND,유대·채권,1,수준 재분류
+BORROW,빌리다,Everyday,1,OVERCOOK,지나치게 익히다,1,교체
+BRAKE,브레이크,Everyday,2,BRAKE,브레이크,1,수준 재분류
+BRANCH,가지·지점,Everyday,2,PENSION,연금,1,교체
+BREAK,휴식·부수다,Everyday,1,REGARDLESS,~에 상관없이,1,교체
+BREATHE,숨 쉬다,Everyday,1,MENTOR,조언자,1,교체
+BRIEF,짧은·간단한,Everyday,2,BRIEF,짧은·간단한,1,수준 재분류
+BRING,가져오다,Everyday,1,NIGHTMARE,악몽,1,교체
+BRUISE,멍,Everyday,2,BRUISE,멍,1,수준 재분류
+BUCKET,양동이,Everyday,2,HANDOUT,배부 자료,1,교체
+BUFFET,뷔페,Everyday,2,BUFFET,뷔페,1,수준 재분류
+BUILD,짓다,Everyday,1,EFFICIENT,효율적인,1,교체
+BUN,작은 둥근 빵,Everyday,2,LOOSEN,느슨하게 하다,1,교체
+BURGLAR,침입 절도범,Everyday,2,BURGLAR,침입 절도범,1,수준 재분류
+BUYER,구매자,Everyday,2,COMMUNITY,공동체,1,교체
+CABBAGE,양배추,Everyday,1,OUTFIT,복장·장비,1,교체
+CABINET,수납장,Everyday,2,CABINET,수납장,1,수준 재분류
+CABLE,케이블,Everyday,1,GENIUS,천재·재능,1,교체
+CAFFEINE,카페인,Everyday,2,CAFFEINE,카페인,1,수준 재분류
+CALCULATE,계산하다,Everyday,1,UNSTABLE,불안정한,1,교체
+CALCULATOR,계산기,Everyday,1,NECESSITY,필요성·필수품,1,교체
+CALORIE,칼로리,Everyday,2,CALORIE,칼로리,1,수준 재분류
+CAPABLE,~할 능력이 있는,Everyday,2,CAPABLE,~할 능력이 있는,1,수준 재분류
+CARDBOARD,골판지,Everyday,2,CARDBOARD,골판지,1,수준 재분류
+CARELESS,부주의한,Everyday,2,CARELESS,부주의한,1,수준 재분류
+CASHIER,계산원,Everyday,2,CASHIER,계산원,1,수준 재분류
+CAUSE,원인·일으키다,Everyday,1,WORKSHOP,워크숍·작업장,1,교체
+CEILING,천장,Everyday,1,HORIZONTAL,수평의,1,교체
+CELEBRATE,축하하다,Everyday,1,LEAFLET,안내 전단,1,교체
+CELLPHONE,휴대전화,Everyday,1,BACKUP,백업·예비 지원,1,교체
+CHAT,수다를 떨다,Everyday,2,INTENSE,강렬한,1,교체
+CHEAP,저렴한,Everyday,1,ENERGETIC,활기찬,1,교체
+CHECKUP,건강검진,Everyday,2,CHECKUP,건강검진,1,수준 재분류
+CHEERFUL,명랑한,Everyday,2,CHEERFUL,명랑한,1,수준 재분류
+CHEF,요리사,Everyday,1,MODIFY,수정하다,1,교체
+CHEW,씹다,Everyday,1,STANDARD,기준·표준,1,교체
+CHICKEN,닭고기·닭,Everyday,1,AUDITION,오디션·심사,1,교체
+CHILDHOOD,어린 시절,Everyday,2,CHILDHOOD,어린 시절,1,수준 재분류
+CHILL,냉기·쉬다,Everyday,2,RISKY,위험한,1,교체
+CHIP,얇은 조각·칩,Everyday,2,DASHBOARD,대시보드·계기판,1,교체
+CHOOSE,선택하다,Everyday,1,TREMBLE,떨다,1,교체
+CHORE,집안일,Everyday,2,CHORE,집안일,1,수준 재분류
+CIRCLE,원,Everyday,1,FINANCIAL,금융의·재정의,1,교체
+CLAP,박수 치다,Everyday,1,VIBRATION,진동,1,교체
+CLIMB,오르다,Everyday,1,PROCESSOR,처리 장치,1,교체
+CLINIC,진료소·의원,Everyday,2,CLINIC,진료소·의원,1,수준 재분류
+CLOSET,옷장,Everyday,1,DEBATE,토론·토론하다,1,교체
+CLOTHING,의류,Everyday,1,SCATTER,흩뿌리다,1,교체
+CLOUDY,흐린,Everyday,1,OVERFILL,너무 가득 채우다,1,교체
+COACH,코치·일반석·장거리 버스,Everyday,1,FRESHNESS,신선함,1,교체
+CODE,코드,Everyday,1,REFORM,개혁하다,1,교체
+COFFEE,커피,Everyday,1,LENS,렌즈,1,교체
+COLLAR,옷깃,Everyday,2,WEARABLE,착용 가능한,1,교체
+COMPLETE,완성하다,Everyday,1,GROWTH,성장,1,교체
+CONCERN,걱정·관련되다,Everyday,2,CONCERN,걱정·관련되다,1,수준 재분류
+CONFUSE,혼란스럽게 하다,Everyday,2,CONFUSE,혼란스럽게 하다,1,수준 재분류
+CONTINUE,계속하다,Everyday,1,EXPLORER,탐험가,1,교체
+COOKBOOK,요리책,Everyday,2,COOKBOOK,요리책,1,수준 재분류
+CORRECT,올바른·고치다,Everyday,1,PASSAGE,통로·구절,1,교체
+COUGH,기침,Everyday,1,UNLOCK,잠금을 해제하다,1,교체
+COULD,~할 수 있었다·~해 주실래요?,Everyday,1,HUMID,습한,1,교체
+COUNTER,계산대·안내 창구,Everyday,2,COUNTER,계산대·안내 창구,1,수준 재분류
+COURAGE,용기,Everyday,2,COURAGE,용기,1,수준 재분류
+CRACK,금·갈라지다,Everyday,2,COSMETICS,화장품,1,교체
+CRAWL,기어가다,Everyday,2,BREAKABLE,깨지기 쉬운,1,교체
+CREATE,창조하다·만들다,Everyday,1,INDIVIDUAL,개인의·개인,1,교체
+CROSS,건너다,Everyday,1,TIDINESS,깔끔함,1,교체
+CUCUMBER,오이,Everyday,2,VARY,달라지다·변하다,1,교체
+CUPBOARD,찬장,Everyday,2,CUPBOARD,찬장,1,수준 재분류
+CURTAIN,커튼,Everyday,1,ANALYZE,분석하다,1,교체
+CUSHION,쿠션,Everyday,2,ROTATION,회전·교대,1,교체
+CUSTOM,관습·맞춤의,Everyday,2,CUSTOM,관습·맞춤의,1,수준 재분류
+CUTLERY,나이프·포크 등 식기류,Everyday,2,CUTLERY,나이프·포크 등 식기류,1,수준 재분류
+DAIRY,유제품,Everyday,2,DAIRY,유제품,1,수준 재분류
+DEATH,죽음,Everyday,1,BLADE,날·칼날,1,교체
+DECISION,결정,Everyday,2,DECISION,결정,1,수준 재분류
+DECLINE,감소하다·거절하다,Everyday,2,DECLINE,감소하다·거절하다,1,수준 재분류
+DECORATION,장식,Everyday,2,DECORATION,장식,1,수준 재분류
+DEFECT,결함,Everyday,2,DEFECT,결함,1,수준 재분류
+DEFINE,정의하다,Everyday,2,DEFINE,정의하다,1,수준 재분류
+DEGREE,정도·학위·도,Everyday,2,DEGREE,정도·학위·도,1,수준 재분류
+DELICIOUS,맛있는,Everyday,1,AUDIENCE,청중,1,교체
+DELIGHT,기쁨,Everyday,2,DELIGHT,기쁨,1,수준 재분류
+DEMAND,요구·수요,Everyday,2,DEMAND,요구·수요,1,수준 재분류
+DENTAL,치아의·치과의,Everyday,2,DENTAL,치아의·치과의,1,수준 재분류
+DENTIST,치과의사,Everyday,1,VOLUNTEER,자원봉사자·자원하다,1,교체
+DEPTH,깊이,Everyday,2,DEPTH,깊이,1,수준 재분류
+DESSERT,디저트,Everyday,2,DESSERT,디저트,1,수준 재분류
+DETERGENT,세제,Everyday,2,DETERGENT,세제,1,수준 재분류
+DIFFERENT,다른,Everyday,1,OBTAIN,얻다,1,교체
+DINING,식사,Everyday,2,DINING,식사,1,수준 재분류
+DISLIKE,싫어하다,Everyday,1,ERRAND,심부름·볼일,1,교체
+DIVIDE,나누다,Everyday,1,PLAYBACK,재생,1,교체
+DIZZY,어지러운,Everyday,1,FITNESS,건강·적합성,1,교체
+DONATION,기부,Everyday,2,DONATION,기부,1,수준 재분류
+DOORBELL,초인종,Everyday,2,INTERNSHIP,인턴 과정,1,교체
+DRAFT,초안·외풍·생맥주,Everyday,2,DRAFT,초안·외풍·생맥주,1,수준 재분류
+DRAIN,배수구·물을 빼다,Everyday,2,DRAIN,배수구·물을 빼다,1,수준 재분류
+DUTY,의무·관세,Everyday,2,DUTY,의무·관세,1,수준 재분류
+EARRING,귀걸이,Everyday,2,DISCONNECT,연결을 끊다,1,교체
+EGGPLANT,가지,Everyday,2,UNJUST,부당한,1,교체
+ELBOW,팔꿈치,Everyday,1,GRIP,단단히 잡다·손잡이,1,교체
+ELDERLY,노년의·나이 많은,Everyday,2,ELDERLY,노년의·나이 많은,1,수준 재분류
+ELECTRIC,전기의,Everyday,2,ELECTRIC,전기의,1,수준 재분류
+EMAIL,이메일,Everyday,1,HANDSHAKE,악수,1,교체
+EMPHASIS,강조,Everyday,2,EMPHASIS,강조,1,수준 재분류
+EMPLOYER,고용주,Everyday,2,EMPLOYER,고용주,1,수준 재분류
+ENERGY,에너지,Everyday,1,TENSION,긴장,1,교체
+ENGAGE,참여하다·관여하다,Everyday,2,ENGAGE,참여하다·관여하다,1,수준 재분류
+ENGLISH,영어,Everyday,1,CAPACITY,용량·능력,1,교체
+ENJOY,즐기다,Everyday,1,SENSIBLE,분별 있는·합리적인,1,교체
+ENOUGH,충분한,Everyday,1,UNSUITABLE,부적합한,1,교체
+ENVELOPE,봉투,Everyday,2,ENVELOPE,봉투,1,수준 재분류
+ESTABLISH,설립하다·확립하다,Everyday,2,ESTABLISH,설립하다·확립하다,1,수준 재분류
+EVIDENCE,증거,Everyday,2,EVIDENCE,증거,1,수준 재분류
+EXACT,정확한,Everyday,1,VERTICAL,수직의,1,교체
+EXACTLY,정확히,Everyday,1,BURDEN,부담,1,교체
+EXCUSE,변명·용서하다,Everyday,2,EXCUSE,변명·용서하다,1,수준 재분류
+EXERCISE,운동,Everyday,1,DISTURB,방해하다·어지럽히다,1,교체
+EXPENSIVE,비싼,Everyday,1,RECAP,요약하다·요약,1,교체
+EXTEND,연장하다,Everyday,2,EXTEND,연장하다,1,수준 재분류
+EXTREME,극단적인,Everyday,2,EXTREME,극단적인,1,수준 재분류
+EYESIGHT,시력,Everyday,2,EYESIGHT,시력,1,수준 재분류
+EYEBROW,눈썹,Everyday,2,IDENTICAL,동일한,1,교체
+EYELASH,속눈썹,Everyday,2,PARALLEL,평행의·유사한,1,교체
+FABRIC,천·직물,Everyday,2,FABRIC,천·직물,1,수준 재분류
+FACIAL,얼굴의·얼굴 관리,Everyday,2,FACIAL,얼굴의·얼굴 관리,1,수준 재분류
+FACILITY,시설,Everyday,2,FACILITY,시설,1,수준 재분류
+FAIL,실패하다,Everyday,1,SOCIALIZE,교류하다,1,교체
+FAMILIAR,익숙한·친숙한,Everyday,2,FAMILIAR,익숙한·친숙한,1,수준 재분류
+FAN,선풍기·팬,Everyday,1,TECHNICIAN,기술자,1,교체
+FARMER,농부,Everyday,1,HARMFUL,해로운,1,교체
+FASHION,패션,Everyday,1,FIBER,섬유·식이섬유,1,교체
+FAVOR,호의·부탁,Everyday,2,FAVOR,호의·부탁,1,수준 재분류
+FEATHER,깃털,Everyday,1,ADMITTED,인정한·입원한,1,교체
+FEEDBACK,의견,Everyday,2,FEEDBACK,의견,1,수준 재분류
+FEVER,발열,Everyday,1,COSTUME,의상·복장,1,교체
+FILTER,필터,Everyday,2,FILTER,필터,1,수준 재분류
+FINE,괜찮은·벌금,Everyday,1,ENABLE,가능하게 하다,1,교체
+FINISH,끝내다,Everyday,1,DRYER,건조기,1,교체
+FIRM,단단한·회사,Everyday,2,FIRM,단단한·회사,1,수준 재분류
+FLAVORED,맛이 첨가된,Everyday,2,FLAVORED,맛이 첨가된,1,수준 재분류
+FLOUR,밀가루,Everyday,1,CANNED,통조림으로 된,1,교체
+FLOW,흐르다,Everyday,1,REHEARSAL,리허설,1,교체
+FLU,독감,Everyday,1,EXPANSION,확장,1,교체
+FOCUS,집중하다·초점,Everyday,2,FOCUS,집중하다·초점,1,수준 재분류
+FOLD,접다,Everyday,1,BUNDLE,묶음·꾸러미,1,교체
+FOLDER,폴더,Everyday,2,TOUCHPAD,터치패드,1,교체
+FOND,좋아하는,Everyday,2,FOND,좋아하는,1,수준 재분류
+FOOL,바보,Everyday,2,FOCUSED,집중한,1,교체
+FOREVER,영원히,Everyday,2,PREHEAT,예열하다,1,교체
+FORTUNE,행운·재산,Everyday,2,FORTUNE,행운·재산,1,수준 재분류
+FREEZER,냉동고,Everyday,1,UNPLUG,플러그를 뽑다,1,교체
+FRIDGE,냉장고,Everyday,1,SUBTITLE,자막,1,교체
+FRIED,튀기거나 볶은,Everyday,1,ABRUPT,갑작스러운,2,교체
+FROZEN,얼어 있는,Everyday,1,ASSURANCE,확신·보장,2,교체
+FRUIT,과일,Everyday,1,AVOIDABLE,피할 수 있는,2,교체
+FRUSTRATED,답답한·좌절한,Everyday,2,FRUSTRATED,답답한·좌절한,1,수준 재분류
+FUNNY,웃긴·이상한,Everyday,1,BRITTLE,잘 부서지는,2,교체
+FURNITURE,가구,Everyday,1,COMPETENT,유능한,2,교체
+FUTURE,미래,Everyday,1,CRAMPED,비좁은,2,교체
+GADGET,소형 기기·도구,Everyday,2,GADGET,소형 기기·도구,1,수준 재분류
+GARAGE,차고,Everyday,1,CRUCIAL,결정적인·중요한,2,교체
+GARBAGE,쓰레기,Everyday,1,DECLUTTER,잡동사니를 정리하다,2,교체
+GARLIC,마늘,Everyday,1,DROWSY,졸리는,2,교체
+GATHER,모으다·모이다,Everyday,2,GATHER,모으다·모이다,1,수준 재분류
+GINGER,생강,Everyday,2,EAGERNESS,열망,2,교체
+GLASS,유리·잔,Everyday,1,ENDURANCE,인내력·지구력,2,교체
+GLOBE,지구·구체,Everyday,2,EXHAUSTION,탈진·피로,2,교체
+GOAL,목표,Everyday,1,GRATITUDE,감사·고마움,2,교체
+GRADUATE,졸업하다,Everyday,2,GRADUATE,졸업하다,1,수준 재분류
+GREET,인사하다,Everyday,1,HESITATION,망설임,2,교체
+GREETING,인사말,Everyday,2,GREETING,인사말,1,수준 재분류
+GROCERY,식료품,Everyday,2,GROCERY,식료품,1,수준 재분류
+GUEST,손님,Everyday,1,IRRITABLE,짜증을 잘 내는,2,교체
+GYM,헬스장,Everyday,1,OFFENSIVE,불쾌한·공격적인,2,교체
+HAIRCUT,이발,Everyday,1,OVERLOOK,간과하다·내려다보다,2,교체
+HAM,햄,Everyday,1,PUNCTUAL,시간을 잘 지키는,2,교체
+HAMBURGER,햄버거,Everyday,1,RELUCTANT,꺼리는,2,교체
+HANGER,옷걸이,Everyday,1,SINCERITY,진심·성실,2,교체
+HEADACHE,두통,Everyday,1,STAMINA,지구력,2,교체
+HEADPHONES,헤드폰,Everyday,1,TOLERANCE,관용·내성,2,교체
+HEALTH,건강,Everyday,1,TRAUMATIC,트라우마를 일으키는,2,교체
+HEALTHCARE,의료 서비스,Everyday,2,HEALTHCARE,의료 서비스,1,수준 재분류
+HEAR,듣다,Everyday,1,NEGOTIATE,협상하다,2,교체
+HEATER,난방기,Everyday,1,VARNISH,니스·광택제를 칠하다,2,교체
+HEATING,난방,Everyday,2,HEATING,난방,1,수준 재분류
+HELPFUL,도움이 되는,Everyday,1,UNDERGO,겪다,2,교체
+HERBAL,허브의,Everyday,2,HERBAL,허브의,1,수준 재분류
+HIP,엉덩이·유행에 밝은,Everyday,2,BINDER,바인더·결합제,2,교체
+HOBBY,취미,Everyday,1,QUENCH,갈증을 해소하다,2,교체
+HONEST,정직한,Everyday,1,ARTISAN,장인,2,교체
+HONESTY,정직,Everyday,2,HONESTY,정직,1,수준 재분류
+HONEY,꿀,Everyday,1,FORMALITY,형식적 절차,2,교체
+HORN,뿔·경적,Everyday,2,YIELD,생산하다·양보하다,2,교체
+HOUSEHOLD,가정,Everyday,2,HOUSEHOLD,가정,1,수준 재분류
+APPROACH,접근법·다가가다,Everyday,2,APPROACH,접근법·다가가다,1,수준 재분류
+HUMBLE,겸손한,Everyday,2,HUMBLE,겸손한,1,수준 재분류
+HUNGER,배고픔·굶주림,Everyday,1,MULTITASK,여러 일을 동시에 하다,2,교체
+CONCEPT,개념,Everyday,2,CONCEPT,개념,1,수준 재분류
+IDEAL,이상적인·이상,Everyday,2,IDEAL,이상적인·이상,1,수준 재분류
+IDENTIFY,신원을 확인하다·식별하다,Everyday,2,IDENTIFY,신원을 확인하다·식별하다,1,수준 재분류
+IGNORE,무시하다,Everyday,2,IGNORE,무시하다,1,수준 재분류
+ILLNESS,질병,Everyday,2,ILLNESS,질병,1,수준 재분류
+IMPRESS,감명을 주다,Everyday,2,IMPRESS,감명을 주다,1,수준 재분류
+INCOME,소득,Everyday,2,INCOME,소득,1,수준 재분류
+INCREASE,늘리다,Everyday,2,INCREASE,늘리다,1,수준 재분류
+INFANT,영아,Everyday,2,INFANT,영아,1,수준 재분류
+INFLUENCE,영향,Everyday,2,INFLUENCE,영향,1,수준 재분류
+INJURY,부상,Everyday,2,INJURY,부상,1,수준 재분류
+INSIDE,안쪽,Everyday,1,ENTITLE,자격을 주다,2,교체
+INSPIRE,영감을 주다,Everyday,2,INSPIRE,영감을 주다,1,수준 재분류
+INSTALL,설치하다,Everyday,2,INSTALL,설치하다,1,수준 재분류
+ITCHY,가려운,Everyday,2,ITCHY,가려운,1,수준 재분류
+JEANS,청바지,Everyday,1,OMISSION,누락,2,교체
+JELLY,젤리,Everyday,1,SUSTAIN,지속시키다·유지하다,2,교체
+JEWELRY,보석류·장신구,Everyday,2,JEWELRY,보석류·장신구,1,수준 재분류
+JOINT,관절,Everyday,2,JOINT,관절,1,수준 재분류
+JOKE,농담,Everyday,1,ZEST,열의·감귤 껍질,2,교체
+JOY,기쁨,Everyday,1,RECLINE,기대어 눕다,2,교체
+JUDGE,판단하다·판사,Everyday,2,JUDGE,판단하다·판사,1,수준 재분류
+JUMPER,스웨터·점퍼,Everyday,2,PROLONG,연장하다,2,교체
+JUST,그냥·방금,Everyday,1,KEEPSAKE,기념품·유품,2,교체
+KETTLE,주전자,Everyday,1,DESPAIR,절망,2,교체
+KEYPAD,숫자 키패드,Everyday,2,KEYPAD,숫자 키패드,1,수준 재분류
+KILOGRAM,킬로그램,Everyday,2,IMMUNITY,면역력,2,교체
+KISS,입맞춤,Everyday,1,GLARE,눈부신 빛·노려보다,2,교체
+KITCHEN,부엌,Everyday,1,HANDICRAFT,수공예품,2,교체
+KNITTING,뜨개질,Everyday,2,WOVEN,직조된,2,교체
+KNOCK,두드리다,Everyday,1,CHAOTIC,혼란스러운,2,교체
+KOREAN,한국어·한국의,Everyday,1,LEGIBLE,읽기 쉬운,2,교체
+LAMB,양고기·어린양,Everyday,1,TEDIOUS,지루하고 따분한,2,교체
+LAPTOP,노트북 컴퓨터,Everyday,1,ADAPTIVE,적응력 있는,2,교체
+LAUNDRY,세탁물,Everyday,2,LAUNDRY,세탁물,1,수준 재분류
+LEADER,지도자,Everyday,2,LEADER,지도자,1,수준 재분류
+LEAK,새다,Everyday,2,LEAK,새다,1,수준 재분류
+LEARNING,학습,Everyday,1,KNEECAP,무릎뼈,2,교체
+LETTUCE,상추,Everyday,2,FLATTERY,아첨,2,교체
+LEVEL,단계,Everyday,1,HIVES,두드러기,2,교체
+LID,뚜껑,Everyday,1,CALCULATED,계산된·의도적인,2,교체
+LIFELONG,평생의,Everyday,2,LIFELONG,평생의,1,수준 재분류
+LIKE,좋아하다,Everyday,1,TENDERNESS,부드러움·압통,2,교체
+LIPSTICK,립스틱,Everyday,2,MAGNETIC,자성의·매력적인,2,교체
+LIVE,살다·생방송의,Everyday,1,LURE,유혹하다·미끼,2,교체
+LOAF,빵 한 덩이,Everyday,2,GENETIC,유전의,2,교체
+LOSS,손실,Everyday,2,LOSS,손실,1,수준 재분류
+LOTTERY,복권,Everyday,2,LOTTERY,복권,1,수준 재분류
+LOYAL,충성스러운,Everyday,2,LOYAL,충성스러운,1,수준 재분류
+LUCK,행운,Everyday,1,UNFORESEEN,예측하지 못한,2,교체
+LUCKY,운이 좋은,Everyday,1,VIGOROUS,활기찬·격렬한,2,교체
+LUNCHBOX,도시락통,Everyday,1,PHOBIA,공포증,2,교체
+ESSENTIAL,필수적인,Everyday,2,ESSENTIAL,필수적인,1,수준 재분류
+MAJOR,주요한·전공,Everyday,2,MAJOR,주요한·전공,1,수준 재분류
+MAKEUP,화장,Everyday,2,MAKEUP,화장,1,수준 재분류
+MANAGE,관리하다,Everyday,2,MANAGE,관리하다,1,수준 재분류
+MATTRESS,매트리스,Everyday,2,MATTRESS,매트리스,1,수준 재분류
+MAYBE,어쩌면,Everyday,1,BACKORDER,재고 부족 상품의 주문,2,교체
+MEAL,식사,Everyday,1,YEARN,간절히 바라다,2,교체
+MEDICINE,약,Everyday,1,DRENCH,흠뻑 적시다,2,교체
+METER,미터·계량기,Everyday,1,QUARANTINE,격리,2,교체
+MILD,순한·온화한,Everyday,2,MILD,순한·온화한,1,수준 재분류
+MINERAL,광물·무기질,Everyday,2,MINERAL,광물·무기질,1,수준 재분류
+MINT,민트,Everyday,2,RADIATOR,방열기·라디에이터,2,교체
+MIST,엷은 안개,Everyday,2,ENROLLMENT,등록·등록자 수,2,교체
+MISTAKE,실수,Everyday,1,WHITENING,미백,2,교체
+MOCHA,모카 커피,Everyday,2,OVERHEAT,과열되다,2,교체
+MOIST,촉촉한,Everyday,2,MOIST,촉촉한,1,수준 재분류
+MOMENT,순간,Everyday,1,SPLINTER,파편·가시,2,교체
+MOOD,기분,Everyday,2,MOOD,기분,1,수준 재분류
+MOP,대걸레·걸레질하다,Everyday,2,INFAMOUS,악명 높은,2,교체
+MOVIE,영화,Everyday,1,NOURISH,영양분을 공급하다,2,교체
+MUFFIN,머핀,Everyday,2,IMBALANCE,불균형,2,교체
+MUSCLE,근육,Everyday,2,MUSCLE,근육,1,수준 재분류
+MUSTARD,겨자,Everyday,2,WORKLOAD,업무량,2,교체
+NAP,낮잠,Everyday,1,MARGIN,여유·차이·마진,2,교체
+NARROW,좁은,Everyday,1,LATERAL,측면의,2,교체
+NEAR,가까운,Everyday,1,REMEDY,치료법·해결책,2,교체
+NEED,필요하다,Everyday,1,FASCINATE,매료시키다,2,교체
+NEEDLE,바늘,Everyday,1,UNDECLARED,신고하지 않은,2,교체
+NEGATIVE,부정적인,Everyday,2,NEGATIVE,부정적인,1,수준 재분류
+NEIGHBOR,이웃,Everyday,1,KNEAD,반죽하다,2,교체
+NEITHER,둘 다 아닌,Everyday,2,NEITHER,둘 다 아닌,1,수준 재분류
+NOODLES,면 요리,Everyday,1,SUSPEND,중단하다·매달다,2,교체
+NORMAL,평범한,Everyday,1,ASPIRE,열망하다,2,교체
+NOTEBOOK,공책,Everyday,1,CRUTCH,목발,2,교체
+NOVEL,소설·새로운,Everyday,2,NOVEL,소설·새로운,1,수준 재분류
+NURSERY,어린이집·묘목장,Everyday,2,NURSERY,어린이집·묘목장,1,수준 재분류
+NUT,견과,Everyday,1,NOURISHING,영양가 있는,2,교체
+OCCASION,경우·행사,Everyday,2,OCCASION,경우·행사,1,수준 재분류
+OFFEND,기분을 상하게 하다,Everyday,2,OFFEND,기분을 상하게 하다,1,수준 재분류
+OFFICE,사무실,Everyday,1,DETACH,분리하다,2,교체
+OIL,기름,Everyday,1,BLOCKAGE,막힘·폐색,2,교체
+OLIVE,올리브,Everyday,2,POINTLESS,무의미한,2,교체
+ONCE,한 번·한때,Everyday,1,TRANSPLANT,이식하다·이식,2,교체
+OPERATE,작동하다·운영하다,Everyday,2,OPERATE,작동하다·운영하다,1,수준 재분류
+OPINION,의견,Everyday,2,OPINION,의견,1,수준 재분류
+ORIGIN,기원·출발지,Everyday,2,ORIGIN,기원·출발지,1,수준 재분류
+ORIGINAL,원래의·원본,Everyday,2,ORIGINAL,원래의·원본,1,수준 재분류
+OTHER,다른,Everyday,1,HEARTFELT,진심 어린,2,교체
+OUTPUT,출력·생산량,Everyday,2,OUTPUT,출력·생산량,1,수준 재분류
+OVERTIME,초과 근무,Everyday,2,OVERTIME,초과 근무,1,수준 재분류
+OWE,빚지다·갚아야 하다,Everyday,2,OWE,빚지다·갚아야 하다,1,수준 재분류
+PACKAGING,포장,Everyday,2,PACKAGING,포장,1,수준 재분류
+PAINKILLER,진통제,Everyday,2,PAINKILLER,진통제,1,수준 재분류
+PAINT,페인트·칠하다,Everyday,1,GRACIOUS,상냥한·품위 있는,2,교체
+PAJAMAS,잠옷,Everyday,1,EFFORTLESS,수월한,2,교체
+PANCAKE,팬케이크,Everyday,1,OVERREACT,과잉 반응하다,2,교체
+PAPERWORK,서류 작업,Everyday,2,PAPERWORK,서류 작업,1,수준 재분류
+PARTNER,동반자,Everyday,2,PARTNER,동반자,1,수준 재분류
+PASS,통과하다·이용권,Everyday,1,VENTILATE,환기시키다,2,교체
+PASTA,파스타,Everyday,1,UNTANGLE,얽힌 것을 풀다,2,교체
+PATTERN,무늬·반복되는 유형,Everyday,2,PATTERN,무늬·반복되는 유형,1,수준 재분류
+PEANUT,땅콩,Everyday,1,EDITORIAL,사설·편집의,2,교체
+PECAN,피칸,Everyday,2,GRAFFITI,낙서 벽화,2,교체
+PERFUME,향수,Everyday,2,PERFUME,향수,1,수준 재분류
+PERSON,사람,Everyday,1,REPETITIVE,반복적인,2,교체
+PET,반려동물,Everyday,1,TWITCH,경련하다·움찔하다,2,교체
+PHRASE,구절·표현,Everyday,2,PHRASE,구절·표현,1,수준 재분류
+PICKLE,피클,Everyday,2,SOBER,술에 취하지 않은·진지한,2,교체
+PILE,더미,Everyday,2,HEIGHTEN,높이다·강화하다,2,교체
+PILLOW,베개,Everyday,1,VIOLATION,위반,2,교체
+PINCH,한 꼬집,Everyday,2,PINCH,한 꼬집,1,수준 재분류
+PINEAPPLE,파인애플,Everyday,2,INFRARED,적외선의,2,교체
+PIPE,파이프,Everyday,1,WEARY,지친,2,교체
+PITCHER,물주전자·투수,Everyday,2,FRANCHISE,가맹 사업·가맹권,2,교체
+PLAN,계획·계획하다,Everyday,1,NUTRIENT,영양소,2,교체
+PLATE,접시,Everyday,1,PENDING,미결의·대기 중인,2,교체
+PLUG,플러그,Everyday,1,CONQUER,정복하다·극복하다,2,교체
+PLUM,자두,Everyday,2,OVERTAKE,추월하다,2,교체
+POCKET,주머니,Everyday,1,BIOLOGICAL,생물학적인,2,교체
+POLISH,광을 내다,Everyday,2,POLISH,광을 내다,1,수준 재분류
+POLITE,예의 바른,Everyday,2,POLITE,예의 바른,1,수준 재분류
+POLLUTE,오염시키다,Everyday,2,POLLUTE,오염시키다,1,수준 재분류
+POPCORN,팝콘,Everyday,1,MIMIC,흉내 내다,2,교체
+POPULAR,인기 있는,Everyday,1,LEGACY,유산,2,교체
+PORK,돼지고기,Everyday,1,AQUATIC,수중의·수생의,2,교체
+PORTION,1인분·분량,Everyday,2,PORTION,1인분·분량,1,수준 재분류
+POSTPONE,연기하다,Everyday,2,POSTPONE,연기하다,1,수준 재분류
+POTATO,감자,Everyday,1,DIAMETER,지름,2,교체
+POWDER,가루,Everyday,1,LINGER,오래 머물다,2,교체
+PRAY,기도하다,Everyday,2,DAMPEN,축축하게 하다·약화하다,2,교체
+PRESSURE,압력·부담,Everyday,2,PRESSURE,압력·부담,1,수준 재분류
+PRETTY,예쁜·꽤,Everyday,1,FERMENT,발효시키다,2,교체
+PRINTER,프린터,Everyday,2,PRINTER,프린터,1,수준 재분류
+PROBLEM,문제,Everyday,1,GUTTER,배수로·홈통,2,교체
+PROJECT,계획·프로젝트,Everyday,1,NONSTICK,달라붙지 않는,2,교체
+PROMISE,약속,Everyday,1,IMMUNE,면역의·영향받지 않는,2,교체
+PROMOTE,홍보하다·촉진하다,Everyday,2,PROMOTE,홍보하다·촉진하다,1,수준 재분류
+PROOF,증거,Everyday,2,PROOF,증거,1,수준 재분류
+PUBLIC,공공의,Everyday,1,UPBRINGING,양육·가정교육,2,교체
+PUDDING,푸딩,Everyday,2,PHARMACIST,약사,2,교체
+PUMPKIN,호박,Everyday,2,BEARABLE,견딜 만한,2,교체
+PURE,순수한,Everyday,1,HYPHEN,하이픈·붙임표,2,교체
+PURSE,지갑·핸드백,Everyday,2,THERMOSTAT,온도 조절기,2,교체
+PUZZLE,퍼즐,Everyday,1,ECOLOGY,생태학,2,교체
+QUICKLY,빠르게,Everyday,1,APPLICANT,지원자,2,교체
+RACE,경주,Everyday,1,REPAYMENT,상환,2,교체
+RADIO,라디오,Everyday,1,SUBSTANCE,물질·본질,2,교체
+RADISH,무,Everyday,2,CLARITY,명료함,2,교체
+RAISE,올리다,Everyday,2,RAISE,올리다,1,수준 재분류
+RAISIN,건포도,Everyday,2,MODULAR,모듈식의,2,교체
+RARE,드문·덜 익힌,Everyday,2,RARE,드문·덜 익힌,1,수준 재분류
+RASH,발진,Everyday,2,RASH,발진,1,수준 재분류
+REALIZE,깨닫다,Everyday,2,REALIZE,깨닫다,1,수준 재분류
+REALLY,정말로,Everyday,1,OUTGROW,자라서 작아지게 되다,2,교체
+REASON,이유,Everyday,1,NUMBNESS,감각 마비,2,교체
+RECEIVE,받다,Everyday,1,GASP,헐떡이다,2,교체
+RECOVER,회복하다,Everyday,2,RECOVER,회복하다,1,수준 재분류
+RECYCLING,재활용,Everyday,2,RECYCLING,재활용,1,수준 재분류
+REFILL,리필·다시 채우다,Everyday,2,REFILL,리필·다시 채우다,1,수준 재분류
+REFUSE,거절하다,Everyday,2,REFUSE,거절하다,1,수준 재분류
+REHEAT,다시 데우다,Everyday,2,REHEAT,다시 데우다,1,수준 재분류
+RELAX,긴장을 풀다,Everyday,1,OPAQUE,불투명한,2,교체
+REPEAT,반복하다,Everyday,1,TEMPTATION,유혹,2,교체
+RIBS,갈비,Everyday,2,RANDOMIZE,무작위로 배열하다,2,교체
+RINSE,헹구다,Everyday,2,RINSE,헹구다,1,수준 재분류
+RIVAL,경쟁자,Everyday,2,RIVAL,경쟁자,1,수준 재분류
+ROUTINE,일상·일과,Everyday,2,ROUTINE,일상·일과,1,수준 재분류
+RUB,문지르다,Everyday,2,DEDUCT,공제하다,2,교체
+RUBBER,고무,Everyday,1,LOGBOOK,일지·운행 기록부,2,교체
+SAD,슬픈,Everyday,1,CLOSURE,폐쇄·종결,2,교체
+SALAD,샐러드,Everyday,1,FURNISH,가구를 갖추다·제공하다,2,교체
+SALE,판매·할인 행사,Everyday,1,METALLIC,금속의,2,교체
+SALMON,연어,Everyday,2,ANXIOUSLY,불안하게,2,교체
+SALON,미용실,Everyday,2,SALON,미용실,1,수준 재분류
+SANDWICH,샌드위치,Everyday,1,UTILIZE,활용하다,2,교체
+SAUCE,소스,Everyday,1,HABITUAL,습관적인,2,교체
+SAUSAGE,소시지,Everyday,2,EMERGING,떠오르는·새로 생겨나는,2,교체
+SAVE,절약하다·저장하다·구하다,Everyday,1,PEPPERMINT,페퍼민트,2,교체
+SCAR,흉터,Everyday,2,SCAR,흉터,1,수준 재분류
+SCARF,스카프,Everyday,2,SLUGGISH,둔한·무기력한,2,교체
+SCENE,장면,Everyday,2,SCENE,장면,1,수준 재분류
+SCENT,향기·냄새,Everyday,2,SCENT,향기·냄새,1,수준 재분류
+SCIENCE,과학,Everyday,1,INTACT,손상되지 않은,2,교체
+SCISSORS,가위,Everyday,1,BARGAINING,흥정·교섭,2,교체
+SCRATCH,긁다,Everyday,2,SCRATCH,긁다,1,수준 재분류
+SCREW,나사,Everyday,2,TRANSMIT,전송하다·전염시키다,2,교체
+SEEK,찾다,Everyday,2,SEEK,찾다,1,수준 재분류
+SELF,자기 자신,Everyday,1,OBEDIENT,순종적인,2,교체
+SHAME,수치심,Everyday,2,SHAME,수치심,1,수준 재분류
+SHAMPOO,샴푸,Everyday,1,LAWSUIT,소송,2,교체
+SHAPE,모양,Everyday,1,FRANTIC,정신없이 다급한,2,교체
+SHARP,날카로운,Everyday,1,EMPATHIZE,공감하다,2,교체
+SHELF,선반,Everyday,1,INTENSIFY,강화하다,2,교체
+SHINE,빛나다,Everyday,1,SALIVA,침·타액,2,교체
+SHOT,주사·촬영·술 한 잔,Everyday,1,BREATHABLE,통기성이 좋은,2,교체
+SHOULD,~하는 것이 좋다·~해야 한다,Everyday,1,DISREGARD,무시하다,2,교체
+SHRIMP,새우,Everyday,1,RESISTANT,저항하는·내성이 있는,2,교체
+SHRINK,줄어들다,Everyday,2,SHRINK,줄어들다,1,수준 재분류
+SIGH,한숨 쉬다,Everyday,2,MOURNING,애도,2,교체
+SILENT,조용한,Everyday,1,PARCHED,바싹 마른·목이 몹시 마른,2,교체
+SILK,비단,Everyday,1,UNVEIL,공개하다,2,교체
+SINGLE,하나의·독신의,Everyday,1,AUTOMATED,자동화된,2,교체
+SINK,싱크대·가라앉다,Everyday,1,HAZARDOUS,위험한,2,교체
+SIZE,사이즈,Everyday,1,GAUZE,거즈,2,교체
+SKIN,피부,Everyday,1,COMMISSION,수수료·위원회,2,교체
+SKIRT,치마,Everyday,1,ABSENTEE,결석자·불참자,2,교체
+SLEEVES,소매,Everyday,2,EFFICIENCY,효율,2,교체
+SLIGHT,약간의,Everyday,2,SLIGHT,약간의,1,수준 재분류
+SLIPPERS,슬리퍼,Everyday,2,UNIFORMLY,균일하게,2,교체
+SLOWLY,천천히,Everyday,1,CRUMBLE,부스러지다,2,교체
+COMPACT,작고 간편한,Everyday,2,COMPACT,작고 간편한,1,수준 재분류
+SNACK,간식,Everyday,1,GROSS,총액의·역겨운,2,교체
+SNEAKERS,운동화,Everyday,1,TELEWORK,원격 근무,2,교체
+SNEEZE,재채기,Everyday,2,SNEEZE,재채기,1,수준 재분류
+SOCCER,축구,Everyday,1,INSULATE,단열하다·절연하다,2,교체
+SOCIAL,사회적인·사교적인,Everyday,2,SOCIAL,사회적인·사교적인,1,수준 재분류
+SOCKS,양말,Everyday,1,MISSPELL,철자를 잘못 쓰다,2,교체
+SOFA,소파,Everyday,1,PATRON,고객·후원자,2,교체
+GENTLE,부드러운·온화한,Everyday,2,GENTLE,부드러운·온화한,1,수준 재분류
+SORE,아픈·쓰라린,Everyday,1,FABLE,우화,2,교체
+SORT,종류·분류하다,Everyday,1,LIFESPAN,수명,2,교체
+SOUP,수프,Everyday,1,INTEGRITY,정직성·완전성,3,교체
+SPACE,공간·우주,Everyday,1,LIVELIHOOD,생계,3,교체
+SPARE,여분의·아끼다,Everyday,2,SPARE,여분의·아끼다,1,수준 재분류
+SPEAK,말하다,Everyday,1,TACTFUL,요령 있고 배려하는,3,교체
+SPEND,돈을 쓰다·시간을 보내다,Everyday,1,VERSATILE,다재다능한·다용도의,3,교체
+SPICES,향신료,Everyday,2,REMEDIAL,보충의·교정의,3,교체
+SPICY,매운,Everyday,1,TRANSCRIBE,기록하다·옮겨 적다,3,교체
+SPINACH,시금치,Everyday,2,MALAISE,막연한 불편함·불쾌감,3,교체
+SPREAD,펴 바르다·퍼지다,Everyday,2,SPREAD,펴 바르다·퍼지다,1,수준 재분류
+STAIN,얼룩·얼룩지게 하다,Everyday,2,STAIN,얼룩·얼룩지게 하다,1,수준 재분류
+STAPLER,스테이플러,Everyday,2,GRAPPLE,씨름하다·맞서다,3,교체
+STEADY,꾸준한,Everyday,2,STEADY,꾸준한,1,수준 재분류
+STEAK,스테이크,Everyday,1,UNDERMINE,약화시키다,3,교체
+STEP,걸음,Everyday,1,ARCHIVAL,기록 보관의,3,교체
+STICK,막대기·붙다,Everyday,1,DEGRADE,저하시키다·비하하다,3,교체
+STICKER,스티커,Everyday,1,FORGERY,위조·위조품,3,교체
+STORAGE,보관,Everyday,2,STORAGE,보관,1,수준 재분류
+STOVE,레인지·난로,Everyday,1,BIODEGRADE,생분해되다,3,교체
+STRAP,끈,Everyday,2,PROSECUTE,기소하다,3,교체
+STRICT,엄격한,Everyday,2,STRICT,엄격한,1,수준 재분류
+STRIKE,치다·파업,Everyday,2,STRIKE,치다·파업,1,수준 재분류
+SUBSCRIBE,구독하다,Everyday,2,SUBSCRIBE,구독하다,1,수준 재분류
+SUGAR,설탕,Everyday,1,ERRATIC,불규칙한,3,교체
+SUPPLEMENT,보충제·보충하다,Everyday,2,SUPPLEMENT,보충제·보충하다,1,수준 재분류
+SUSHI,초밥,Everyday,1,JUDICIOUS,현명한·신중한,3,교체
+SWEATER,스웨터,Everyday,1,CARTILAGE,연골,3,교체
+SWING,흔들리다,Everyday,1,KUDOS,칭찬·찬사,3,교체
+SWITCH,스위치·바꾸다,Everyday,1,VOLATILE,변동성이 큰·휘발성의,3,교체
+SYRUP,시럽,Everyday,2,HARASSMENT,괴롭힘,3,교체
+TABLET,알약·태블릿,Everyday,1,INTRIGUE,흥미를 자극하다,3,교체
+TALE,이야기,Everyday,2,LEGALITY,합법성,3,교체
+TALL,키가 큰,Everyday,1,OBSTRUCT,방해하다·막다,3,교체
+TANK,탱크·수조,Everyday,1,QUANDARY,난처한 상황,3,교체
+TAPE,테이프,Everyday,1,NEUTRALIZE,중화하다,3,교체
+TASTE,맛·맛보다,Everyday,1,WITHHOLD,보류하다,3,교체
+TASTY,맛있는,Everyday,1,STAGNANT,정체된,3,교체
+TEACH,가르치다,Everyday,1,REFUTE,논박하다,3,교체
+TENANT,세입자,Everyday,2,TENANT,세입자,1,수준 재분류
+TEST,시험,Everyday,1,CONTENTION,논쟁·주장,3,교체
+GRATEFUL,감사하는,Everyday,2,GRATEFUL,감사하는,1,수준 재분류
+THANKFUL,고마워하는,Everyday,2,THANKFUL,고마워하는,1,수준 재분류
+THEME,주제,Everyday,2,THEME,주제,1,수준 재분류
+THIEF,도둑,Everyday,1,AFTERMATH,여파·후유증,3,교체
+THREAD,실,Everyday,1,STEREOTYPE,고정관념,3,교체
+THROAT,목구멍,Everyday,1,BROKERAGE,중개업·중개 수수료,3,교체
+TIGHT,꽉 끼는,Everyday,1,HYPOTHESIS,가설,3,교체
+TIMER,타이머,Everyday,1,OBLIGATORY,의무적인,3,교체
+TIN,주석·통조림 캔,Everyday,2,PALATABLE,맛이 좋은·받아들일 만한,3,교체
+TISSUE,휴지·조직,Everyday,1,UNABATED,수그러들지 않은,3,교체
+TOASTER,토스터,Everyday,2,NEGLIGENT,부주의한,3,교체
+TOFU,두부,Everyday,1,DESOLATE,황량한·쓸쓸한,3,교체
+TOILET,화장실·변기,Everyday,1,INOCULATE,접종하다,3,교체
+TOMATO,토마토,Everyday,1,KERATIN,케라틴,3,교체
+TONE,어조,Everyday,2,TONE,어조,1,수준 재분류
+TONGUE,혀,Everyday,1,VIABILITY,실현 가능성·생존력,3,교체
+TOOTHBRUSH,칫솔,Everyday,1,FACADE,건물 정면·겉모습,3,교체
+TOOTHPASTE,치약,Everyday,1,QUOTA,할당량,3,교체
+TOUCH,만지다,Everyday,1,TAMPER,함부로 만지다·조작하다,3,교체
+TOXIC,독성이 있는,Everyday,2,TOXIC,독성이 있는,1,수준 재분류
+INTEREST,관심·이자,Everyday,2,INTEREST,관심·이자,1,수준 재분류
+TRADE,거래·무역,Everyday,2,TRADE,거래·무역,1,수준 재분류
+TRAINER,훈련 지도자,Everyday,2,TRAINER,훈련 지도자,1,수준 재분류
+TRASH,쓰레기,Everyday,1,ENVISION,상상하다·구상하다,3,교체
+TREAT,대하다·치료하다·대접하다,Everyday,2,TREAT,대하다·치료하다·대접하다,1,수준 재분류
+TROUBLE,문제·곤란,Everyday,1,LONGEVITY,장수·수명,3,교체
+TROUSERS,바지,Everyday,1,MISGIVINGS,의구심·불안,3,교체
+TRUCK,화물차,Everyday,1,GRUELING,몹시 힘든,3,교체
+TRUTH,진실,Everyday,1,WHIMSICAL,기발하고 변덕스러운,3,교체
+TUBE,관,Everyday,1,PREVALENT,널리 퍼진,3,교체
+TUNA,참치,Everyday,1,AMBIGUOUS,모호한,3,교체
+TURKEY,칠면조,Everyday,1,NUANCE,미묘한 차이,3,교체
+TURMERIC,강황,Everyday,2,OBLIVIOUS,알아차리지 못하는,3,교체
+TURNIP,순무,Everyday,2,BEWILDER,당황하게 하다,3,교체
+TUTOR,개인 교사·과외 교사,Everyday,2,TUTOR,개인 교사·과외 교사,1,수준 재분류
+UNDERSTAND,이해하다,Everyday,1,COUNTERACT,대응하여 상쇄하다,3,교체
+UNTIL,~까지,Everyday,1,SPARSE,드문드문한,3,교체
+UNWELL,몸이 좋지 않은,Everyday,2,UNWELL,몸이 좋지 않은,1,수준 재분류
+UPSET,속상한·화나게 하다,Everyday,1,IMPROVISE,즉흥적으로 하다,3,교체
+VACUUM,진공·진공청소기,Everyday,2,VACUUM,진공·진공청소기,1,수준 재분류
+VANILLA,바닐라,Everyday,2,VERDICT,평결·판단,3,교체
+VEGAN,완전 채식주의자·완전 채식의,Everyday,2,VEGAN,완전 채식주의자·완전 채식의,1,수준 재분류
+VEGETABLE,채소,Everyday,1,LAPSE,경과·실수·효력 상실,3,교체
+VEGGIES,채소,Everyday,2,FORTIFY,강화하다,3,교체
+VENT,환기구,Everyday,1,ERADICATE,근절하다,3,교체
+VINEGAR,식초,Everyday,2,UNREST,불안·소요,3,교체
+VIOLENT,폭력적인,Everyday,2,VIOLENT,폭력적인,1,수준 재분류
+VITAL,필수적인·매우 중요한,Everyday,2,VITAL,필수적인·매우 중요한,1,수준 재분류
+VITAMIN,비타민,Everyday,2,VITAMIN,비타민,1,수준 재분류
+VOICE,목소리,Everyday,1,RECONCILE,화해시키다·조정하다,3,교체
+VOICEMAIL,음성 메시지,Everyday,2,VOICEMAIL,음성 메시지,1,수준 재분류
+VOTE,투표하다,Everyday,2,WRETCHED,비참한,3,교체
+WAKE,깨다·깨우다,Everyday,1,MAGNITUDE,규모·중요성,3,교체
+WALNUT,호두,Everyday,2,TENABLE,유지할 수 있는·타당한,3,교체
+WANT,원하다,Everyday,1,GRIMACE,얼굴을 찡그리다,3,교체
+WAX,왁스,Everyday,2,DECIPHER,해독하다,3,교체
+WEIGHT,체중·무게,Everyday,1,HUMILIATE,굴욕감을 주다,3,교체
+WELL,잘,Everyday,1,HOSPICE,호스피스,3,교체
+WELLNESS,신체와 정신의 건강,Everyday,2,WELLNESS,신체와 정신의 건강,1,수준 재분류
+LOCATE,위치를 찾다,Everyday,2,LOCATE,위치를 찾다,1,수준 재분류
+WHIPPED,거품 낸,Everyday,2,MONOTONOUS,단조로운,3,교체
+WINE,와인,Everyday,1,ANTIDOTE,해독제,3,교체
+WIPE,닦다,Everyday,1,VASCULAR,혈관의,3,교체
+WIRELESS,무선의,Everyday,2,WIRELESS,무선의,1,수준 재분류
+ADULT,성인,Everyday,2,ADULT,성인,1,수준 재분류
+WORKOUT,운동,Everyday,2,WORKOUT,운동,1,수준 재분류
+WORTH,가치·~할 가치가 있는,Everyday,1,TESTAMENT,유언·증거,3,교체
+WOULD,~할 텐데·~해 주시겠어요?,Everyday,1,OUTWEIGH,~보다 더 중요하다,3,교체
+WRAP,포장하다,Everyday,1,NOTARIZE,공증하다,3,교체
+WRIST,손목,Everyday,1,CONTRADICT,반박하다·모순되다,3,교체
+YARD,마당,Everyday,1,REPRIMAND,질책하다,3,교체
+YOGURT,요구르트,Everyday,1,ENSUE,뒤이어 일어나다,3,교체
+ZIPPER,지퍼,Everyday,1,DEFER,미루다,3,교체

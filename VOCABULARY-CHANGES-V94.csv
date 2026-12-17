@@ -1,0 +1,162 @@
+﻿Old word,Old meaning,New word,New meaning,Tier
+CLOSE,닫다·가까운,SEALED,밀봉된,생활 실전
+FENCE,울타리,BARRIER,장벽·차단막,생활 실전
+FLOWER,꽃,FLOWERBED,화단,생활 실전
+FOREST,숲,FOOTPATH,보행로·오솔길,생활 실전
+FRONT,앞쪽,ADJACENT,인접한,심화
+GARDEN,정원,COURTYARD,안뜰,생활 실전
+MIDDLE,가운데,MIDWAY,중간에,생활 실전
+MIRROR,거울,VANITY,화장대·허영심,생활 실전
+MOON,달,MOONLIGHT,달빛,생활 실전
+MUSIC,음악,ACOUSTIC,음향의·어쿠스틱,생활 실전
+NIGHT,밤,MIDNIGHT,자정,생활 실전
+OPEN,열다·영업 중인,UNSEALED,봉인이 풀린,생활 실전
+POINT,지점·가리키다,MEETING,만남·회의,생활 실전
+PRIZE,상,REDEEM,교환하다·사용하다,심화
+MONEY,돈,EXPEND,지출하다,심화
+SHADOW,그림자,SUNSHADE,햇빛 가리개,생활 실전
+SKETCH,스케치,ILLUSTRATE,삽화로 보여 주다,심화
+SPRING,봄·샘,HOLIDAY,휴일·휴가,생활 실전
+STEM,줄기,BOLLARD,차량 진입 방지 말뚝,심화
+STORY,이야기·층,ADJOINING,인접한·이어진,심화
+SUMMER,여름,SUNSCREEN,자외선 차단제,생활 실전
+TENNIS,테니스,SPORTING,스포츠의,생활 실전
+WALK,걷다,STROLL,산책하다,생활 실전
+WALL,벽,WALKABLE,걸어서 다닐 수 있는,생활 실전
+WIDE,넓은,SPACIOUS,넓고 쾌적한,생활 실전
+WINTER,겨울,SNOWFALL,강설·눈이 내림,생활 실전
+WORLD,세계,ABOARD,탑승한·탑승하여,생활 실전
+AFTER,~후에,AFTERWARD,그 후에,생활 실전
+AFTERNOON,오후,MIDDAY,정오·한낮,생활 실전
+AGAIN,다시,RECUR,반복해서 발생하다,심화
+ALSO,또한,MOREOVER,게다가,심화
+ALWAYS,항상,CONSISTENT,일관된,심화
+BALL,공,EXERTION,노력·힘의 사용,심화
+BEAR,곰·견디다,TOLERABLE,견딜 만한,심화
+BED,침대,BEDFRAME,침대 틀,생활 실전
+BEFORE,이전에,PRIOR,이전의·사전의,생활 실전
+BEHIND,뒤에,REAR,뒤쪽,생활 실전
+BETWEEN,~사이에,MEDIATOR,중재자,심화
+BIRD,새,FEEDER,먹이통·공급 장치,생활 실전
+BLACK,검은색,FADE,색이 바래다·사라지다,생활 실전
+BLUE,파란색,HUE,색조,생활 실전
+BODY,몸,POSTURE,자세,생활 실전
+BOTTLE,병,FLASK,휴대용 병·플라스크,생활 실전
+BOY,소년,TEENAGER,십 대 청소년,생활 실전
+BREAD,빵,WHOLEMEAL,통밀로 만든,생활 실전
+BUTTER,버터,SPREADABLE,바르기 쉬운,생활 실전
+BUTTON,단추·버튼,FASTENER,잠금장치·고정구,생활 실전
+CANDY,사탕·과자,CONFECTION,과자·당과,심화
+CHILD,아이,DEPENDENT,부양가족·의존적인,생활 실전
+COIN,동전,CHANGEOVER,전환·교체,생활 실전
+COLD,차가운·감기,CHILLED,차갑게 식힌,생활 실전
+COLLEGE,대학,TUITION,수업료,생활 실전
+CUP,컵,TUMBLER,텀블러·큰 컵,생활 실전
+DEEP,깊은,DEPRESSING,우울하게 하는,심화
+DOCTOR,의사,CLINICIAN,임상의·진료 전문가,심화
+DRINK,음료·마시다,CONSUME,섭취하다·소비하다,생활 실전
+DRY,마른,DEHYDRATED,탈수된,심화
+DUST,먼지,DUSTPROOF,방진의,생활 실전
+EAR,귀,HEARING,청력·청취,생활 실전
+EARLY,이른,PROMPTLY,즉시·신속히,심화
+EARTH,지구,TERRAIN,지형,생활 실전
+EGG,달걀,QUICHE,키슈·달걀 타르트,생활 실전
+EVENING,저녁,DUSK,해 질 무렵,생활 실전
+EYE,눈,EYESIGHT,시력,생활 실전
+FACT,사실,FACTUAL,사실에 근거한,생활 실전
+FAMILY,가족,RELATION,관계·친척,생활 실전
+FIRST,첫 번째,INITIAL,처음의,생활 실전
+FISH,물고기·생선,FILLET,뼈를 발라낸 살,생활 실전
+FOOD,음식,CUISINE,요리·조리 양식,생활 실전
+FORK,포크,UTENSIL,도구·식기,생활 실전
+FRIEND,친구,ACQUAINTED,알고 지내는,심화
+FROG,개구리,PEST,해충,생활 실전
+GAME,게임,PASTIME,여가 활동,생활 실전
+GRAY,회색,NEUTRAL,중립적인·무채색의,생활 실전
+GREEN,초록색,SHADE,색조·그늘,생활 실전
+HAIR,머리카락,TRIM,다듬다,생활 실전
+HARD,단단한·어려운,RIGID,뻣뻣한·엄격한,심화
+HELLO,안녕,SALUTATION,인사말,심화
+HELP,돕다,AID,도움·돕다,생활 실전
+HOLE,구멍,PUNCTURE,구멍·구멍을 내다,심화
+HOW,어떻게,APPROACH,접근법·다가가다,생활 실전
+HUMAN,인간,PERSONNEL,직원·인원,심화
+HURRY,서두르다,URGENTLY,급히,생활 실전
+ICE,얼음,DEFROSTING,해동,생활 실전
+IDEA,생각,CONCEPT,개념,생활 실전
+JUICE,주스,DILUTED,희석된,생활 실전
+JUMP,점프하다,LEAP,뛰어오르다,생활 실전
+KEYBOARD,키보드,KEYPAD,숫자 키패드,생활 실전
+KNIFE,칼,CUTTER,절단기·커터,생활 실전
+KNOW,알다,ACQUAINT,익숙하게 하다·알리다,심화
+LADY,여성,CUSTOMARY,관례적인,심화
+LAST,마지막·지속되다,FINALIZE,마무리하다,심화
+LEAF,나뭇잎,FOLIAGE,잎·나뭇잎,심화
+LEG,다리,CALF,종아리·송아지,생활 실전
+LESS,더 적은,MINIMIZE,최소화하다,심화
+LETTER,편지·글자,SPELLING,철자,생활 실전
+LINE,줄·선,CUE,신호·단서,생활 실전
+LINK,연결·링크,HYPERLINK,하이퍼링크,생활 실전
+LOSE,잃다·지다,MISPLACE,잘못 두다,생활 실전
+MAIN,주요한,ESSENTIAL,필수적인,생활 실전
+MANY,많은,AMPLE,충분한·넉넉한,생활 실전
+MEAT,고기,MINCED,잘게 다진,생활 실전
+MILK,우유,LACTIC,젖산의,심화
+MORE,더 많이,EXCESSIVE,지나친,심화
+MORNING,아침,DAYBREAK,동틀 무렵,생활 실전
+MOUTH,입,ORAL,구강의·구두의,생활 실전
+MOVE,움직이다·이사하다,SHIFT,옮기다·교대 근무,생활 실전
+MUCH,많은·많이,PLENTIFUL,풍부한,생활 실전
+MUD,진흙,SLIPPERY,미끄러운,생활 실전
+MUG,머그잔,CARAFE,물병·유리 주전자,생활 실전
+NEXT,다음의,SUBSEQUENT,이후의·다음의,심화
+NICE,좋은,COURTEOUS,예의 바른,심화
+NURSE,간호사,CAREGIVER,돌봄 제공자,생활 실전
+OVEN,오븐,BAKEWARE,오븐용 조리 기구,생활 실전
+OVER,~위에·끝난,ABOVE,위에·초과하여,생활 실전
+PAN,프라이팬·냄비,SAUCEPAN,손잡이 달린 냄비,생활 실전
+PART,부분,COMPONENT,구성 요소,생활 실전
+PEPPER,후추·고추,SEASONING,양념,생활 실전
+PICK,고르다,SELECTIVE,선별적인,심화
+PLEASE,부디·기쁘게 하다,KINDLY,친절하게·부디,생활 실전
+PURPLE,보라색,VIBRANT,선명한·활기찬,생활 실전
+RICE,쌀·밥,RISOTTO,리소토,생활 실전
+SALT,소금,SODIUM,나트륨,생활 실전
+SCHOOL,학교,ENROLL,등록하다,생활 실전
+SHOE,신발,FOOTWEAR,신발류,생활 실전
+SKY,하늘,OVERCAST,흐린·구름이 낀,생활 실전
+SLEEP,자다,DOZE,졸다·깜빡 잠들다,생활 실전
+SMALL,작은,COMPACT,작고 간편한,생활 실전
+SOFT,부드러운,GENTLE,부드러운·온화한,생활 실전
+SORRY,미안한,REMORSE,후회·가책,심화
+SOUR,신,TANGY,톡 쏘는 새콤한 맛의,생활 실전
+SPOON,숟가락,LADLE,국자,생활 실전
+SWEET,달콤한,SUGARY,당분이 많은,생활 실전
+TEA,차,INFUSION,우려낸 음료·주입,심화
+THANK,감사하다,GRATEFUL,감사하는,생활 실전
+THANKS,감사·고마워요,THANKFUL,고마워하는,생활 실전
+THAT,그것·저것,INDICATOR,지표·표시기,생활 실전
+TODAY,오늘,CURRENTLY,현재·지금,생활 실전
+TOE,발가락,TOENAIL,발톱,생활 실전
+TOMORROW,내일,IMMINENT,임박한,심화
+TONIGHT,오늘 밤,NOCTURNAL,야간의,심화
+TOY,장난감,INTEREST,관심·이자,생활 실전
+TREE,나무,SEEDLING,묘목,생활 실전
+UNDER,아래에,UNDERLYING,근본적인·밑에 있는,심화
+WASH,씻다,LAUNDER,세탁하다,심화
+WASHBASIN,세면대,BASIN,대야·세면대,생활 실전
+WATER,물,HYDRATE,수분을 공급하다,생활 실전
+WEEK,주,BIWEEKLY,격주로·격주의,생활 실전
+WHAT,무엇,QUERY,문의·질문,생활 실전
+WHEN,언제,SCHEDULED,예정된,생활 실전
+WHERE,어디에,LOCATE,위치를 찾다,생활 실전
+WHICH,어느 것,SELECTION,선택·선정,생활 실전
+WHO,누구,RECOGNIZED,인정받은·확인된,생활 실전
+WHY,왜,RATIONALE,근거·이유,심화
+WIND,바람,GUST,돌풍,생활 실전
+WOMAN,여성,ADULT,성인,생활 실전
+WORD,단어,LEXICON,어휘·어휘집,심화
+YELLOW,노란색,DISCOLOR,변색되다,심화
+YES,네,CONFIRMED,확인된·확정된,생활 실전
+YESTERDAY,어제,RECENTLY,최근에,생활 실전
+YOUNG,젊은·어린,ADOLESCENT,청소년·청소년기의,심화

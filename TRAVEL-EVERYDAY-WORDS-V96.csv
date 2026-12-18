@@ -1,0 +1,2001 @@
+﻿English,Korean,Topic,Tier,Category,OriginalEnglish
+DEPARTURE,출발,Travel,3,공항·비행,departure
+ARRIVAL,도착,Travel,1,공항·비행,arrival
+TERMINAL,터미널,Travel,1,공항·비행,terminal
+GATE,탑승구,Travel,1,공항·비행,gate
+LAYOVER,경유 대기,Travel,3,공항·비행,layover
+NONSTOP,무정차 직항,Travel,1,공항·비행,nonstop
+CARRY-ON,기내 반입 수하물,Travel,2,공항·비행,carry-on
+OVERWEIGHT,중량 초과,Travel,3,공항·비행,overweight
+TSA,미국 교통안전청,Travel,1,공항·비행,TSA
+PAT-DOWN,몸수색,Travel,2,공항·비행,pat-down
+LIQUIDS,액체류,Travel,2,공항·비행,liquids
+AISLE SEAT,통로 좌석,Travel,3,공항·비행,aisle seat
+LEGROOM,다리 공간,Travel,2,공항·비행,legroom
+SEAT BELT,안전벨트,Travel,2,공항·비행,seat belt
+TRAY TABLE,접이식 테이블,Travel,3,공항·비행,tray table
+TURBULENCE,난기류,Travel,3,공항·비행,turbulence
+PILOT,조종사,Travel,1,공항·비행,pilot
+CAPTAIN,기장,Travel,2,공항·비행,captain
+CABIN CREW,객실 승무원,Travel,3,공항·비행,cabin crew
+JET LAG,시차 피로,Travel,2,공항·비행,jet lag
+DELAY,지연,Travel,1,공항·비행,delay
+REBOOK,재예약,Travel,3,공항·비행,rebook
+RESCHEDULE,일정 변경,Travel,3,공항·비행,reschedule
+STANDBY,대기,Travel,3,공항·비행,standby
+OVERBOOKED,초과 예약된,Travel,3,공항·비행,overbooked
+VOUCHER,"바우처, 쿠폰",Travel,3,공항·비행,voucher
+ITINERARY,여행 일정표,Travel,3,공항·비행,itinerary
+E-TICKET,전자 항공권,Travel,2,공항·비행,e-ticket
+ONE-WAY,편도,Travel,2,공항·비행,one-way
+ROUND TRIP,왕복,Travel,3,공항·비행,round trip
+FARE,운임,Travel,1,공항·비행,fare
+UPGRADE,좌석 승급,Travel,3,공항·비행,upgrade
+MILES,마일리지,Travel,1,공항·비행,miles
+LOUNGE,라운지,Travel,1,공항·비행,lounge
+DUTY-FREE,면세,Travel,2,공항·비행,duty-free
+TIME ZONE,시간대,Travel,2,공항·비행,time zone
+LANDING,착륙,Travel,1,공항·비행,landing
+TAKEOFF,이륙,Travel,1,공항·비행,takeoff
+RUNWAY,활주로,Travel,1,공항·비행,runway
+TARMAC,공항 주기장,Travel,2,공항·비행,tarmac
+SHUTTLE,셔틀버스,Travel,1,공항·비행,shuttle
+CURBSIDE,길가 승하차 구역,Travel,2,공항·비행,curbside
+DROP-OFF,내려주는 곳,Travel,2,공항·비행,drop-off
+PICK-UP,태우는 곳,Travel,2,공항·비행,pick-up
+NO-SHOW,예약 후 불참,Travel,2,공항·비행,no-show
+AIRLINE,항공사,Travel,1,공항·비행,airline
+FINAL CALL,마지막 탑승 안내,Travel,3,공항·비행,final call
+TRANSFER,환승,Travel,3,공항·비행,transfer
+STOPOVER,도중 체류,Travel,3,공항·비행,stopover
+EARPLUGS,귀마개,Travel,2,공항·비행,earplugs
+AIRFARE,항공 요금,Travel,3,공항·비행,airfare
+ALTITUDE,고도,Travel,2,공항·비행,altitude
+BAGGAGE,수하물,Travel,1,공항·비행,baggage
+BOARDING,탑승,Travel,3,공항·비행,boarding
+CABIN,객실,Travel,1,공항·비행,cabin
+COCKPIT,조종석,Travel,2,공항·비행,cockpit
+CARGO,화물,Travel,1,공항·비행,cargo
+CHARTER,전세기,Travel,2,공항·비행,charter
+DIVERTED,회항한,Travel,2,공항·비행,diverted
+FASTEN,매다,Travel,2,공항·비행,fasten
+FLIGHT,항공편,Travel,1,공항·비행,flight
+HANGAR,격납고,Travel,2,공항·비행,hangar
+JETWAY,탑승교,Travel,2,공항·비행,jetway
+KIOSK,무인 단말기,Travel,1,공항·비행,kiosk
+MANIFEST,승객 명단,Travel,3,공항·비행,manifest
+RED-EYE,야간 비행,Travel,2,공항·비행,red-eye
+REFUEL,급유하다,Travel,2,공항·비행,refuel
+REROUTE,경로 변경,Travel,2,공항·비행,reroute
+SEATBACK,좌석 등받이,Travel,2,공항·비행,seatback
+STOWAWAY,밀항자,Travel,2,공항·비행,stowaway
+UPRIGHT,똑바로 세운,Travel,2,공항·비행,upright
+WHEELCHAIR,휠체어,Travel,1,공항·비행,wheelchair
+WINGSPAN,날개 길이,Travel,2,공항·비행,wingspan
+LIFEVEST,구명조끼,Travel,2,공항·비행,lifevest
+GATEHOUSE,게이트 건물,Travel,3,공항·비행,gatehouse
+CONNECTION,연결편,Travel,3,공항·비행,connection
+CUSTOMS,세관,Travel,1,입국·세관,customs
+VISA,비자,Travel,1,입국·세관,visa
+ESTA,전자여행허가,Travel,1,입국·세관,ESTA
+VALID,유효한,Travel,1,입국·세관,valid
+EXPIRED,만료된,Travel,3,입국·세관,expired
+RENEW,갱신하다,Travel,3,입국·세관,renew
+TOURIST,관광객,Travel,1,입국·세관,tourist
+GREEN CARD,영주권,Travel,3,입국·세관,green card
+RESIDENT,거주자,Travel,3,입국·세관,resident
+CITIZEN,시민,Travel,3,입국·세관,citizen
+ALIEN,외국인,Travel,1,입국·세관,alien
+PHOTOGRAPH,사진 촬영,Travel,3,입국·세관,photograph
+INTERVIEW,면담,Travel,3,입국·세관,interview
+DECLARE,신고하다,Travel,3,입국·세관,declare
+DUTY,관세,Travel,1,입국·세관,duty
+CONTRABAND,밀수품,Travel,3,입국·세관,contraband
+QUARANTINE,검역,Travel,2,입국·세관,quarantine
+INSPECTION,검사,Travel,3,입국·세관,inspection
+SUITCASE,여행 가방,Travel,1,입국·세관,suitcase
+BELONGINGS,소지품,Travel,3,입국·세관,belongings
+CURRENCY,통화,Travel,3,입국·세관,currency
+CASH LIMIT,현금 한도,Travel,3,입국·세관,cash limit
+SPONSOR,보증인,Travel,3,입국·세관,sponsor
+I-94,입출국 기록,Travel,1,입국·세관,I-94
+SEVIS,유학생 정보 시스템,Travel,1,입국·세관,SEVIS
+EXTENSION,연장,Travel,1,입국·세관,extension
+OVERSTAY,체류 기간 초과,Travel,3,입국·세관,overstay
+ENTRY,입국,Travel,1,입국·세관,entry
+EXIT,출국,Travel,1,입국·세관,exit
+REENTRY,재입국,Travel,3,입국·세관,reentry
+COOPERATE,협조하다,Travel,3,입국·세관,cooperate
+CLEARANCE,통관,Travel,3,입국·세관,clearance
+ALIEN CARD,외국인 등록증,Travel,3,입국·세관,alien card
+ASYLUM,망명,Travel,2,입국·세관,asylum
+BIOMETRICS,생체 정보,Travel,3,입국·세관,biometrics
+BORDER,국경,Travel,1,입국·세관,border
+DOCUMENTS,서류,Travel,3,입국·세관,documents
+EXEMPT,면제된,Travel,3,입국·세관,exempt
+EXPIRE,만료되다,Travel,2,입국·세관,expire
+FOREIGNER,외국인,Travel,3,입국·세관,foreigner
+IMMIGRANT,이민자,Travel,1,입국·세관,immigrant
+INSPECT,검사하다,Travel,3,입국·세관,inspect
+NATURALIZE,귀화하다,Travel,3,입국·세관,naturalize
+RESIDENCY,거주권,Travel,3,입국·세관,residency
+STATUS,체류 자격,Travel,2,입국·세관,status
+TRANSIT,환승,Travel,1,입국·세관,transit
+RETAKE,재촬영,Travel,2,입국·세관,retake
+CHECK-IN,체크인,Travel,2,호텔·숙박,check-in
+CHECK-OUT,체크아웃,Travel,2,호텔·숙박,check-out
+FRONT DESK,프런트 데스크,Travel,3,호텔·숙박,front desk
+CONCIERGE,컨시어지,Travel,3,호텔·숙박,concierge
+BELLHOP,벨보이,Travel,2,호텔·숙박,bellhop
+VALET,발레파킹 직원,Travel,2,호텔·숙박,valet
+VACANCY,빈방,Travel,3,호텔·숙박,vacancy
+NO VACANCY,만실,Travel,3,호텔·숙박,no vacancy
+TWIN ROOM,트윈룸,Travel,2,호텔·숙박,twin room
+SUITE,스위트룸,Travel,1,호텔·숙박,suite
+OCEAN VIEW,오션뷰,Travel,3,호텔·숙박,ocean view
+CITY VIEW,시티뷰,Travel,2,호텔·숙박,city view
+NONSMOKING,금연,Travel,3,호텔·숙박,nonsmoking
+KING BED,킹사이즈 침대,Travel,2,호텔·숙박,king bed
+QUEEN BED,퀸사이즈 침대,Travel,2,호텔·숙박,queen bed
+CRIB,아기 침대,Travel,1,호텔·숙박,crib
+EXTRA BED,추가 침대,Travel,2,호텔·숙박,extra bed
+COMFORTER,이불,Travel,3,호텔·숙박,comforter
+SHEETS,침대 시트,Travel,2,호텔·숙박,sheets
+TOWELS,수건,Travel,2,호텔·숙박,towels
+TOILETRIES,세면도구,Travel,2,호텔·숙박,toiletries
+SHAMPOO,샴푸,Travel,2,호텔·숙박,shampoo
+HAIR DRYER,헤어드라이어,Travel,3,호텔·숙박,hair dryer
+MINI BAR,미니바,Travel,2,호텔·숙박,mini bar
+KEY CARD,카드키,Travel,2,호텔·숙박,key card
+SPARE KEY,여분 열쇠,Travel,2,호텔·숙박,spare key
+DEPOSIT,보증금,Travel,1,호텔·숙박,deposit
+RESORT FEE,리조트 이용료,Travel,3,호텔·숙박,resort fee
+REFUNDABLE,환불 가능한,Travel,3,호텔·숙박,refundable
+BUFFET,뷔페,Travel,1,호텔·숙박,buffet
+AMENITIES,편의시설,Travel,3,호텔·숙박,amenities
+LOBBY,로비,Travel,1,호텔·숙박,lobby
+ELEVATOR,엘리베이터,Travel,1,호텔·숙박,elevator
+FLOOR,층,Travel,1,호텔·숙박,floor
+CORRIDOR,복도,Travel,2,호텔·숙박,corridor
+BALCONY,발코니,Travel,1,호텔·숙박,balcony
+HEATING,난방,Travel,1,호텔·숙박,heating
+THERMOSTAT,온도 조절기,Travel,2,호텔·숙박,thermostat
+NOISY,시끄러운,Travel,1,호텔·숙박,noisy
+QUIET ROOM,조용한 방,Travel,3,호텔·숙박,quiet room
+CLOGGED,막힌,Travel,2,호텔·숙박,clogged
+BROKEN,고장 난,Travel,2,호텔·숙박,broken
+OUTLET,콘센트,Travel,1,호텔·숙박,outlet
+ADAPTER,변환 어댑터,Travel,1,호텔·숙박,adapter
+HOSTEL,호스텔,Travel,1,호텔·숙박,hostel
+DORMITORY,도미토리,Travel,3,호텔·숙박,dormitory
+MOTEL,모텔,Travel,1,호텔·숙박,motel
+GUEST,손님,Travel,1,호텔·숙박,guest
+WALK-IN,예약 없이 방문,Travel,2,호텔·숙박,walk-in
+COMPLAINT,불만,Travel,1,호텔·숙박,complaint
+REFUND,환불,Travel,1,호텔·숙박,refund
+GRATUITY,봉사료,Travel,3,호텔·숙박,gratuity
+AMENITY,편의시설,Travel,1,호텔·숙박,amenity
+BELLBOY,벨보이,Travel,2,호텔·숙박,bellboy
+CANCEL FEE,취소 수수료,Travel,3,호텔·숙박,cancel fee
+DAILY RATE,일일 요금,Travel,3,호텔·숙박,daily rate
+DELUXE,고급의,Travel,2,호텔·숙박,deluxe
+FACILITIES,시설,Travel,3,호텔·숙박,facilities
+FEE WAIVED,수수료 면제,Travel,3,호텔·숙박,fee waived
+GUESTROOM,객실,Travel,3,호텔·숙박,guestroom
+LODGE,숙소,Travel,1,호텔·숙박,lodge
+LODGING,숙박,Travel,3,호텔·숙박,lodging
+NIGHTLY,1박당,Travel,2,호텔·숙박,nightly
+OVERNIGHT,하룻밤,Travel,1,호텔·숙박,overnight
+PENTHOUSE,펜트하우스,Travel,3,호텔·숙박,penthouse
+PILLOWS,베개들,Travel,2,호텔·숙박,pillows
+RESERVE,예약하다,Travel,1,호텔·숙박,reserve
+RESORT,리조트,Travel,1,호텔·숙박,resort
+ROOMKEY,객실 열쇠,Travel,2,호텔·숙박,roomkey
+TURNDOWN,취침 준비 서비스,Travel,2,호텔·숙박,turndown
+BEDDING,침구,Travel,1,호텔·숙박,bedding
+RENTAL CAR,렌터카,Travel,3,교통·운전,rental car
+INSURANCE,보험,Travel,3,교통·운전,insurance
+DEDUCTIBLE,자기부담금,Travel,3,교통·운전,deductible
+MILEAGE,주행 거리,Travel,1,교통·운전,mileage
+FILL UP,가득 채우다,Travel,2,교통·운전,fill up
+REGULAR,보통 휘발유,Travel,1,교통·운전,regular
+PREMIUM,고급 휘발유,Travel,3,교통·운전,premium
+DIESEL,디젤,Travel,2,교통·운전,diesel
+SELF-SERVE,셀프 주유,Travel,3,교통·운전,self-serve
+FULL-SERVE,직원 주유,Travel,3,교통·운전,full-serve
+CAR WASH,세차장,Travel,2,교통·운전,car wash
+TIRE,타이어,Travel,1,교통·운전,tire
+FLAT TIRE,펑크 난 타이어,Travel,2,교통·운전,flat tire
+SPARE TIRE,스페어 타이어,Travel,3,교통·운전,spare tire
+JACK,잭,Travel,1,교통·운전,jack
+BATTERY,배터리,Travel,2,교통·운전,battery
+ENGINE,엔진,Travel,2,교통·운전,engine
+HOOD,보닛,Travel,1,교통·운전,hood
+TRUNK,트렁크,Travel,1,교통·운전,trunk
+WINDSHIELD,앞유리,Travel,3,교통·운전,windshield
+HEADLIGHTS,전조등,Travel,3,교통·운전,headlights
+BRAKE,브레이크,Travel,1,교통·운전,brake
+GAS PEDAL,가속 페달,Travel,2,교통·운전,gas pedal
+GEARSHIFT,기어 변속기,Travel,3,교통·운전,gearshift
+AUTOMATIC,자동 변속,Travel,3,교통·운전,automatic
+DASHBOARD,계기판,Travel,1,교통·운전,dashboard
+GPS,위성 항법 장치,Travel,1,교통·운전,GPS
+NAVIGATION,길 안내,Travel,2,교통·운전,navigation
+DIRECTIONS,"길 안내, 방향",Travel,1,교통·운전,directions
+DETOUR,우회로,Travel,1,교통·운전,detour
+SHORTCUT,지름길,Travel,2,교통·운전,shortcut
+RUSH HOUR,출퇴근 혼잡 시간,Travel,2,교통·운전,rush hour
+HIGHWAY,고속도로,Travel,1,교통·운전,highway
+FREEWAY,고속도로,Travel,1,교통·운전,freeway
+INTERSTATE,주 간 고속도로,Travel,2,교통·운전,interstate
+TOLL ROAD,유료 도로,Travel,2,교통·운전,toll road
+TOLL BOOTH,요금소,Travel,3,교통·운전,toll booth
+TOLL,통행료,Travel,1,교통·운전,toll
+E-ZPASS,전자 통행료 시스템,Travel,2,교통·운전,E-ZPass
+ON-RAMP,진입 램프,Travel,2,교통·운전,on-ramp
+OFF-RAMP,진출 램프,Travel,2,교통·운전,off-ramp
+MERGE,합류하다,Travel,1,교통·운전,merge
+LANE,차선,Travel,1,교통·운전,lane
+SHOULDER,갓길,Travel,2,교통·운전,shoulder
+MEDIAN,중앙 분리대,Travel,2,교통·운전,median
+CROSSWALK,횡단보도,Travel,1,교통·운전,crosswalk
+PEDESTRIAN,보행자,Travel,3,교통·운전,pedestrian
+SIDEWALK,인도,Travel,2,교통·운전,sidewalk
+CURB,연석,Travel,3,교통·운전,curb
+ROUNDABOUT,회전 교차로,Travel,2,교통·운전,roundabout
+STOP SIGN,정지 표지판,Travel,2,교통·운전,stop sign
+YIELD,양보하다,Travel,2,교통·운전,yield
+SPEED BUMP,과속 방지턱,Travel,3,교통·운전,speed bump
+PULL OVER,차를 세우다,Travel,2,교통·운전,pull over
+NO PARKING,주차 금지,Travel,3,교통·운전,no parking
+TOW,견인하다,Travel,1,교통·운전,tow
+TOW TRUCK,견인차,Travel,2,교통·운전,tow truck
+ACCIDENT,사고,Travel,1,교통·운전,accident
+COLLISION,충돌,Travel,3,교통·운전,collision
+DENT,움푹 들어간 곳,Travel,1,교통·운전,dent
+SCRATCH,긁힘,Travel,1,교통·운전,scratch
+BREAKDOWN,고장,Travel,3,교통·운전,breakdown
+RIDESHARE,차량 공유 호출,Travel,3,교통·운전,rideshare
+UBER,우버,Travel,1,교통·운전,Uber
+LYFT,리프트,Travel,1,교통·운전,Lyft
+TAXI,택시,Travel,1,교통·운전,taxi
+DRIVER,운전기사,Travel,2,교통·운전,driver
+PASSENGER,승객,Travel,1,교통·운전,passenger
+SUBWAY,지하철,Travel,1,교통·운전,subway
+METRO,지하철,Travel,1,교통·운전,metro
+BUS STOP,버스 정류장,Travel,2,교통·운전,bus stop
+METROCARD,뉴욕 교통카드,Travel,3,교통·운전,MetroCard
+FARE CARD,교통카드,Travel,2,교통·운전,fare card
+TURNSTILE,개찰구,Travel,3,교통·운전,turnstile
+PLATFORM,승강장,Travel,1,교통·운전,platform
+AMTRAK,미국 철도,Travel,2,교통·운전,Amtrak
+CONDUCTOR,차장,Travel,3,교통·운전,conductor
+SCHEDULE,시간표,Travel,3,교통·운전,schedule
+TIMETABLE,운행표,Travel,1,교통·운전,timetable
+TROLLEY,전차,Travel,2,교통·운전,trolley
+STREETCAR,노면 전차,Travel,3,교통·운전,streetcar
+FERRY,페리,Travel,1,교통·운전,ferry
+CRUISE,유람선 여행,Travel,1,교통·운전,cruise
+BIKE LANE,자전거 도로,Travel,2,교통·운전,bike lane
+BIKE SHARE,자전거 대여,Travel,3,교통·운전,bike share
+SCOOTER,스쿠터,Travel,2,교통·운전,scooter
+HELMET,헬멧,Travel,2,교통·운전,helmet
+DISTANCE,거리,Travel,2,교통·운전,distance
+BLOCK,블록,Travel,1,교통·운전,block
+CORNER,모퉁이,Travel,2,교통·운전,corner
+NEXT TO,옆에,Travel,2,교통·운전,next to
+BEHIND,뒤에,Travel,2,교통·운전,behind
+TURN LEFT,좌회전,Travel,2,교통·운전,turn left
+TURN RIGHT,우회전,Travel,3,교통·운전,turn right
+U-TURN,유턴,Travel,1,교통·운전,U-turn
+DEAD END,막다른 길,Travel,2,교통·운전,dead end
+CUL-DE-SAC,막다른 골목,Travel,2,교통·운전,cul-de-sac
+DOWNTOWN,도심,Travel,1,교통·운전,downtown
+UPTOWN,주택가 쪽 시내,Travel,2,교통·운전,uptown
+SUBURB,교외,Travel,2,교통·운전,suburb
+LANDMARK,랜드마크,Travel,1,교통·운전,landmark
+AIRBAG,에어백,Travel,2,교통·운전,airbag
+ALLEY,골목,Travel,1,교통·운전,alley
+AVENUE,대로,Travel,1,교통·운전,avenue
+BUMPER,범퍼,Travel,2,교통·운전,bumper
+CARPOOL,카풀,Travel,1,교통·운전,carpool
+CLUTCH,클러치,Travel,2,교통·운전,clutch
+COUPE,쿠페,Travel,1,교통·운전,coupe
+CURVE,커브,Travel,1,교통·운전,curve
+DEALER,딜러,Travel,2,교통·운전,dealer
+DIPSTICK,오일 게이지,Travel,2,교통·운전,dipstick
+EXHAUST,배기가스,Travel,3,교통·운전,exhaust
+FREIGHT,화물,Travel,2,교통·운전,freight
+HYBRID,하이브리드,Travel,2,교통·운전,hybrid
+HITCHHIKE,히치하이킹,Travel,2,교통·운전,hitchhike
+IGNITION,시동,Travel,2,교통·운전,ignition
+JUNCTION,분기점,Travel,1,교통·운전,junction
+LUG NUTS,바퀴 너트,Travel,2,교통·운전,lug nuts
+MECHANIC,정비사,Travel,2,교통·운전,mechanic
+MUFFLER,소음기,Travel,2,교통·운전,muffler
+OIL CHANGE,엔진오일 교환,Travel,3,교통·운전,oil change
+OVERPASS,고가도로,Travel,2,교통·운전,overpass
+POTHOLE,도로 패임,Travel,2,교통·운전,pothole
+RADIATOR,라디에이터,Travel,2,교통·운전,radiator
+REVERSE,후진,Travel,2,교통·운전,reverse
+ROADWORK,도로 공사,Travel,2,교통·운전,roadwork
+ROOF RACK,루프 랙,Travel,2,교통·운전,roof rack
+SEDAN,세단,Travel,1,교통·운전,sedan
+STALL,시동이 꺼지다,Travel,1,교통·운전,stall
+SUNROOF,선루프,Travel,2,교통·운전,sunroof
+TAILGATE,뒤차 밀착 주행,Travel,2,교통·운전,tailgate
+TUNNEL,터널,Travel,2,교통·운전,tunnel
+TURNPIKE,유료 고속도로,Travel,2,교통·운전,turnpike
+UNDERPASS,지하도,Travel,1,교통·운전,underpass
+WAGON,왜건,Travel,2,교통·운전,wagon
+YIELD SIGN,양보 표지,Travel,3,교통·운전,yield sign
+EXIT RAMP,출구 램프,Travel,2,교통·운전,exit ramp
+BLIND SPOT,사각지대,Travel,3,교통·운전,blind spot
+TAILPIPE,배기관,Travel,2,교통·운전,tailpipe
+WAIT TIME,대기 시간,Everyday,2,식당·음식,wait time
+HOSTESS,여성 안내 직원,Everyday,2,식당·음식,hostess
+WAITER,웨이터,Everyday,2,식당·음식,waiter
+WAITRESS,웨이트리스,Everyday,2,식당·음식,waitress
+SERVER,서버,Everyday,2,식당·음식,server
+BUSBOY,테이블 치우는 직원,Everyday,2,식당·음식,busboy
+BARTENDER,바텐더,Everyday,3,식당·음식,bartender
+SPECIALS,오늘의 특선,Everyday,2,식당·음식,specials
+APPETIZER,전채 요리,Everyday,3,식당·음식,appetizer
+STARTER,애피타이저,Everyday,2,식당·음식,starter
+ENTREE,메인 요리,Everyday,2,식당·음식,entree
+SIDE DISH,곁들임 요리,Everyday,2,식당·음식,side dish
+DESSERT,디저트,Everyday,1,식당·음식,dessert
+BEVERAGE,음료,Everyday,3,식당·음식,beverage
+REFILL,리필,Everyday,1,식당·음식,refill
+BOTTOMLESS,무제한 리필,Everyday,3,식당·음식,bottomless
+TAP WATER,수돗물,Everyday,2,식당·음식,tap water
+HOUSE WINE,하우스 와인,Everyday,3,식당·음식,house wine
+RED WINE,레드 와인,Everyday,2,식당·음식,red wine
+WHITE WINE,화이트 와인,Everyday,3,식당·음식,white wine
+DRAFT BEER,생맥주,Everyday,3,식당·음식,draft beer
+COCKTAIL,칵테일,Everyday,2,식당·음식,cocktail
+HAPPY HOUR,할인 시간대,Everyday,3,식당·음식,happy hour
+CHECK,계산서,Everyday,1,식당·음식,check
+TO GO,포장,Everyday,1,식당·음식,to go
+TAKEOUT,포장,Everyday,2,식당·음식,takeout
+TAKE-AWAY,포장,Everyday,2,식당·음식,take-away
+DRIVE-THRU,드라이브스루,Everyday,3,식당·음식,drive-thru
+DINE-IN,매장 식사,Everyday,2,식당·음식,dine-in
+ORDER,주문하다,Everyday,1,식당·음식,order
+RECOMMEND,추천하다,Everyday,3,식당·음식,recommend
+POPULAR,인기 있는,Everyday,2,식당·음식,popular
+PORTION,1인분,Everyday,1,식당·음식,portion
+MEDIUM,미디엄,Everyday,2,식당·음식,medium
+WELL DONE,웰던,Everyday,2,식당·음식,well done
+OVER EASY,양쪽 살짝 익힌 계란,Everyday,2,식당·음식,over easy
+SCRAMBLED,스크램블,Everyday,3,식당·음식,scrambled
+POACHED,수란,Everyday,2,식당·음식,poached
+OMELET,오믈렛,Everyday,2,식당·음식,omelet
+PANCAKE,팬케이크,Everyday,2,식당·음식,pancake
+WAFFLE,와플,Everyday,2,식당·음식,waffle
+SAUSAGE,소시지,Everyday,2,식당·음식,sausage
+BAGEL,베이글,Everyday,1,식당·음식,bagel
+OATMEAL,오트밀,Everyday,2,식당·음식,oatmeal
+CEREAL,시리얼,Everyday,2,식당·음식,cereal
+GRANOLA,그래놀라,Everyday,2,식당·음식,granola
+YOGURT,요거트,Everyday,2,식당·음식,yogurt
+BRUNCH,브런치,Everyday,2,식당·음식,brunch
+SANDWICH,샌드위치,Everyday,2,식당·음식,sandwich
+FRIES,감자튀김,Everyday,1,식당·음식,fries
+HOT DOG,핫도그,Everyday,2,식당·음식,hot dog
+NACHOS,나초,Everyday,2,식당·음식,nachos
+QUESADILLA,케사디야,Everyday,3,식당·음식,quesadilla
+BURRITO,부리토,Everyday,2,식당·음식,burrito
+SALSA,살사,Everyday,1,식당·음식,salsa
+GUACAMOLE,과카몰리,Everyday,3,식당·음식,guacamole
+TORTILLA,토르티야,Everyday,2,식당·음식,tortilla
+CRUST,피자 도우,Everyday,1,식당·음식,crust
+THIN CRUST,얇은 도우,Everyday,3,식당·음식,thin crust
+DEEP DISH,두꺼운 도우,Everyday,2,식당·음식,deep dish
+TOPPING,토핑,Everyday,2,식당·음식,topping
+PEPPERONI,페퍼로니,Everyday,3,식당·음식,pepperoni
+MUSHROOM,버섯,Everyday,2,식당·음식,mushroom
+OLIVES,올리브,Everyday,2,식당·음식,olives
+PASTA,파스타,Everyday,1,식당·음식,pasta
+SPAGHETTI,스파게티,Everyday,2,식당·음식,spaghetti
+LASAGNA,라자냐,Everyday,2,식당·음식,lasagna
+MEATBALLS,미트볼,Everyday,3,식당·음식,meatballs
+STEAK,스테이크,Everyday,1,식당·음식,steak
+RIBEYE,립아이,Everyday,2,식당·음식,ribeye
+SIRLOIN,설로인,Everyday,2,식당·음식,sirloin
+PORK CHOP,돼지갈비 구이,Everyday,2,식당·음식,pork chop
+GRILLED,구운,Everyday,2,식당·음식,grilled
+ROASTED,오븐에 구운,Everyday,2,식당·음식,roasted
+BAKED,구운,Everyday,1,식당·음식,baked
+FRIED,튀긴,Everyday,1,식당·음식,fried
+STEAMED,찐,Everyday,2,식당·음식,steamed
+SAUTEED,볶은,Everyday,2,식당·음식,sauteed
+SMOKED,훈제한,Everyday,2,식당·음식,smoked
+BARBECUE,바비큐,Everyday,2,식당·음식,barbecue
+BBQ SAUCE,바비큐 소스,Everyday,2,식당·음식,BBQ sauce
+SEAFOOD,해산물,Everyday,2,식당·음식,seafood
+SHRIMP,새우,Everyday,2,식당·음식,shrimp
+LOBSTER,바닷가재,Everyday,2,식당·음식,lobster
+OYSTER,굴,Everyday,2,식당·음식,oyster
+SALMON,연어,Everyday,2,식당·음식,salmon
+SUSHI,스시,Everyday,1,식당·음식,sushi
+BROTH,육수,Everyday,1,식당·음식,broth
+DRESSING,드레싱,Everyday,2,식당·음식,dressing
+RANCH,랜치 드레싱,Everyday,1,식당·음식,ranch
+SIDE SALAD,사이드 샐러드,Everyday,3,식당·음식,side salad
+COLESLAW,코울슬로,Everyday,2,식당·음식,coleslaw
+CORNBREAD,옥수수빵,Everyday,3,식당·음식,cornbread
+GRAVY,그레이비 소스,Everyday,2,식당·음식,gravy
+KETCHUP,케첩,Everyday,2,식당·음식,ketchup
+MUSTARD,머스타드,Everyday,2,식당·음식,mustard
+HOT SAUCE,핫소스,Everyday,2,식당·음식,hot sauce
+CONDIMENTS,양념류,Everyday,3,식당·음식,condiments
+NAPKIN,냅킨,Everyday,2,식당·음식,napkin
+UTENSILS,식기류,Everyday,2,식당·음식,utensils
+SILVERWARE,은식기,Everyday,3,식당·음식,silverware
+CHOPSTICKS,젓가락,Everyday,2,식당·음식,chopsticks
+STRAW,빨대,Everyday,1,식당·음식,straw
+TO-GO BOX,포장 용기,Everyday,2,식당·음식,to-go box
+DOGGY BAG,남은 음식 포장,Everyday,2,식당·음식,doggy bag
+CHEESECAKE,치즈케이크,Everyday,3,식당·음식,cheesecake
+BROWNIE,브라우니,Everyday,2,식당·음식,brownie
+APPLE PIE,애플파이,Everyday,2,식당·음식,apple pie
+ICE CREAM,아이스크림,Everyday,2,식당·음식,ice cream
+SUNDAE,선데,Everyday,2,식당·음식,sundae
+MILKSHAKE,밀크셰이크,Everyday,2,식당·음식,milkshake
+CUPCAKE,컵케이크,Everyday,2,식당·음식,cupcake
+DONUT,도넛,Everyday,1,식당·음식,donut
+MUFFIN,머핀,Everyday,2,식당·음식,muffin
+CROISSANT,크루아상,Everyday,2,식당·음식,croissant
+LATTE,라떼,Everyday,2,식당·음식,latte
+CAPPUCCINO,카푸치노,Everyday,2,식당·음식,cappuccino
+ESPRESSO,에스프레소,Everyday,2,식당·음식,espresso
+AMERICANO,아메리카노,Everyday,3,식당·음식,americano
+DECAF,디카페인,Everyday,2,식당·음식,decaf
+COLD BREW,콜드브루,Everyday,2,식당·음식,cold brew
+OAT MILK,귀리 우유,Everyday,2,식당·음식,oat milk
+SKIM MILK,탈지우유,Everyday,2,식당·음식,skim milk
+WHOLE MILK,전유,Everyday,3,식당·음식,whole milk
+CREAMER,커피 크림,Everyday,2,식당·음식,creamer
+SWEETENER,감미료,Everyday,2,식당·음식,sweetener
+SUGAR-FREE,무설탕,Everyday,3,식당·음식,sugar-free
+SMOOTHIE,스무디,Everyday,2,식당·음식,smoothie
+LEMONADE,레모네이드,Everyday,2,식당·음식,lemonade
+DIET SODA,다이어트 소다,Everyday,2,식당·음식,diet soda
+HERBAL TEA,허브차,Everyday,3,식당·음식,herbal tea
+ICED TEA,아이스티,Everyday,2,식당·음식,iced tea
+VEGETARIAN,채식주의자,Everyday,3,식당·음식,vegetarian
+VEGAN,비건,Everyday,1,식당·음식,vegan
+DAIRY-FREE,유제품 무첨가,Everyday,3,식당·음식,dairy-free
+PEANUT,땅콩,Everyday,2,식당·음식,peanut
+SHELLFISH,갑각류,Everyday,3,식당·음식,shellfish
+ALLERGIC,알레르기가 있는,Everyday,1,식당·음식,allergic
+BLAND,싱거운,Everyday,1,식당·음식,bland
+BITTER,쓴,Everyday,2,식당·음식,bitter
+TANGY,톡 쏘는,Everyday,2,식당·음식,tangy
+SAVORY,감칠맛 나는,Everyday,2,식당·음식,savory
+GREASY,느끼한,Everyday,2,식당·음식,greasy
+CRISPY,바삭한,Everyday,2,식당·음식,crispy
+CRUNCHY,아삭한,Everyday,2,식당·음식,crunchy
+JUICY,육즙 많은,Everyday,2,식당·음식,juicy
+TENDER,부드러운,Everyday,3,식당·음식,tender
+CHEWY,쫄깃한,Everyday,1,식당·음식,chewy
+TOUGH,질긴,Everyday,1,식당·음식,tough
+OVERCOOKED,너무 익은,Everyday,3,식당·음식,overcooked
+STALE,오래된,Everyday,1,식당·음식,stale
+ROTTEN,썩은,Everyday,2,식당·음식,rotten
+DELICIOUS,맛있는,Everyday,3,식당·음식,delicious
+TASTELESS,맛없는,Everyday,3,식당·음식,tasteless
+FILLING,배부르게 하는,Everyday,2,식당·음식,filling
+STARVING,몹시 배고픈,Everyday,2,식당·음식,starving
+STUFFED,배불리 먹은,Everyday,2,식당·음식,stuffed
+AL DENTE,알덴테,Everyday,2,식당·음식,al dente
+AROMA,향,Everyday,1,식당·음식,aroma
+BATTER,반죽,Everyday,2,식당·음식,batter
+BISCUIT,비스킷,Everyday,2,식당·음식,biscuit
+BLEND,섞다,Everyday,1,식당·음식,blend
+BROIL,굽다,Everyday,1,식당·음식,broil
+CAFETERIA,구내식당,Everyday,3,식당·음식,cafeteria
+CARRYOUT,포장 판매,Everyday,2,식당·음식,carryout
+CASSEROLE,캐서롤,Everyday,2,식당·음식,casserole
+CHOWDER,차우더,Everyday,2,식당·음식,chowder
+CIDER,사이더,Everyday,1,식당·음식,cider
+COMBO,세트 메뉴,Everyday,1,식당·음식,combo
+CRAVINGS,갈망,Everyday,2,식당·음식,cravings
+CRISP,바삭한,Everyday,1,식당·음식,crisp
+CUISINE,요리,Everyday,2,식당·음식,cuisine
+CUTLERY,칼붙이,Everyday,1,식당·음식,cutlery
+DINER,간이식당,Everyday,1,식당·음식,diner
+DOUGH,밀가루 반죽,Everyday,1,식당·음식,dough
+FILLET,필레,Everyday,2,식당·음식,fillet
+FRITTER,튀김,Everyday,2,식당·음식,fritter
+GARNISH,고명,Everyday,2,식당·음식,garnish
+GLAZE,글레이즈,Everyday,1,식당·음식,glaze
+GRILL,굽다,Everyday,1,식당·음식,grill
+GUMBO,검보,Everyday,1,식당·음식,gumbo
+HEARTY,푸짐한,Everyday,2,식당·음식,hearty
+JERKY,육포,Everyday,1,식당·음식,jerky
+LEFTOVERS,남은 음식,Everyday,3,식당·음식,leftovers
+MARINADE,양념장,Everyday,2,식당·음식,marinade
+MINCE,다지다,Everyday,1,식당·음식,mince
+MOCHA,모카,Everyday,1,식당·음식,mocha
+NOODLES,국수,Everyday,2,식당·음식,noodles
+NUTMEG,육두구,Everyday,2,식당·음식,nutmeg
+PICKLE,피클,Everyday,2,식당·음식,pickle
+PITCHER,주전자,Everyday,2,식당·음식,pitcher
+PLATTER,큰 접시,Everyday,2,식당·음식,platter
+PRETZEL,프레첼,Everyday,2,식당·음식,pretzel
+PUDDING,푸딩,Everyday,2,식당·음식,pudding
+RAMEN,라멘,Everyday,1,식당·음식,ramen
+ROAST,굽다,Everyday,1,식당·음식,roast
+SCOOP,한 숟갈,Everyday,1,식당·음식,scoop
+SEASONING,양념,Everyday,2,식당·음식,seasoning
+SKEWER,꼬치,Everyday,2,식당·음식,skewer
+SORBET,셔벗,Everyday,2,식당·음식,sorbet
+SPICE,향신료,Everyday,1,식당·음식,spice
+STIR-FRY,볶음,Everyday,2,식당·음식,stir-fry
+SYRUP,시럽,Everyday,1,식당·음식,syrup
+VINEGAR,식초,Everyday,2,식당·음식,vinegar
+WHISK,휘젓다,Everyday,1,식당·음식,whisk
+BREW PUB,맥주집,Everyday,2,식당·음식,brew pub
+CREAMY,크림 같은,Everyday,2,식당·음식,creamy
+FLAKY,바삭한,Everyday,1,식당·음식,flaky
+SIZZLING,지글거리는,Everyday,2,식당·음식,sizzling
+CRUMBS,부스러기,Everyday,2,식당·음식,crumbs
+LEFTOVER,남은,Everyday,1,식당·음식,leftover
+DRUGSTORE,드럭스토어,Everyday,2,쇼핑·의류,drugstore
+GIFT SHOP,기념품 가게,Everyday,2,쇼핑·의류,gift shop
+SOUVENIR,기념품,Everyday,1,쇼핑·의류,souvenir
+BOUTIQUE,부티크,Everyday,2,쇼핑·의류,boutique
+CHECKOUT,계산대,Everyday,1,쇼핑·의류,checkout
+CASHIER,계산원,Everyday,1,쇼핑·의류,cashier
+BASKET,바구니,Everyday,2,쇼핑·의류,basket
+AISLE,통로,Everyday,1,쇼핑·의류,aisle
+SHELF,선반,Everyday,1,쇼핑·의류,shelf
+PRICE TAG,가격표,Everyday,2,쇼핑·의류,price tag
+BARCODE,바코드,Everyday,2,쇼핑·의류,barcode
+RECEIPT,영수증,Everyday,1,쇼핑·의류,receipt
+PAPER BAG,종이봉투,Everyday,2,쇼핑·의류,paper bag
+BAGGING,짐 담기,Everyday,2,쇼핑·의류,bagging
+SUBTOTAL,소계,Everyday,3,쇼핑·의류,subtotal
+TOTAL,합계,Everyday,1,쇼핑·의류,total
+TAX,세금,Everyday,1,쇼핑·의류,tax
+SALES TAX,판매세,Everyday,2,쇼핑·의류,sales tax
+BEFORE TAX,세전,Everyday,3,쇼핑·의류,before tax
+AFTER TAX,세후,Everyday,2,쇼핑·의류,after tax
+CHANGE,거스름돈,Everyday,1,쇼핑·의류,change
+QUARTER,25센트 동전,Everyday,2,쇼핑·의류,quarter
+NICKEL,5센트 동전,Everyday,2,쇼핑·의류,nickel
+PENNY,1센트 동전,Everyday,1,쇼핑·의류,penny
+DEBIT CARD,체크카드,Everyday,3,쇼핑·의류,debit card
+TAP TO PAY,태그 결제,Everyday,2,쇼핑·의류,tap to pay
+APPLE PAY,애플페이,Everyday,2,쇼핑·의류,Apple Pay
+SWIPE,긁다,Everyday,1,쇼핑·의류,swipe
+PIN,비밀번호,Everyday,1,쇼핑·의류,PIN
+DECLINED,승인 거부된,Everyday,2,쇼핑·의류,declined
+GIFT CARD,상품권,Everyday,2,쇼핑·의류,gift card
+PROMO CODE,프로모션 코드,Everyday,3,쇼핑·의류,promo code
+SALE,할인 판매,Everyday,1,쇼핑·의류,sale
+MARKDOWN,가격 인하,Everyday,2,쇼핑·의류,markdown
+ON SALE,할인 중인,Everyday,2,쇼핑·의류,on sale
+BOGO,1+1 행사,Everyday,1,쇼핑·의류,BOGO
+BUNDLE,묶음 상품,Everyday,1,쇼핑·의류,bundle
+RAIN CHECK,재입고 시 할인 보장권,Everyday,3,쇼핑·의류,rain check
+DOORBUSTER,특가 상품,Everyday,3,쇼핑·의류,doorbuster
+BARGAIN,싸게 산 물건,Everyday,3,쇼핑·의류,bargain
+STEAL,거저나 다름없는 물건,Everyday,1,쇼핑·의류,steal
+OVERPRICED,지나치게 비싼,Everyday,3,쇼핑·의류,overpriced
+AFFORDABLE,가격이 알맞은,Everyday,1,쇼핑·의류,affordable
+CHEAP,싼,Everyday,1,쇼핑·의류,cheap
+EXPENSIVE,비싼,Everyday,3,쇼핑·의류,expensive
+PRICEY,값비싼,Everyday,2,쇼핑·의류,pricey
+WORTH IT,그만한 가치가 있는,Everyday,2,쇼핑·의류,worth it
+RIP-OFF,바가지,Everyday,2,쇼핑·의류,rip-off
+HAGGLE,흥정하다,Everyday,3,쇼핑·의류,haggle
+NEGOTIATE,협상하다,Everyday,2,쇼핑·의류,negotiate
+MEMBERSHIP,회원 가입,Everyday,3,쇼핑·의류,membership
+CASHBACK,캐시백,Everyday,2,쇼핑·의류,cashback
+EXCHANGE,교환하다,Everyday,1,쇼핑·의류,exchange
+FINAL SALE,최종 판매(환불 불가),Everyday,3,쇼핑·의류,final sale
+WARRANTY,품질 보증,Everyday,3,쇼핑·의류,warranty
+GUARANTEE,보장,Everyday,3,쇼핑·의류,guarantee
+DEFECTIVE,결함이 있는,Everyday,2,쇼핑·의류,defective
+FAULTY,불량의,Everyday,2,쇼핑·의류,faulty
+DAMAGED,손상된,Everyday,3,쇼핑·의류,damaged
+IN STOCK,재고 있음,Everyday,2,쇼핑·의류,in stock
+SOLD OUT,매진,Everyday,2,쇼핑·의류,sold out
+BACKORDER,입고 대기 주문,Everyday,2,쇼핑·의류,backorder
+AVAILABLE,구매 가능한,Everyday,1,쇼핑·의류,available
+TRY ON,입어 보다,Everyday,1,쇼핑·의류,try on
+SIZE,사이즈,Everyday,1,쇼핑·의류,size
+SMALL,스몰,Everyday,1,쇼핑·의류,small
+LARGE,라지,Everyday,1,쇼핑·의류,large
+PETITE,작은 체형용,Everyday,2,쇼핑·의류,petite
+PLUS SIZE,큰 사이즈,Everyday,2,쇼핑·의류,plus size
+TIGHT,꽉 끼는,Everyday,1,쇼핑·의류,tight
+LOOSE,헐렁한,Everyday,1,쇼핑·의류,loose
+BAGGY,통 큰,Everyday,1,쇼핑·의류,baggy
+OVERSIZED,오버사이즈,Everyday,3,쇼핑·의류,oversized
+FITTED,몸에 맞는,Everyday,2,쇼핑·의류,fitted
+SLIM FIT,슬림핏,Everyday,2,쇼핑·의류,slim fit
+RUNS SMALL,작게 나오는,Everyday,3,쇼핑·의류,runs small
+RUNS LARGE,크게 나오는,Everyday,3,쇼핑·의류,runs large
+HEM,옷단,Everyday,1,쇼핑·의류,hem
+SLEEVE,소매,Everyday,2,쇼핑·의류,sleeve
+COLLAR,옷깃,Everyday,2,쇼핑·의류,collar
+ZIPPER,지퍼,Everyday,2,쇼핑·의류,zipper
+BUTTON,단추,Everyday,2,쇼핑·의류,button
+POCKET,주머니,Everyday,2,쇼핑·의류,pocket
+FABRIC,천,Everyday,1,쇼핑·의류,fabric
+MATERIAL,소재,Everyday,3,쇼핑·의류,material
+COTTON,면,Everyday,2,쇼핑·의류,cotton
+LINEN,리넨,Everyday,1,쇼핑·의류,linen
+WOOL,울,Everyday,1,쇼핑·의류,wool
+SILK,실크,Everyday,1,쇼핑·의류,silk
+LEATHER,가죽,Everyday,2,쇼핑·의류,leather
+SUEDE,스웨이드,Everyday,1,쇼핑·의류,suede
+POLYESTER,폴리에스터,Everyday,3,쇼핑·의류,polyester
+DENIM,데님,Everyday,1,쇼핑·의류,denim
+CASHMERE,캐시미어,Everyday,2,쇼핑·의류,cashmere
+FLEECE,플리스,Everyday,2,쇼핑·의류,fleece
+NYLON,나일론,Everyday,1,쇼핑·의류,nylon
+SPANDEX,스판덱스,Everyday,2,쇼핑·의류,spandex
+WATERPROOF,방수의,Everyday,3,쇼핑·의류,waterproof
+BREATHABLE,통기성 좋은,Everyday,2,쇼핑·의류,breathable
+STRETCHY,신축성 있는,Everyday,2,쇼핑·의류,stretchy
+ITCHY,가려운,Everyday,1,쇼핑·의류,itchy
+SCRATCHY,까끌까끌한,Everyday,2,쇼핑·의류,scratchy
+T-SHIRT,티셔츠,Everyday,2,쇼핑·의류,T-shirt
+BLOUSE,블라우스,Everyday,2,쇼핑·의류,blouse
+SWEATER,스웨터,Everyday,2,쇼핑·의류,sweater
+CARDIGAN,카디건,Everyday,2,쇼핑·의류,cardigan
+HOODIE,후드티,Everyday,2,쇼핑·의류,hoodie
+SWEATSHIRT,맨투맨,Everyday,3,쇼핑·의류,sweatshirt
+TANK TOP,민소매,Everyday,2,쇼핑·의류,tank top
+BLAZER,블레이저,Everyday,2,쇼핑·의류,blazer
+PARKA,파카,Everyday,1,쇼핑·의류,parka
+RAINCOAT,비옷,Everyday,2,쇼핑·의류,raincoat
+VEST,조끼,Everyday,1,쇼핑·의류,vest
+SUIT,정장,Everyday,1,쇼핑·의류,suit
+TUXEDO,턱시도,Everyday,2,쇼핑·의류,tuxedo
+JEANS,청바지,Everyday,1,쇼핑·의류,jeans
+TROUSERS,바지,Everyday,2,쇼핑·의류,trousers
+LEGGINGS,레깅스,Everyday,2,쇼핑·의류,leggings
+SWEATPANTS,트레이닝 바지,Everyday,3,쇼핑·의류,sweatpants
+JOGGERS,조거팬츠,Everyday,2,쇼핑·의류,joggers
+OVERALLS,멜빵바지,Everyday,2,쇼핑·의류,overalls
+PAJAMAS,잠옷,Everyday,2,쇼핑·의류,pajamas
+ROBE,가운,Everyday,2,쇼핑·의류,robe
+UNDERWEAR,속옷,Everyday,3,쇼핑·의류,underwear
+BOXERS,트렁크 팬티,Everyday,2,쇼핑·의류,boxers
+BRIEFS,삼각팬티,Everyday,2,쇼핑·의류,briefs
+TIGHTS,타이츠,Everyday,2,쇼핑·의류,tights
+STOCKINGS,스타킹,Everyday,3,쇼핑·의류,stockings
+SCARF,스카프,Everyday,1,쇼핑·의류,scarf
+MITTENS,벙어리장갑,Everyday,2,쇼핑·의류,mittens
+BEANIE,비니,Everyday,2,쇼핑·의류,beanie
+SUNGLASSES,선글라스,Everyday,3,쇼핑·의류,sunglasses
+BOW TIE,나비넥타이,Everyday,2,쇼핑·의류,bow tie
+WALLET,지갑,Everyday,1,쇼핑·의류,wallet
+PURSE,핸드백,Everyday,1,쇼핑·의류,purse
+HANDBAG,핸드백,Everyday,1,쇼핑·의류,handbag
+BACKPACK,배낭,Everyday,2,쇼핑·의류,backpack
+TOTE BAG,토트백,Everyday,2,쇼핑·의류,tote bag
+FANNY PACK,힙색,Everyday,3,쇼핑·의류,fanny pack
+SNEAKERS,운동화,Everyday,2,쇼핑·의류,sneakers
+BOOTS,부츠,Everyday,1,쇼핑·의류,boots
+SANDALS,샌들,Everyday,2,쇼핑·의류,sandals
+FLIP-FLOPS,조리,Everyday,3,쇼핑·의류,flip-flops
+HEELS,하이힐,Everyday,1,쇼핑·의류,heels
+FLATS,플랫슈즈,Everyday,1,쇼핑·의류,flats
+LOAFERS,로퍼,Everyday,2,쇼핑·의류,loafers
+SLIPPERS,슬리퍼,Everyday,2,쇼핑·의류,slippers
+INSOLE,깔창,Everyday,2,쇼핑·의류,insole
+SHOELACES,신발끈,Everyday,3,쇼핑·의류,shoelaces
+JEWELRY,보석류,Everyday,1,쇼핑·의류,jewelry
+NECKLACE,목걸이,Everyday,2,쇼핑·의류,necklace
+BRACELET,팔찌,Everyday,2,쇼핑·의류,bracelet
+EARRINGS,귀걸이,Everyday,2,쇼핑·의류,earrings
+PERFUME,향수,Everyday,1,쇼핑·의류,perfume
+COLOGNE,남성용 향수,Everyday,2,쇼핑·의류,cologne
+MAKEUP,화장품,Everyday,1,쇼핑·의류,makeup
+LIPSTICK,립스틱,Everyday,2,쇼핑·의류,lipstick
+FOUNDATION,파운데이션,Everyday,3,쇼핑·의류,foundation
+MASCARA,마스카라,Everyday,2,쇼핑·의류,mascara
+EYELINER,아이라이너,Everyday,2,쇼핑·의류,eyeliner
+BLUSH,볼터치,Everyday,2,쇼핑·의류,blush
+SUNSCREEN,자외선 차단제,Everyday,1,쇼핑·의류,sunscreen
+FACE WASH,세안제,Everyday,2,쇼핑·의류,face wash
+CLEANSER,클렌저,Everyday,2,쇼핑·의류,cleanser
+SERUM,세럼,Everyday,1,쇼핑·의류,serum
+TONER,토너,Everyday,1,쇼핑·의류,toner
+RAZOR,면도기,Everyday,2,쇼핑·의류,razor
+DEODORANT,데오도란트,Everyday,2,쇼핑·의류,deodorant
+TOOTHPASTE,치약,Everyday,3,쇼핑·의류,toothpaste
+TOOTHBRUSH,칫솔,Everyday,3,쇼핑·의류,toothbrush
+MOUTHWASH,구강청결제,Everyday,3,쇼핑·의류,mouthwash
+TISSUE,휴지,Everyday,2,쇼핑·의류,tissue
+DETERGENT,세제,Everyday,1,쇼핑·의류,detergent
+BLEACH,표백제,Everyday,2,쇼핑·의류,bleach
+DISH SOAP,주방 세제,Everyday,2,쇼핑·의류,dish soap
+SPONGE,스펀지,Everyday,2,쇼핑·의류,sponge
+TRASH BAG,쓰레기봉투,Everyday,2,쇼핑·의류,trash bag
+BATTERIES,건전지,Everyday,3,쇼핑·의류,batteries
+LIGHT BULB,전구,Everyday,3,쇼핑·의류,light bulb
+CHARGER,충전기,Everyday,1,쇼핑·의류,charger
+PHONE CASE,휴대폰 케이스,Everyday,3,쇼핑·의류,phone case
+EARBUDS,이어폰,Everyday,2,쇼핑·의류,earbuds
+HEADPHONES,헤드폰,Everyday,3,쇼핑·의류,headphones
+ACCESSORY,액세서리,Everyday,3,쇼핑·의류,accessory
+APPAREL,의류,Everyday,2,쇼핑·의류,apparel
+BROWSE,둘러보다,Everyday,2,쇼핑·의류,browse
+BULK,대량,Everyday,1,쇼핑·의류,bulk
+CATALOG,카탈로그,Everyday,1,쇼핑·의류,catalog
+CLERK,점원,Everyday,1,쇼핑·의류,clerk
+COLLECTION,컬렉션,Everyday,3,쇼핑·의류,collection
+COSMETICS,화장품,Everyday,1,쇼핑·의류,cosmetics
+CUSTOM,맞춤의,Everyday,1,쇼핑·의류,custom
+FITTING,가봉,Everyday,2,쇼핑·의류,fitting
+FOOTWEAR,신발류,Everyday,2,쇼핑·의류,footwear
+GARMENT,의복,Everyday,2,쇼핑·의류,garment
+GIFT WRAP,선물 포장,Everyday,2,쇼핑·의류,gift wrap
+IMPORTED,수입된,Everyday,2,쇼핑·의류,imported
+INVENTORY,재고,Everyday,3,쇼핑·의류,inventory
+KNITWEAR,니트류,Everyday,2,쇼핑·의류,knitwear
+LAYAWAY,분할 예약,Everyday,2,쇼핑·의류,layaway
+LOGO,로고,Everyday,1,쇼핑·의류,logo
+MERCHANT,상인,Everyday,3,쇼핑·의류,merchant
+MINI,작은,Everyday,1,쇼핑·의류,mini
+MALL,쇼핑몰,Everyday,1,쇼핑·의류,mall
+OUTFIT,옷차림,Everyday,1,쇼핑·의류,outfit
+PACKAGING,포장,Everyday,1,쇼핑·의류,packaging
+PATTERNED,무늬 있는,Everyday,3,쇼핑·의류,patterned
+POLO,폴로셔츠,Everyday,1,쇼핑·의류,polo
+RACK,진열대,Everyday,1,쇼핑·의류,rack
+REFUNDS,환불,Everyday,2,쇼핑·의류,refunds
+SHIPPING,배송,Everyday,2,쇼핑·의류,shipping
+SHOPPER,쇼핑객,Everyday,2,쇼핑·의류,shopper
+SHOWROOM,전시장,Everyday,2,쇼핑·의류,showroom
+SIZING,사이즈 체계,Everyday,2,쇼핑·의류,sizing
+SLACKS,슬랙스,Everyday,2,쇼핑·의류,slacks
+STITCH,바느질,Everyday,2,쇼핑·의류,stitch
+STRIPES,줄무늬,Everyday,2,쇼핑·의류,stripes
+SUPPLY,공급,Everyday,2,쇼핑·의류,supply
+TAILORED,맞춤 제작한,Everyday,2,쇼핑·의류,tailored
+TRENDY,유행하는,Everyday,1,쇼핑·의류,trendy
+TUX,턱시도,Everyday,1,쇼핑·의류,tux
+UNIFORM,제복,Everyday,3,쇼핑·의류,uniform
+WHOLESALE,도매,Everyday,3,쇼핑·의류,wholesale
+WRAPPING,포장지,Everyday,2,쇼핑·의류,wrapping
+CHECKERED,체크무늬,Everyday,3,쇼핑·의류,checkered
+BRANDED,브랜드의,Everyday,2,쇼핑·의류,branded
+PEAK,절정,Everyday,1,쇼핑·의류,peak
+E-COMMERCE,전자상거래,Everyday,3,온라인 쇼핑·배송,e-commerce
+WEBSITE,웹사이트,Everyday,2,온라인 쇼핑·배송,website
+ACCOUNT,계정,Everyday,2,온라인 쇼핑·배송,account
+SIGN UP,가입하다,Everyday,2,온라인 쇼핑·배송,sign up
+LOG IN,로그인하다,Everyday,1,온라인 쇼핑·배송,log in
+SIGN OUT,로그아웃하다,Everyday,2,온라인 쇼핑·배송,sign out
+USERNAME,사용자 이름,Everyday,2,온라인 쇼핑·배송,username
+PASSWORD,비밀번호,Everyday,2,온라인 쇼핑·배송,password
+WISH LIST,위시리스트,Everyday,2,온라인 쇼핑·배송,wish list
+BUY NOW,바로 구매,Everyday,2,온라인 쇼핑·배송,buy now
+IN TRANSIT,배송 중,Everyday,3,온라인 쇼핑·배송,in transit
+DELIVERED,배송 완료,Everyday,3,온라인 쇼핑·배송,delivered
+PACKAGE,소포,Everyday,1,온라인 쇼핑·배송,package
+PARCEL,소포,Everyday,2,온라인 쇼핑·배송,parcel
+SHIPMENT,배송물,Everyday,2,온라인 쇼핑·배송,shipment
+CARRIER,운송업체,Everyday,2,온라인 쇼핑·배송,carrier
+COURIER,택배 기사,Everyday,1,온라인 쇼핑·배송,courier
+USPS,미국 우체국,Everyday,1,온라인 쇼핑·배송,USPS
+UPS,UPS 택배,Everyday,1,온라인 쇼핑·배송,UPS
+FEDEX,페덱스,Everyday,1,온라인 쇼핑·배송,FedEx
+DHL,DHL,Everyday,1,온라인 쇼핑·배송,DHL
+IMPORT TAX,수입세,Everyday,3,온라인 쇼핑·배송,import tax
+PAYPAL,페이팔,Everyday,2,온라인 쇼핑·배송,PayPal
+FREE TRIAL,무료 체험,Everyday,3,온라인 쇼핑·배송,free trial
+AUTO-RENEW,자동 갱신,Everyday,3,온라인 쇼핑·배송,auto-renew
+COOKIES,쿠키,Everyday,2,온라인 쇼핑·배송,cookies
+ACCEPT ALL,모두 수락,Everyday,3,온라인 쇼핑·배송,accept all
+NEWSLETTER,뉴스레터,Everyday,3,온라인 쇼핑·배송,newsletter
+LIVE CHAT,실시간 채팅,Everyday,2,온라인 쇼핑·배송,live chat
+CHATBOT,챗봇,Everyday,2,온라인 쇼핑·배송,chatbot
+FAQ,자주 묻는 질문,Everyday,1,온라인 쇼핑·배송,FAQ
+CONTACT US,문의하기,Everyday,3,온라인 쇼핑·배송,contact us
+DIMENSIONS,치수,Everyday,3,온라인 쇼핑·배송,dimensions
+WEIGHT,무게,Everyday,2,온라인 쇼핑·배송,weight
+HELPFUL,도움이 되는,Everyday,2,온라인 쇼핑·배송,helpful
+SPONSORED,광고,Everyday,3,온라인 쇼핑·배송,sponsored
+TOP RATED,최고 평점,Everyday,2,온라인 쇼핑·배송,top rated
+TRENDING,인기 급상승,Everyday,2,온라인 쇼핑·배송,trending
+COMPARE,비교하다,Everyday,2,온라인 쇼핑·배송,compare
+FILTER,필터,Everyday,1,온라인 쇼핑·배송,filter
+SORT BY,정렬 기준,Everyday,2,온라인 쇼핑·배송,sort by
+PRICE DROP,가격 하락,Everyday,3,온라인 쇼핑·배송,price drop
+SELLER,판매자,Everyday,2,온라인 쇼핑·배송,seller
+AUTHENTIC,정품의,Everyday,3,온라인 쇼핑·배송,authentic
+SECONDHAND,중고의,Everyday,3,온라인 쇼핑·배송,secondhand
+PRE-OWNED,중고의,Everyday,2,온라인 쇼핑·배송,pre-owned
+OPEN BOX,개봉 상품,Everyday,2,온라인 쇼핑·배송,open box
+LIKE NEW,거의 새것,Everyday,2,온라인 쇼핑·배송,like new
+CONDITION,상태,Everyday,3,온라인 쇼핑·배송,condition
+AS IS,있는 그대로,Everyday,1,온라인 쇼핑·배송,as is
+ALERT,알림,Everyday,1,온라인 쇼핑·배송,alert
+BADGE,배지,Everyday,1,온라인 쇼핑·배송,badge
+CODES,코드,Everyday,1,온라인 쇼핑·배송,codes
+DEALS,특가,Everyday,1,온라인 쇼핑·배송,deals
+DISPATCH,발송,Everyday,3,온라인 쇼핑·배송,dispatch
+DROPSHIP,직배송,Everyday,2,온라인 쇼핑·배송,dropship
+EXPRESS,특급,Everyday,1,온라인 쇼핑·배송,express
+FLASH SALE,반짝 세일,Everyday,3,온라인 쇼핑·배송,flash sale
+GIFT NOTE,선물 메시지,Everyday,2,온라인 쇼핑·배송,gift note
+HANDLING,취급,Everyday,2,온라인 쇼핑·배송,handling
+MAILER,메일 발송자,Everyday,2,온라인 쇼핑·배송,mailer
+NOTIFY,알리다,Everyday,3,온라인 쇼핑·배송,notify
+PACKING,포장,Everyday,2,온라인 쇼핑·배송,packing
+PREORDER,예약 구매,Everyday,2,온라인 쇼핑·배송,preorder
+PROMO,프로모션,Everyday,1,온라인 쇼핑·배송,promo
+REFUNDED,환불된,Everyday,2,온라인 쇼핑·배송,refunded
+RESEND,재전송,Everyday,2,온라인 쇼핑·배송,resend
+REWARDS,보상,Everyday,2,온라인 쇼핑·배송,rewards
+TRACKING,추적,Everyday,2,온라인 쇼핑·배송,tracking
+UPSELL,추가 판매,Everyday,2,온라인 쇼핑·배송,upsell
+WISHLIST,위시리스트,Everyday,2,온라인 쇼핑·배송,wishlist
+UNBOXING,개봉기,Everyday,2,온라인 쇼핑·배송,unboxing
+REBATE,리베이트,Everyday,2,온라인 쇼핑·배송,rebate
+BALANCE,잔액,Everyday,1,은행·돈·세금,balance
+WITHDRAW,인출하다,Everyday,3,은행·돈·세금,withdraw
+ATM,현금자동입출금기,Everyday,1,은행·돈·세금,ATM
+ATM FEE,ATM 수수료,Everyday,2,은행·돈·세금,ATM fee
+ZELLE,젤 송금 서비스,Everyday,1,은행·돈·세금,Zelle
+VENMO,벤모,Everyday,1,은행·돈·세금,Venmo
+STATEMENT,명세서,Everyday,3,은행·돈·세금,statement
+PENDING,처리 중인,Everyday,2,은행·돈·세금,pending
+POSTED,처리 완료된,Everyday,2,은행·돈·세금,posted
+OVERDRAFT,당좌 대월,Everyday,3,은행·돈·세금,overdraft
+INTEREST,이자,Everyday,1,은행·돈·세금,interest
+APR,연이율,Everyday,1,은행·돈·세금,APR
+DUE DATE,납부 기한,Everyday,3,은행·돈·세금,due date
+LATE FEE,연체료,Everyday,3,은행·돈·세금,late fee
+ANNUAL FEE,연회비,Everyday,3,은행·돈·세금,annual fee
+DISPUTE,이의 제기,Everyday,3,은행·돈·세금,dispute
+CHARGEBACK,카드 결제 취소 청구,Everyday,3,은행·돈·세금,chargeback
+SCAM,사기,Everyday,1,은행·돈·세금,scam
+PHISHING,피싱,Everyday,3,은행·돈·세금,phishing
+SUSPICIOUS,수상한,Everyday,1,은행·돈·세금,suspicious
+CARDHOLDER,카드 소지자,Everyday,3,은행·돈·세금,cardholder
+EXPIRATION,만료,Everyday,3,은행·돈·세금,expiration
+CVV,카드 보안 코드,Everyday,1,은행·돈·세금,CVV
+LOAN,대출,Everyday,1,은행·돈·세금,loan
+MORTGAGE,주택담보대출,Everyday,3,은행·돈·세금,mortgage
+LENDER,대출 기관,Everyday,2,은행·돈·세금,lender
+BORROWER,차용인,Everyday,3,은행·돈·세금,borrower
+COLLATERAL,담보,Everyday,3,은행·돈·세금,collateral
+BUDGET,예산,Everyday,1,은행·돈·세금,budget
+EXPENSE,지출,Everyday,3,은행·돈·세금,expense
+INCOME,수입,Everyday,1,은행·돈·세금,income
+SALARY,급여,Everyday,1,은행·돈·세금,salary
+PAYCHECK,급여 수표,Everyday,3,은행·돈·세금,paycheck
+BONUS,보너스,Everyday,1,은행·돈·세금,bonus
+OVERTIME,초과 근무,Everyday,1,은행·돈·세금,overtime
+RAISE,급여 인상,Everyday,1,은행·돈·세금,raise
+TAX RETURN,세금 신고,Everyday,3,은행·돈·세금,tax return
+TAX REFUND,세금 환급,Everyday,3,은행·돈·세금,tax refund
+INCOME TAX,소득세,Everyday,3,은행·돈·세금,income tax
+W-2,근로소득 원천징수 영수증,Everyday,1,은행·돈·세금,W-2
+SSN,사회보장번호,Everyday,1,은행·돈·세금,SSN
+ITIN,개인납세자번호,Everyday,1,은행·돈·세금,ITIN
+IRS,미국 국세청,Everyday,1,은행·돈·세금,IRS
+DEDUCTION,공제,Everyday,3,은행·돈·세금,deduction
+EXEMPTION,면세,Everyday,3,은행·돈·세금,exemption
+ACCOUNTANT,회계사,Everyday,3,은행·돈·세금,accountant
+INVOICE,청구서,Everyday,3,은행·돈·세금,invoice
+PAYABLE,지불해야 할,Everyday,3,은행·돈·세금,payable
+RECEIVABLE,받을 수 있는,Everyday,3,은행·돈·세금,receivable
+PAY STUB,급여 명세서,Everyday,3,은행·돈·세금,pay stub
+UTILITIES,공과금,Everyday,3,은행·돈·세금,utilities
+FEE,수수료,Everyday,1,은행·돈·세금,fee
+SURCHARGE,추가 요금,Everyday,3,은행·돈·세금,surcharge
+INVEST,투자하다,Everyday,2,은행·돈·세금,invest
+DIVIDEND,배당금,Everyday,3,은행·돈·세금,dividend
+RETIREMENT,은퇴,Everyday,3,은행·돈·세금,retirement
+PENSION,연금,Everyday,1,은행·돈·세금,pension
+401K,미국 퇴직연금,Everyday,1,은행·돈·세금,401k
+COVERAGE,보장 범위,Everyday,3,은행·돈·세금,coverage
+NOTARY,공증인,Everyday,2,은행·돈·세금,notary
+NOTARIZE,공증하다,Everyday,3,은행·돈·세금,notarize
+SIGNATURE,서명,Everyday,3,은행·돈·세금,signature
+WITNESS,증인,Everyday,3,은행·돈·세금,witness
+ACCRUE,누적되다,Everyday,2,은행·돈·세금,accrue
+ASSET,자산,Everyday,1,은행·돈·세금,asset
+AUDIT,감사,Everyday,1,은행·돈·세금,audit
+BANKRUPT,파산한,Everyday,3,은행·돈·세금,bankrupt
+BOUNCED,부도난,Everyday,3,은행·돈·세금,bounced
+BROKER,중개인,Everyday,2,은행·돈·세금,broker
+CHEQUE,수표,Everyday,2,은행·돈·세금,cheque
+CREDITOR,채권자,Everyday,3,은행·돈·세금,creditor
+DEBT,빚,Everyday,1,은행·돈·세금,debt
+DEBIT,인출,Everyday,1,은행·돈·세금,debit
+DEFAULT,채무 불이행,Everyday,3,은행·돈·세금,default
+DUES,회비,Everyday,1,은행·돈·세금,dues
+EARNINGS,소득,Everyday,3,은행·돈·세금,earnings
+EQUITY,지분,Everyday,2,은행·돈·세금,equity
+ESCROW,제3자 예치,Everyday,2,은행·돈·세금,escrow
+FISCAL,재정의,Everyday,2,은행·돈·세금,fiscal
+FUND,기금,Everyday,1,은행·돈·세금,fund
+GRANT,보조금,Everyday,1,은행·돈·세금,grant
+GROSS,총액,Everyday,2,은행·돈·세금,gross
+LEDGER,장부,Everyday,2,은행·돈·세금,ledger
+LEVY,부과하다,Everyday,1,은행·돈·세금,levy
+LIEN,유치권,Everyday,1,은행·돈·세금,lien
+LUMP SUM,일시불,Everyday,3,은행·돈·세금,lump sum
+MATURITY,만기,Everyday,3,은행·돈·세금,maturity
+NET PAY,실수령액,Everyday,2,은행·돈·세금,net pay
+PAYEE,수취인,Everyday,1,은행·돈·세금,payee
+PAYER,지불인,Everyday,1,은행·돈·세금,payer
+PAYMENT,지불,Everyday,1,은행·돈·세금,payment
+PAYROLL,급여 대장,Everyday,3,은행·돈·세금,payroll
+PROFIT,이익,Everyday,2,은행·돈·세금,profit
+REMIT,송금하다,Everyday,1,은행·돈·세금,remit
+REVENUE,수익,Everyday,3,은행·돈·세금,revenue
+ROYALTY,사용료,Everyday,3,은행·돈·세금,royalty
+SAVINGS,저축,Everyday,3,은행·돈·세금,savings
+STIPEND,수당,Everyday,3,은행·돈·세금,stipend
+SUBSIDY,보조금,Everyday,3,은행·돈·세금,subsidy
+SURPLUS,흑자,Everyday,3,은행·돈·세금,surplus
+TARIFF,관세,Everyday,3,은행·돈·세금,tariff
+TAXABLE,과세 대상의,Everyday,3,은행·돈·세금,taxable
+TELLER,은행 창구 직원,Everyday,2,은행·돈·세금,teller
+VAULT,금고,Everyday,1,은행·돈·세금,vault
+CHECKING,입출금 계좌,Everyday,3,은행·돈·세금,checking
+SIM CARD,유심 카드,Everyday,2,통신·IT·온라인 생활,SIM card
+ESIM,이심,Everyday,1,통신·IT·온라인 생활,eSIM
+DATA PLAN,데이터 요금제,Everyday,2,통신·IT·온라인 생활,data plan
+ROAMING,로밍,Everyday,1,통신·IT·온라인 생활,roaming
+SIGNAL,신호,Everyday,2,통신·IT·온라인 생활,signal
+RECEPTION,수신 상태,Everyday,1,통신·IT·온라인 생활,reception
+WI-FI,와이파이,Everyday,1,통신·IT·온라인 생활,Wi-Fi
+HOTSPOT,핫스팟,Everyday,2,통신·IT·온라인 생활,hotspot
+NETWORK,네트워크,Everyday,2,통신·IT·온라인 생활,network
+CONNECT,연결하다,Everyday,2,통신·IT·온라인 생활,connect
+DISCONNECT,연결 끊다,Everyday,1,통신·IT·온라인 생활,disconnect
+BANDWIDTH,대역폭,Everyday,3,통신·IT·온라인 생활,bandwidth
+BUFFERING,버퍼링,Everyday,3,통신·IT·온라인 생활,buffering
+DOWNLOAD,다운로드,Everyday,2,통신·IT·온라인 생활,download
+UPLOAD,업로드,Everyday,2,통신·IT·온라인 생활,upload
+INSTALL,설치하다,Everyday,1,통신·IT·온라인 생활,install
+UNINSTALL,삭제하다,Everyday,3,통신·IT·온라인 생활,uninstall
+UPDATE,업데이트,Everyday,2,통신·IT·온라인 생활,update
+RESTART,재시작하다,Everyday,2,통신·IT·온라인 생활,restart
+REBOOT,재부팅,Everyday,2,통신·IT·온라인 생활,reboot
+SHUT DOWN,종료하다,Everyday,2,통신·IT·온라인 생활,shut down
+CRASH,오류로 멈추다,Everyday,1,통신·IT·온라인 생활,crash
+FREEZE,멈추다,Everyday,2,통신·IT·온라인 생활,freeze
+GLITCH,오류,Everyday,2,통신·IT·온라인 생활,glitch
+SETTINGS,설정,Everyday,2,통신·IT·온라인 생활,settings
+PERMISSION,권한,Everyday,3,통신·IT·온라인 생활,permission
+SUBMIT,제출하다,Everyday,3,통신·IT·온라인 생활,submit
+ATTACHMENT,첨부 파일,Everyday,1,통신·IT·온라인 생활,attachment
+INBOX,받은편지함,Everyday,1,통신·IT·온라인 생활,inbox
+SPAM,스팸,Everyday,1,통신·IT·온라인 생활,spam
+DRAFT,임시 저장본,Everyday,1,통신·IT·온라인 생활,draft
+FORWARD,전달하다,Everyday,2,통신·IT·온라인 생활,forward
+REPLY,답장하다,Everyday,3,통신·IT·온라인 생활,reply
+REPLY ALL,전체 답장,Everyday,2,통신·IT·온라인 생활,reply all
+CC,참조,Everyday,1,통신·IT·온라인 생활,CC
+BCC,숨은 참조,Everyday,1,통신·IT·온라인 생활,BCC
+SENDER,발신자,Everyday,2,통신·IT·온라인 생활,sender
+RECIPIENT,수신자,Everyday,3,통신·IT·온라인 생활,recipient
+VOICEMAIL,음성 메시지,Everyday,1,통신·IT·온라인 생활,voicemail
+CALL BACK,다시 전화하다,Everyday,2,통신·IT·온라인 생활,call back
+HANG UP,전화를 끊다,Everyday,2,통신·IT·온라인 생활,hang up
+ON HOLD,대기 중인,Everyday,2,통신·IT·온라인 생활,on hold
+GROUP CHAT,단체 채팅,Everyday,3,통신·IT·온라인 생활,group chat
+VIDEO CALL,영상 통화,Everyday,3,통신·IT·온라인 생활,video call
+UNMUTE,음소거 해제,Everyday,2,통신·IT·온라인 생활,unmute
+MICROPHONE,마이크,Everyday,3,통신·IT·온라인 생활,microphone
+SPEAKER,스피커,Everyday,2,통신·IT·온라인 생활,speaker
+HEADSET,헤드셋,Everyday,2,통신·IT·온라인 생활,headset
+DESKTOP,데스크톱,Everyday,2,통신·IT·온라인 생활,desktop
+TABLET,태블릿,Everyday,2,통신·IT·온라인 생활,tablet
+SMARTPHONE,스마트폰,Everyday,3,통신·IT·온라인 생활,smartphone
+MONITOR,모니터,Everyday,3,통신·IT·온라인 생활,monitor
+SCANNER,스캐너,Everyday,2,통신·IT·온라인 생활,scanner
+USB DRIVE,USB 저장장치,Everyday,2,통신·IT·온라인 생활,USB drive
+HARD DRIVE,하드 드라이브,Everyday,3,통신·IT·온라인 생활,hard drive
+BACKUP,백업,Everyday,1,통신·IT·온라인 생활,backup
+POWER BANK,보조 배터리,Everyday,3,통신·IT·온라인 생활,power bank
+VOLTAGE,전압,Everyday,2,통신·IT·온라인 생활,voltage
+BRIGHTNESS,밝기,Everyday,3,통신·IT·온라인 생활,brightness
+VOLUME,음량,Everyday,2,통신·IT·온라인 생활,volume
+DOCUMENT,문서,Everyday,3,통신·IT·온라인 생활,document
+PDF,PDF 파일,Everyday,1,통신·IT·온라인 생활,PDF
+SCREENSHOT,스크린샷,Everyday,3,통신·IT·온라인 생활,screenshot
+SEARCH,검색하다,Everyday,2,통신·IT·온라인 생활,search
+BOOKMARK,북마크,Everyday,2,통신·IT·온라인 생활,bookmark
+BROWSER,브라우저,Everyday,2,통신·IT·온라인 생활,browser
+CLICK,클릭하다,Everyday,1,통신·IT·온라인 생활,click
+SCROLL,스크롤하다,Everyday,2,통신·IT·온라인 생활,scroll
+SWIPE UP,위로 밀다,Everyday,2,통신·IT·온라인 생활,swipe up
+PINCH,손가락으로 확대 축소하다,Everyday,1,통신·IT·온라인 생활,pinch
+PROFILE,프로필,Everyday,2,통신·IT·온라인 생활,profile
+UNFOLLOW,언팔로우하다,Everyday,2,통신·IT·온라인 생활,unfollow
+SHARE POST,공유하다,Everyday,3,통신·IT·온라인 생활,share post
+HASHTAG,해시태그,Everyday,2,통신·IT·온라인 생활,hashtag
+STREAM,스트리밍하다,Everyday,2,통신·IT·온라인 생활,stream
+PODCAST,팟캐스트,Everyday,2,통신·IT·온라인 생활,podcast
+PLAYLIST,재생목록,Everyday,2,통신·IT·온라인 생활,playlist
+SUBTITLES,자막,Everyday,3,통신·IT·온라인 생활,subtitles
+CAPTIONS,자막,Everyday,2,통신·IT·온라인 생활,captions
+SKIP AD,광고 건너뛰기,Everyday,2,통신·IT·온라인 생활,skip ad
+VIRUS,바이러스,Everyday,1,통신·IT·온라인 생활,virus
+MALWARE,악성 코드,Everyday,2,통신·IT·온라인 생활,malware
+FIREWALL,방화벽,Everyday,2,통신·IT·온라인 생활,firewall
+VPN,가상사설망,Everyday,1,통신·IT·온라인 생활,VPN
+ENCRYPTION,암호화,Everyday,3,통신·IT·온라인 생활,encryption
+SECURE,안전한,Everyday,3,통신·IT·온라인 생활,secure
+HACKED,해킹당한,Everyday,2,통신·IT·온라인 생활,hacked
+SPAM CALL,스팸 전화,Everyday,2,통신·IT·온라인 생활,spam call
+ROBOCALL,자동 녹음 전화,Everyday,2,통신·IT·온라인 생활,robocall
+MOBILE APP,모바일 앱,Everyday,3,통신·IT·온라인 생활,mobile app
+QR CODE,QR 코드,Everyday,2,통신·IT·온라인 생활,QR code
+E-BOOK,전자책,Everyday,1,통신·IT·온라인 생활,e-book
+WEBINAR,웨비나,Everyday,2,통신·IT·온라인 생활,webinar
+FREELANCE,프리랜서로 일하다,Everyday,1,통신·IT·온라인 생활,freelance
+MAP APP,지도 앱,Everyday,2,통신·IT·온라인 생활,map app
+AI CHATBOT,AI 챗봇,Everyday,3,통신·IT·온라인 생활,AI chatbot
+ADMIN,관리자,Everyday,1,통신·IT·온라인 생활,admin
+ALARM,알람,Everyday,1,통신·IT·온라인 생활,alarm
+ANTENNA,안테나,Everyday,2,통신·IT·온라인 생활,antenna
+AVATAR,아바타,Everyday,2,통신·IT·온라인 생활,avatar
+BLUETOOTH,블루투스,Everyday,1,통신·IT·온라인 생활,bluetooth
+BROADBAND,광대역,Everyday,3,통신·IT·온라인 생활,broadband
+CACHE,캐시,Everyday,1,통신·IT·온라인 생활,cache
+CAPTCHA,캡차,Everyday,2,통신·IT·온라인 생활,captcha
+CHATROOM,채팅방,Everyday,2,통신·IT·온라인 생활,chatroom
+CLIPBOARD,클립보드,Everyday,3,통신·IT·온라인 생활,clipboard
+CODEC,코덱,Everyday,1,통신·IT·온라인 생활,codec
+CURSOR,커서,Everyday,2,통신·IT·온라인 생활,cursor
+DOMAIN,도메인,Everyday,2,통신·IT·온라인 생활,domain
+DONGLE,동글,Everyday,2,통신·IT·온라인 생활,dongle
+DROPDOWN,드롭다운,Everyday,2,통신·IT·온라인 생활,dropdown
+EMOJI,이모티콘,Everyday,1,통신·IT·온라인 생활,emoji
+EXPORT,내보내기,Everyday,2,통신·IT·온라인 생활,export
+FEED,피드,Everyday,1,통신·IT·온라인 생활,feed
+FIRMWARE,펌웨어,Everyday,2,통신·IT·온라인 생활,firmware
+FORMAT,서식,Everyday,2,통신·IT·온라인 생활,format
+GADGET,기기,Everyday,1,통신·IT·온라인 생활,gadget
+HANDLE,아이디,Everyday,2,통신·IT·온라인 생활,handle
+HEADPHONE,헤드폰,Everyday,3,통신·IT·온라인 생활,headphone
+HOMEPAGE,홈페이지,Everyday,2,통신·IT·온라인 생활,homepage
+HYPERLINK,하이퍼링크,Everyday,2,통신·IT·온라인 생활,hyperlink
+IMPORT,가져오기,Everyday,2,통신·IT·온라인 생활,import
+LATENCY,지연 시간,Everyday,2,통신·IT·온라인 생활,latency
+LOGIN PAGE,로그인 화면,Everyday,3,통신·IT·온라인 생활,login page
+MENU BAR,메뉴 막대,Everyday,2,통신·IT·온라인 생활,menu bar
+MODEM,모뎀,Everyday,1,통신·IT·온라인 생활,modem
+NAVIGATE,이동하다,Everyday,3,통신·IT·온라인 생활,navigate
+PASSCODE,암호,Everyday,2,통신·IT·온라인 생활,passcode
+PATCH,패치,Everyday,2,통신·IT·온라인 생활,patch
+PIXEL,픽셀,Everyday,1,통신·IT·온라인 생활,pixel
+PLUG-IN,플러그인,Everyday,2,통신·IT·온라인 생활,plug-in
+POPUP,팝업,Everyday,1,통신·IT·온라인 생활,popup
+PORTAL,포털,Everyday,2,통신·IT·온라인 생활,portal
+ROUTER,공유기,Everyday,2,통신·IT·온라인 생활,router
+SIDEBAR,사이드바,Everyday,2,통신·IT·온라인 생활,sidebar
+SIGN-IN,로그인,Everyday,2,통신·IT·온라인 생활,sign-in
+SYNC,동기화,Everyday,1,통신·IT·온라인 생활,sync
+TETHER,테더링,Everyday,2,통신·IT·온라인 생활,tether
+THUMBNAIL,썸네일,Everyday,3,통신·IT·온라인 생활,thumbnail
+TIMELINE,타임라인,Everyday,2,통신·IT·온라인 생활,timeline
+TOOLBAR,도구 모음,Everyday,2,통신·IT·온라인 생활,toolbar
+WIRELESS,무선의,Everyday,1,통신·IT·온라인 생활,wireless
+WEBCAM,웹캠,Everyday,2,통신·IT·온라인 생활,webcam
+WIDGET,위젯,Everyday,2,통신·IT·온라인 생활,widget
+ZOOM IN,확대하다,Everyday,2,통신·IT·온라인 생활,zoom in
+TIMESTAMP,시각 기록,Everyday,3,통신·IT·온라인 생활,timestamp
+PHYSICIAN,내과 의사,Everyday,2,병원·약·건강,physician
+SPECIALIST,전문의,Everyday,3,병원·약·건강,specialist
+DENTIST,치과의사,Everyday,3,병원·약·건강,dentist
+SURGEON,외과의사,Everyday,3,병원·약·건강,surgeon
+PHARMACIST,약사,Everyday,2,병원·약·건강,pharmacist
+PHARMACY,약국,Everyday,1,병원·약·건강,pharmacy
+CLINIC,의원,Everyday,1,병원·약·건강,clinic
+ER,응급실,Everyday,1,병원·약·건강,ER
+HOSPITAL,병원,Everyday,3,병원·약·건강,hospital
+AMBULANCE,구급차,Everyday,3,병원·약·건강,ambulance
+PARAMEDIC,응급구조사,Everyday,3,병원·약·건강,paramedic
+REFERRAL,진료 의뢰서,Everyday,3,병원·약·건강,referral
+CHECKUP,건강검진,Everyday,1,병원·약·건강,checkup
+VACCINE,백신,Everyday,3,병원·약·건강,vaccine
+FLU SHOT,독감 주사,Everyday,3,병원·약·건강,flu shot
+BOOSTER,추가 접종,Everyday,3,병원·약·건강,booster
+SYMPTOMS,증상,Everyday,3,병원·약·건강,symptoms
+DIAGNOSIS,진단,Everyday,3,병원·약·건강,diagnosis
+TREATMENT,치료,Everyday,3,병원·약·건강,treatment
+GENERIC,복제약,Everyday,3,병원·약·건강,generic
+BRAND NAME,브랜드 제품,Everyday,3,병원·약·건강,brand name
+DOSAGE,복용량,Everyday,3,병원·약·건강,dosage
+ALLERGY,알레르기,Everyday,3,병원·약·건강,allergy
+PAINKILLER,진통제,Everyday,1,병원·약·건강,painkiller
+IBUPROFEN,이부프로펜,Everyday,3,병원·약·건강,ibuprofen
+ASPIRIN,아스피린,Everyday,3,병원·약·건강,aspirin
+ANTACID,제산제,Everyday,2,병원·약·건강,antacid
+LAXATIVE,변비약,Everyday,3,병원·약·건강,laxative
+BAND-AID,반창고,Everyday,3,병원·약·건강,band-aid
+BANDAGE,붕대,Everyday,1,병원·약·건강,bandage
+GAUZE,거즈,Everyday,2,병원·약·건강,gauze
+OINTMENT,연고,Everyday,3,병원·약·건강,ointment
+EYE DROPS,안약,Everyday,3,병원·약·건강,eye drops
+CHILLS,오한,Everyday,2,병원·약·건강,chills
+RUNNY NOSE,콧물,Everyday,3,병원·약·건강,runny nose
+SNEEZE,재채기하다,Everyday,1,병원·약·건강,sneeze
+CONGESTION,코막힘,Everyday,3,병원·약·건강,congestion
+MIGRAINE,편두통,Everyday,3,병원·약·건강,migraine
+NAUSEA,메스꺼움,Everyday,3,병원·약·건강,nausea
+VOMIT,토하다,Everyday,1,병원·약·건강,vomit
+DIARRHEA,설사,Everyday,2,병원·약·건강,diarrhea
+HEARTBURN,속쓰림,Everyday,2,병원·약·건강,heartburn
+DIZZY,어지러운,Everyday,1,병원·약·건강,dizzy
+FAINT,기절하다,Everyday,1,병원·약·건강,faint
+FATIGUE,피로,Everyday,3,병원·약·건강,fatigue
+EXHAUSTED,녹초가 된,Everyday,3,병원·약·건강,exhausted
+INSOMNIA,불면증,Everyday,3,병원·약·건강,insomnia
+CRAMP,경련,Everyday,2,병원·약·건강,cramp
+SPRAIN,삐다,Everyday,2,병원·약·건강,sprain
+FRACTURE,골절,Everyday,3,병원·약·건강,fracture
+BRUISE,멍,Everyday,1,병원·약·건강,bruise
+SWELLING,부기,Everyday,3,병원·약·건강,swelling
+RASH,발진,Everyday,1,병원·약·건강,rash
+BLISTER,물집,Everyday,1,병원·약·건강,blister
+SUNBURN,햇볕에 탐,Everyday,3,병원·약·건강,sunburn
+WOUND,상처,Everyday,1,병원·약·건강,wound
+STITCHES,봉합,Everyday,3,병원·약·건강,stitches
+INFECTION,감염,Everyday,3,병원·약·건강,infection
+INFLAMED,염증이 생긴,Everyday,2,병원·약·건강,inflamed
+BLEEDING,출혈,Everyday,3,병원·약·건강,bleeding
+BLOOD TEST,혈액 검사,Everyday,3,병원·약·건강,blood test
+URINE TEST,소변 검사,Everyday,3,병원·약·건강,urine test
+X-RAY,엑스레이,Everyday,1,병원·약·건강,X-ray
+MRI,자기공명영상,Everyday,1,병원·약·건강,MRI
+ULTRASOUND,초음파,Everyday,3,병원·약·건강,ultrasound
+SURGERY,수술,Everyday,3,병원·약·건강,surgery
+ANESTHESIA,마취,Everyday,3,병원·약·건강,anesthesia
+RECOVERY,회복,Everyday,3,병원·약·건강,recovery
+REHAB,재활,Everyday,1,병원·약·건강,rehab
+CHRONIC,만성의,Everyday,3,병원·약·건강,chronic
+ACUTE,급성의,Everyday,1,병원·약·건강,acute
+CONTAGIOUS,전염성의,Everyday,3,병원·약·건강,contagious
+COVID,코로나,Everyday,1,병원·약·건강,COVID
+ASTHMA,천식,Everyday,2,병원·약·건강,asthma
+DIABETES,당뇨병,Everyday,3,병원·약·건강,diabetes
+PREGNANT,임신한,Everyday,3,병원·약·건강,pregnant
+NEWBORN,신생아,Everyday,3,병원·약·건강,newborn
+TOOTHACHE,치통,Everyday,3,병원·약·건강,toothache
+CAVITY,충치,Everyday,2,병원·약·건강,cavity
+ROOT CANAL,신경 치료,Everyday,3,병원·약·건강,root canal
+BRACES,치아 교정기,Everyday,2,병원·약·건강,braces
+CLEANING,스케일링,Everyday,3,병원·약·건강,cleaning
+EYEGLASSES,안경,Everyday,3,병원·약·건강,eyeglasses
+EYE EXAM,시력 검사,Everyday,3,병원·약·건강,eye exam
+ANXIETY,불안,Everyday,3,병원·약·건강,anxiety
+DEPRESSION,우울증,Everyday,3,병원·약·건강,depression
+STRESS,스트레스,Everyday,1,병원·약·건강,stress
+COUNSELING,상담,Everyday,3,병원·약·건강,counseling
+THERAPIST,치료사,Everyday,2,병원·약·건강,therapist
+COPAY,본인 부담금,Everyday,1,병원·약·건강,copay
+IN-NETWORK,보험 적용 네트워크 내,Everyday,3,병원·약·건강,in-network
+BLOOD TYPE,혈액형,Everyday,3,병원·약·건강,blood type
+VITAMIN,비타민,Everyday,1,병원·약·건강,vitamin
+SUPPLEMENT,건강보조식품,Everyday,1,병원·약·건강,supplement
+NUTRITION,영양,Everyday,3,병원·약·건강,nutrition
+CALORIES,열량,Everyday,3,병원·약·건강,calories
+PROTEIN,단백질,Everyday,3,병원·약·건강,protein
+CARBS,탄수화물,Everyday,1,병원·약·건강,carbs
+FIBER,섬유질,Everyday,1,병원·약·건강,fiber
+EXERCISE,운동,Everyday,3,병원·약·건강,exercise
+WORKOUT,운동,Everyday,1,병원·약·건강,workout
+JOGGING,조깅,Everyday,3,병원·약·건강,jogging
+STRETCHING,스트레칭,Everyday,3,병원·약·건강,stretching
+HYDRATED,수분이 충분한,Everyday,3,병원·약·건강,hydrated
+DEHYDRATED,탈수된,Everyday,3,병원·약·건강,dehydrated
+ABDOMEN,복부,Everyday,2,병원·약·건강,abdomen
+ALLERGEN,알레르겐,Everyday,3,병원·약·건강,allergen
+ANTIDOTE,해독제,Everyday,3,병원·약·건강,antidote
+APPETITE,식욕,Everyday,1,병원·약·건강,appetite
+ARTHRITIS,관절염,Everyday,3,병원·약·건강,arthritis
+BACTERIA,세균,Everyday,2,병원·약·건강,bacteria
+BANDAID,반창고,Everyday,3,병원·약·건강,bandaid
+BEDRIDDEN,누워 지내는,Everyday,3,병원·약·건강,bedridden
+BLADDER,방광,Everyday,3,병원·약·건강,bladder
+BRONCHITIS,기관지염,Everyday,3,병원·약·건강,bronchitis
+CAFFEINE,카페인,Everyday,1,병원·약·건강,caffeine
+CAPSULE,캡슐,Everyday,2,병원·약·건강,capsule
+CONCUSSION,뇌진탕,Everyday,3,병원·약·건강,concussion
+CRAMPS,경련,Everyday,2,병원·약·건강,cramps
+DENTAL,치과의,Everyday,1,병원·약·건강,dental
+DROWSY,졸리는,Everyday,2,병원·약·건강,drowsy
+EPIDEMIC,유행병,Everyday,3,병원·약·건강,epidemic
+FASTING,금식,Everyday,3,병원·약·건강,fasting
+GENETIC,유전의,Everyday,2,병원·약·건강,genetic
+GLAND,분비선,Everyday,1,병원·약·건강,gland
+HEALTHY,건강한,Everyday,3,병원·약·건강,healthy
+HIVES,두드러기,Everyday,2,병원·약·건강,hives
+IMMUNE,면역의,Everyday,2,병원·약·건강,immune
+INHALER,흡입기,Everyday,2,병원·약·건강,inhaler
+INJURY,부상,Everyday,1,병원·약·건강,injury
+INSULIN,인슐린,Everyday,3,병원·약·건강,insulin
+JOINT,관절,Everyday,1,병원·약·건강,joint
+KIDNEY,신장,Everyday,2,병원·약·건강,kidney
+MUSCLE,근육,Everyday,1,병원·약·건강,muscle
+NERVE,신경,Everyday,1,병원·약·건강,nerve
+OBESITY,비만,Everyday,3,병원·약·건강,obesity
+ORGAN,장기,Everyday,1,병원·약·건강,organ
+OUTBREAK,발병,Everyday,3,병원·약·건강,outbreak
+PULSE,맥박,Everyday,2,병원·약·건강,pulse
+RECOVER,회복하다,Everyday,1,병원·약·건강,recover
+RELAPSE,재발,Everyday,3,병원·약·건강,relapse
+REMEDY,치료제,Everyday,2,병원·약·건강,remedy
+SALIVA,침,Everyday,2,병원·약·건강,saliva
+SCRAPE,긁힌 상처,Everyday,2,병원·약·건강,scrape
+SEDATIVE,진정제,Everyday,3,병원·약·건강,sedative
+SHOT,주사,Everyday,1,병원·약·건강,shot
+SINUS,부비동,Everyday,1,병원·약·건강,sinus
+SNEEZING,재채기,Everyday,3,병원·약·건강,sneezing
+SPINE,척추,Everyday,1,병원·약·건강,spine
+SPLINT,부목,Everyday,2,병원·약·건강,splint
+STIFF,뻣뻣한,Everyday,1,병원·약·건강,stiff
+SWOLLEN,부은,Everyday,3,병원·약·건강,swollen
+SYRINGE,주사기,Everyday,2,병원·약·건강,syringe
+THROAT,목구멍,Everyday,2,병원·약·건강,throat
+TONSIL,편도선,Everyday,2,병원·약·건강,tonsil
+TREMOR,떨림,Everyday,3,병원·약·건강,tremor
+ULCER,궤양,Everyday,1,병원·약·건강,ulcer
+VISION,시력,Everyday,1,병원·약·건강,vision
+WHEEZE,쌕쌕거림,Everyday,2,병원·약·건강,wheeze
+APARTMENT,아파트,Everyday,1,주거·렌트·생활서비스,apartment
+CONDO,분양 아파트,Everyday,1,주거·렌트·생활서비스,condo
+TOWNHOUSE,타운하우스,Everyday,3,주거·렌트·생활서비스,townhouse
+DUPLEX,복층 주택,Everyday,2,주거·렌트·생활서비스,duplex
+STUDIO,원룸,Everyday,2,주거·렌트·생활서비스,studio
+ROOMMATE,룸메이트,Everyday,1,주거·렌트·생활서비스,roommate
+LANDLORD,집주인,Everyday,3,주거·렌트·생활서비스,landlord
+TENANT,세입자,Everyday,1,주거·렌트·생활서비스,tenant
+LEASE,임대 계약,Everyday,3,주거·렌트·생활서비스,lease
+SUBLEASE,전대,Everyday,2,주거·렌트·생활서비스,sublease
+REFERENCE,추천인,Everyday,3,주거·렌트·생활서비스,reference
+MOVE IN,입주하다,Everyday,2,주거·렌트·생활서비스,move in
+MOVE OUT,퇴거하다,Everyday,2,주거·렌트·생활서비스,move out
+NOTICE,통지,Everyday,1,주거·렌트·생활서비스,notice
+EVICTION,퇴거 조치,Everyday,2,주거·렌트·생활서비스,eviction
+FURNISHED,가구 포함된,Everyday,3,주거·렌트·생활서비스,furnished
+PET POLICY,반려동물 규정,Everyday,3,주거·렌트·생활서비스,pet policy
+WASHER,세탁기,Everyday,2,주거·렌트·생활서비스,washer
+DRYER,건조기,Everyday,1,주거·렌트·생활서비스,dryer
+DISHWASHER,식기세척기,Everyday,3,주거·렌트·생활서비스,dishwasher
+MICROWAVE,전자레인지,Everyday,1,주거·렌트·생활서비스,microwave
+STOVE,가스레인지,Everyday,1,주거·렌트·생활서비스,stove
+FREEZER,냉동실,Everyday,2,주거·렌트·생활서비스,freezer
+TRASH CAN,쓰레기통,Everyday,2,주거·렌트·생활서비스,trash can
+RECYCLING,재활용,Everyday,1,주거·렌트·생활서비스,recycling
+COMPOST,퇴비,Everyday,2,주거·렌트·생활서비스,compost
+DOORMAN,도어맨,Everyday,2,주거·렌트·생활서비스,doorman
+REPAIR,수리하다,Everyday,1,주거·렌트·생활서비스,repair
+PLUMBER,배관공,Everyday,2,주거·렌트·생활서비스,plumber
+HANDYMAN,수리공,Everyday,2,주거·렌트·생활서비스,handyman
+CONTRACTOR,계약업자,Everyday,3,주거·렌트·생활서비스,contractor
+COCKROACH,바퀴벌레,Everyday,3,주거·렌트·생활서비스,cockroach
+BED BUGS,빈대,Everyday,2,주거·렌트·생활서비스,bed bugs
+MOLD,곰팡이,Everyday,1,주거·렌트·생활서비스,mold
+FAUCET,수도꼭지,Everyday,2,주거·렌트·생활서비스,faucet
+SINK,싱크대,Everyday,1,주거·렌트·생활서비스,sink
+TOILET,변기,Everyday,2,주거·렌트·생활서비스,toilet
+BATHTUB,욕조,Everyday,2,주거·렌트·생활서비스,bathtub
+SHOWER,샤워기,Everyday,2,주거·렌트·생활서비스,shower
+DRAIN,배수구,Everyday,1,주거·렌트·생활서비스,drain
+HEATER,히터,Everyday,2,주거·렌트·생활서비스,heater
+FIREPLACE,벽난로,Everyday,3,주거·렌트·생활서비스,fireplace
+FIRE ALARM,화재 경보기,Everyday,3,주거·렌트·생활서비스,fire alarm
+BLACKOUT,대규모 정전,Everyday,2,주거·렌트·생활서비스,blackout
+DOORBELL,초인종,Everyday,2,주거·렌트·생활서비스,doorbell
+LOCK,자물쇠,Everyday,1,주거·렌트·생활서비스,lock
+DEADBOLT,빗장 자물쇠,Everyday,2,주거·렌트·생활서비스,deadbolt
+PEEPHOLE,문구멍,Everyday,2,주거·렌트·생활서비스,peephole
+INTERCOM,인터폰,Everyday,2,주거·렌트·생활서비스,intercom
+MAIL SLOT,우편 투입구,Everyday,2,주거·렌트·생활서비스,mail slot
+STAIRS,계단,Everyday,2,주거·렌트·생활서비스,stairs
+BASEMENT,지하실,Everyday,1,주거·렌트·생활서비스,basement
+ATTIC,다락방,Everyday,1,주거·렌트·생활서비스,attic
+BACKYARD,뒷마당,Everyday,2,주거·렌트·생활서비스,backyard
+FRONT YARD,앞마당,Everyday,3,주거·렌트·생활서비스,front yard
+LAWN,잔디,Everyday,1,주거·렌트·생활서비스,lawn
+FENCE,울타리,Everyday,1,주거·렌트·생활서비스,fence
+PORCH,현관 베란다,Everyday,1,주거·렌트·생활서비스,porch
+DECK,데크,Everyday,1,주거·렌트·생활서비스,deck
+PATIO,파티오,Everyday,1,주거·렌트·생활서비스,patio
+DRIVEWAY,진입로,Everyday,2,주거·렌트·생활서비스,driveway
+DOORMAT,현관 매트,Everyday,2,주거·렌트·생활서비스,doormat
+CLOSET,옷장,Everyday,2,주거·렌트·생활서비스,closet
+CABINET,수납장,Everyday,1,주거·렌트·생활서비스,cabinet
+DRAWER,서랍,Everyday,2,주거·렌트·생활서비스,drawer
+COUNTER,조리대,Everyday,1,주거·렌트·생활서비스,counter
+COUCH,소파,Everyday,1,주거·렌트·생활서비스,couch
+SOFA,소파,Everyday,1,주거·렌트·생활서비스,sofa
+ARMCHAIR,안락의자,Everyday,2,주거·렌트·생활서비스,armchair
+BOOKSHELF,책장,Everyday,2,주거·렌트·생활서비스,bookshelf
+DRESSER,서랍장,Everyday,2,주거·렌트·생활서비스,dresser
+NIGHTSTAND,침대 옆 탁자,Everyday,3,주거·렌트·생활서비스,nightstand
+MATTRESS,매트리스,Everyday,1,주거·렌트·생활서비스,mattress
+BUNK BED,이층침대,Everyday,2,주거·렌트·생활서비스,bunk bed
+CURTAIN,커튼,Everyday,2,주거·렌트·생활서비스,curtain
+BLINDS,블라인드,Everyday,2,주거·렌트·생활서비스,blinds
+VACUUM,청소기,Everyday,1,주거·렌트·생활서비스,vacuum
+BROOM,빗자루,Everyday,1,주거·렌트·생활서비스,broom
+BUCKET,양동이,Everyday,2,주거·렌트·생활서비스,bucket
+DUSTPAN,쓰레받기,Everyday,2,주거·렌트·생활서비스,dustpan
+HANGER,옷걸이,Everyday,2,주거·렌트·생활서비스,hanger
+SWEEP,쓸다,Everyday,1,주거·렌트·생활서비스,sweep
+DUST,먼지를 털다,Everyday,1,주거·렌트·생활서비스,dust
+SCRUB,문지르다,Everyday,1,주거·렌트·생활서비스,scrub
+WIPE,닦다,Everyday,1,주거·렌트·생활서비스,wipe
+RINSE,헹구다,Everyday,1,주거·렌트·생활서비스,rinse
+DECLUTTER,정리하다,Everyday,2,주거·렌트·생활서비스,declutter
+ORGANIZE,정리하다,Everyday,3,주거·렌트·생활서비스,organize
+MOVERS,이사 업체,Everyday,2,주거·렌트·생활서비스,movers
+WATER BILL,수도 요금,Everyday,3,주거·렌트·생활서비스,water bill
+GAS BILL,가스 요금,Everyday,2,주거·렌트·생활서비스,gas bill
+CABLE TV,케이블 방송,Everyday,2,주거·렌트·생활서비스,cable TV
+HOMEOWNER,주택 소유자,Everyday,3,주거·렌트·생활서비스,homeowner
+REALTOR,부동산 중개사,Everyday,2,주거·렌트·생활서비스,realtor
+OPEN HOUSE,오픈하우스,Everyday,3,주거·렌트·생활서비스,open house
+LISTING,매물 목록,Everyday,2,주거·렌트·생활서비스,listing
+HOA,주택소유자협회,Everyday,1,주거·렌트·생활서비스,HOA
+APPRAISAL,감정 평가,Everyday,3,주거·렌트·생활서비스,appraisal
+NEIGHBOR,이웃,Everyday,2,주거·렌트·생활서비스,neighbor
+VISITOR,방문객,Everyday,1,주거·렌트·생활서비스,visitor
+APPLIANCE,가전제품,Everyday,3,주거·렌트·생활서비스,appliance
+BOILER,보일러,Everyday,2,주거·렌트·생활서비스,boiler
+BRICK,벽돌,Everyday,1,주거·렌트·생활서비스,brick
+CEILING,천장,Everyday,2,주거·렌트·생활서비스,ceiling
+CHIMNEY,굴뚝,Everyday,2,주거·렌트·생활서비스,chimney
+CLEANER,청소부,Everyday,2,주거·렌트·생활서비스,cleaner
+COTTAGE,작은 집,Everyday,2,주거·렌트·생활서비스,cottage
+DORM,기숙사,Everyday,1,주거·렌트·생활서비스,dorm
+DOWNSTAIRS,아래층,Everyday,3,주거·렌트·생활서비스,downstairs
+DOORKNOB,문손잡이,Everyday,2,주거·렌트·생활서비스,doorknob
+DRYWALL,석고보드,Everyday,2,주거·렌트·생활서비스,drywall
+FIXTURE,붙박이 설비,Everyday,2,주거·렌트·생활서비스,fixture
+FLOORING,바닥재,Everyday,2,주거·렌트·생활서비스,flooring
+FURNITURE,가구,Everyday,3,주거·렌트·생활서비스,furniture
+GUTTER,배수로,Everyday,2,주거·렌트·생활서비스,gutter
+HALLWAY,복도,Everyday,2,주거·렌트·생활서비스,hallway
+HINGE,경첩,Everyday,1,주거·렌트·생활서비스,hinge
+HOUSING,주거,Everyday,2,주거·렌트·생활서비스,housing
+INSULATION,단열,Everyday,3,주거·렌트·생활서비스,insulation
+JANITOR,관리인,Everyday,2,주거·렌트·생활서비스,janitor
+LANDLADY,여주인,Everyday,2,주거·렌트·생활서비스,landlady
+LATCH,걸쇠,Everyday,1,주거·렌트·생활서비스,latch
+LAUNDRY,빨래,Everyday,1,주거·렌트·생활서비스,laundry
+LODGER,하숙인,Everyday,2,주거·렌트·생활서비스,lodger
+MAILROOM,우편실,Everyday,2,주거·렌트·생활서비스,mailroom
+PLUMBING,배관,Everyday,2,주거·렌트·생활서비스,plumbing
+RENOVATE,개조하다,Everyday,2,주거·렌트·생활서비스,renovate
+REPAIRS,수리,Everyday,2,주거·렌트·생활서비스,repairs
+SHED,창고,Everyday,1,주거·렌트·생활서비스,shed
+SHUTTERS,덧문,Everyday,2,주거·렌트·생활서비스,shutters
+SUBLET,전대하다,Everyday,2,주거·렌트·생활서비스,sublet
+TILES,타일,Everyday,1,주거·렌트·생활서비스,tiles
+UPSTAIRS,위층,Everyday,2,주거·렌트·생활서비스,upstairs
+UTILITY,공공요금,Everyday,2,주거·렌트·생활서비스,utility
+VENT,환풍구,Everyday,1,주거·렌트·생활서비스,vent
+WIRING,배선,Everyday,2,주거·렌트·생활서비스,wiring
+YARD SALE,중고 장터,Everyday,2,주거·렌트·생활서비스,yard sale
+ZONING,용도 지역,Everyday,2,주거·렌트·생활서비스,zoning
+ENVELOPE,봉투,Everyday,1,생활서비스·우편·관공서,envelope
+POSTAGE,우편 요금,Everyday,1,생활서비스·우편·관공서,postage
+ZIP CODE,우편번호,Everyday,2,생활서비스·우편·관공서,zip code
+PO BOX,사서함,Everyday,1,생활서비스·우편·관공서,PO box
+PICK UP,찾아가다,Everyday,2,생활서비스·우편·관공서,pick up
+DROP OFF,맡기다,Everyday,2,생활서비스·우편·관공서,drop off
+LAUNDROMAT,빨래방,Everyday,2,생활서비스·우편·관공서,laundromat
+TAILOR,양복점,Everyday,2,생활서비스·우편·관공서,tailor
+ALTERATION,수선,Everyday,3,생활서비스·우편·관공서,alteration
+BARBER,이발사,Everyday,2,생활서비스·우편·관공서,barber
+BARBERSHOP,이발소,Everyday,3,생활서비스·우편·관공서,barbershop
+HAIR SALON,미용실,Everyday,3,생활서비스·우편·관공서,hair salon
+BANGS,앞머리,Everyday,1,생활서비스·우편·관공서,bangs
+LAYERS,층 낸 머리,Everyday,2,생활서비스·우편·관공서,layers
+PERM,파마,Everyday,1,생활서비스·우편·관공서,perm
+BLOW DRY,드라이,Everyday,2,생활서비스·우편·관공서,blow dry
+MANICURE,매니큐어 시술,Everyday,2,생활서비스·우편·관공서,manicure
+PEDICURE,페디큐어,Everyday,2,생활서비스·우편·관공서,pedicure
+MASSAGE,마사지,Everyday,2,생활서비스·우편·관공서,massage
+WAXING,왁싱,Everyday,2,생활서비스·우편·관공서,waxing
+TIP JAR,팁 통,Everyday,2,생활서비스·우편·관공서,tip jar
+LOCKSMITH,열쇠 수리공,Everyday,3,생활서비스·우편·관공서,locksmith
+KEY COPY,열쇠 복사,Everyday,2,생활서비스·우편·관공서,key copy
+FLORIST,꽃집,Everyday,2,생활서비스·우편·관공서,florist
+BAKERY,제과점,Everyday,2,생활서비스·우편·관공서,bakery
+BUTCHER,정육점,Everyday,2,생활서비스·우편·관공서,butcher
+DELI,델리,Everyday,1,생활서비스·우편·관공서,deli
+BOOKSTORE,서점,Everyday,3,생활서비스·우편·관공서,bookstore
+LIBRARY,도서관,Everyday,2,생활서비스·우편·관공서,library
+DUE,반납 기한의,Everyday,1,생활서비스·우편·관공서,due
+OVERDUE,연체된,Everyday,3,생활서비스·우편·관공서,overdue
+DMV,차량관리국,Everyday,1,생활서비스·우편·관공서,DMV
+STATE ID,주 신분증,Everyday,2,생활서비스·우편·관공서,state ID
+ID CARD,신분증,Everyday,2,생활서비스·우편·관공서,ID card
+APOSTILLE,아포스티유,Everyday,3,생활서비스·우편·관공서,apostille
+EMBASSY,대사관,Everyday,3,생활서비스·우편·관공서,embassy
+CONSULATE,영사관,Everyday,2,생활서비스·우편·관공서,consulate
+CITY HALL,시청,Everyday,2,생활서비스·우편·관공서,city hall
+COUNTY,카운티,Everyday,2,생활서비스·우편·관공서,county
+FILL OUT,작성하다,Everyday,2,생활서비스·우편·관공서,fill out
+FORM,양식,Everyday,2,생활서비스·우편·관공서,form
+DEADLINE,마감일,Everyday,1,생활서비스·우편·관공서,deadline
+PROCESSING,처리 중,Everyday,3,생활서비스·우편·관공서,processing
+APPROVAL,승인,Everyday,1,생활서비스·우편·관공서,approval
+REJECTION,거절,Everyday,3,생활서비스·우편·관공서,rejection
+APPEAL,이의 신청,Everyday,2,생활서비스·우편·관공서,appeal
+FEE WAIVER,수수료 면제,Everyday,3,생활서비스·우편·관공서,fee waiver
+JURY DUTY,배심원 의무,Everyday,2,생활서비스·우편·관공서,jury duty
+CENSUS,인구 조사,Everyday,2,생활서비스·우편·관공서,census
+PERMIT,허가증,Everyday,3,생활서비스·우편·관공서,permit
+ORDINANCE,조례,Everyday,3,생활서비스·우편·관공서,ordinance
+REGULATION,규정,Everyday,3,생활서비스·우편·관공서,regulation
+COMPLIANCE,준수,Everyday,3,생활서비스·우편·관공서,compliance
+WARNING,경고,Everyday,2,생활서비스·우편·관공서,warning
+BULLETIN,게시판,Everyday,2,생활서비스·우편·관공서,bulletin
+COURTHOUSE,법원,Everyday,3,생활서비스·우편·관공서,courthouse
+DELIVERIES,배송물,Everyday,3,생활서비스·우편·관공서,deliveries
+DROPBOX,투입함,Everyday,2,생활서비스·우편·관공서,dropbox
+FAX,팩스,Everyday,1,생활서비스·우편·관공서,fax
+FORMS,양식,Everyday,1,생활서비스·우편·관공서,forms
+GROOMER,애견 미용사,Everyday,2,생활서비스·우편·관공서,groomer
+MAILMAN,집배원,Everyday,2,생활서비스·우편·관공서,mailman
+PHOTOCOPY,복사,Everyday,3,생활서비스·우편·관공서,photocopy
+POSTAL,우편의,Everyday,2,생활서비스·우편·관공서,postal
+PRINTING,인쇄,Everyday,2,생활서비스·우편·관공서,printing
+REGISTRY,등록부,Everyday,2,생활서비스·우편·관공서,registry
+RENEWAL,갱신,Everyday,3,생활서비스·우편·관공서,renewal
+SALON,미용실,Everyday,1,생활서비스·우편·관공서,salon
+VISA FEE,비자 수수료,Everyday,2,생활서비스·우편·관공서,visa fee
+WAITING,대기,Everyday,2,생활서비스·우편·관공서,waiting
+WINDOWSILL,창턱,Everyday,3,생활서비스·우편·관공서,windowsill
+COLLEGE,대학,Everyday,2,학교·직장,college
+UNIVERSITY,대학교,Everyday,3,학교·직장,university
+CAMPUS,캠퍼스,Everyday,2,학교·직장,campus
+PROFESSOR,교수,Everyday,3,학교·직장,professor
+INSTRUCTOR,강사,Everyday,3,학교·직장,instructor
+PRINCIPAL,교장,Everyday,3,학교·직장,principal
+COUNSELOR,상담 교사,Everyday,2,학교·직장,counselor
+CLASSMATE,급우,Everyday,3,학교·직장,classmate
+SEMESTER,학기,Everyday,2,학교·직장,semester
+TUITION,등록금,Everyday,2,학교·직장,tuition
+TEXTBOOK,교재,Everyday,2,학교·직장,textbook
+SYLLABUS,수업계획서,Everyday,2,학교·직장,syllabus
+LECTURE,강의,Everyday,2,학교·직장,lecture
+SEMINAR,세미나,Everyday,2,학교·직장,seminar
+ASSIGNMENT,과제,Everyday,3,학교·직장,assignment
+ESSAY,에세이,Everyday,1,학교·직장,essay
+QUIZ,퀴즈,Everyday,1,학교·직장,quiz
+MIDTERM,중간고사,Everyday,2,학교·직장,midterm
+FINAL EXAM,기말고사,Everyday,3,학교·직장,final exam
+GPA,평점,Everyday,1,학교·직장,GPA
+TRANSCRIPT,성적증명서,Everyday,3,학교·직장,transcript
+DIPLOMA,졸업장,Everyday,2,학교·직장,diploma
+DEGREE,학위,Everyday,1,학교·직장,degree
+MAJOR,전공,Everyday,1,학교·직장,major
+MINOR,부전공,Everyday,1,학교·직장,minor
+CREDIT,학점,Everyday,1,학교·직장,credit
+ENROLL,등록하다,Everyday,2,학교·직장,enroll
+ATTENDANCE,출석,Everyday,3,학교·직장,attendance
+ABSENT,결석한,Everyday,3,학교·직장,absent
+TARDY,지각한,Everyday,1,학교·직장,tardy
+TUTOR,과외 교사,Everyday,1,학교·직장,tutor
+INTERNSHIP,인턴십,Everyday,1,학교·직장,internship
+GRADUATION,졸업,Everyday,3,학교·직장,graduation
+ALUMNI,동문,Everyday,2,학교·직장,alumni
+ESL,제2외국어로서의 영어,Everyday,1,학교·직장,ESL
+TOEFL,토플,Everyday,1,학교·직장,TOEFL
+SAT,미국 대학입학시험,Everyday,1,학교·직장,SAT
+PTA,학부모회,Everyday,1,학교·직장,PTA
+FIELD TRIP,현장 학습,Everyday,3,학교·직장,field trip
+SCHOOL BUS,스쿨버스,Everyday,3,학교·직장,school bus
+LUNCH BOX,도시락,Everyday,2,학교·직장,lunch box
+RECESS,쉬는 시간,Everyday,2,학교·직장,recess
+CAREER,경력,Everyday,2,학교·직장,career
+PROFESSION,직업,Everyday,3,학교·직장,profession
+OCCUPATION,직업,Everyday,3,학교·직장,occupation
+EMPLOYER,고용주,Everyday,1,학교·직장,employer
+EMPLOYEE,직원,Everyday,3,학교·직장,employee
+COWORKER,동료,Everyday,2,학교·직장,coworker
+COLLEAGUE,동료,Everyday,3,학교·직장,colleague
+SUPERVISOR,감독자,Everyday,3,학교·직장,supervisor
+TRAINEE,수습생,Everyday,2,학교·직장,trainee
+FULL-TIME,정규직의,Everyday,2,학교·직장,full-time
+PART-TIME,시간제의,Everyday,2,학교·직장,part-time
+TEMPORARY,임시의,Everyday,3,학교·직장,temporary
+PERMANENT,영구적인,Everyday,3,학교·직장,permanent
+RESUME,이력서,Everyday,2,학교·직장,resume
+JOB OFFER,채용 제의,Everyday,2,학교·직장,job offer
+APPLY,지원하다,Everyday,1,학교·직장,apply
+CANDIDATE,후보자,Everyday,3,학교·직장,candidate
+EXPERIENCE,경력,Everyday,3,학교·직장,experience
+SKILLS,기술,Everyday,2,학교·직장,skills
+HIRE,고용하다,Everyday,1,학교·직장,hire
+LAID OFF,정리해고된,Everyday,2,학교·직장,laid off
+RESIGN,사임하다,Everyday,3,학교·직장,resign
+RETIRE,은퇴하다,Everyday,3,학교·직장,retire
+PROMOTION,승진,Everyday,3,학교·직장,promotion
+DEMOTION,강등,Everyday,2,학교·직장,demotion
+BENEFITS,복리후생,Everyday,2,학교·직장,benefits
+SICK LEAVE,병가,Everyday,3,학교·직장,sick leave
+PAID LEAVE,유급 휴가,Everyday,3,학교·직장,paid leave
+DAY OFF,쉬는 날,Everyday,2,학교·직장,day off
+SHIFT,교대 근무,Everyday,2,학교·직장,shift
+COMMUTE,통근하다,Everyday,2,학교·직장,commute
+WORKPLACE,직장,Everyday,3,학교·직장,workplace
+CUBICLE,칸막이 사무 공간,Everyday,2,학교·직장,cubicle
+MEETING,회의,Everyday,2,학교·직장,meeting
+AGENDA,안건,Everyday,2,학교·직장,agenda
+PROJECT,프로젝트,Everyday,2,학교·직장,project
+TASK,업무,Everyday,1,학교·직장,task
+REPORT,보고서,Everyday,1,학교·직장,report
+PROPOSAL,제안서,Everyday,1,학교·직장,proposal
+CLIENT,고객,Everyday,2,학교·직장,client
+CUSTOMER,고객,Everyday,1,학교·직장,customer
+VENDOR,공급업체,Everyday,2,학교·직장,vendor
+SUPPLIER,공급자,Everyday,2,학교·직장,supplier
+TEAMWORK,팀워크,Everyday,2,학교·직장,teamwork
+NETWORKING,인맥 쌓기,Everyday,3,학교·직장,networking
+FOLLOW UP,후속 조치하다,Everyday,2,학교·직장,follow up
+ACADEMIC,학업의,Everyday,2,학교·직장,academic
+ASSOCIATE,준학사,Everyday,3,학교·직장,associate
+BACHELOR,학사,Everyday,2,학교·직장,bachelor
+COURSEWORK,수업 과제,Everyday,3,학교·직장,coursework
+CURRICULUM,교육과정,Everyday,3,학교·직장,curriculum
+DEBATE,토론,Everyday,1,학교·직장,debate
+DEPARTMENT,학과,Everyday,3,학교·직장,department
+DEAN,학장,Everyday,1,학교·직장,dean
+DETENTION,방과 후 남기기,Everyday,3,학교·직장,detention
+ELECTIVE,선택 과목,Everyday,2,학교·직장,elective
+FACULTY,교수진,Everyday,2,학교·직장,faculty
+FELLOW,연구원,Everyday,2,학교·직장,fellow
+FRESHMAN,1학년,Everyday,2,학교·직장,freshman
+GRADUATE,졸업하다,Everyday,1,학교·직장,graduate
+HANDOUT,유인물,Everyday,1,학교·직장,handout
+HONORS,우등,Everyday,2,학교·직장,honors
+JUNIOR,3학년,Everyday,2,학교·직장,junior
+LOCKER,사물함,Everyday,1,학교·직장,locker
+MASTER'S,석사,Everyday,2,학교·직장,master's
+MENTOR,멘토,Everyday,1,학교·직장,mentor
+NOTES,필기,Everyday,1,학교·직장,notes
+PEER,동료,Everyday,1,학교·직장,peer
+PLAGIARISM,표절,Everyday,3,학교·직장,plagiarism
+PREREQ,선수 과목,Everyday,2,학교·직장,prereq
+READING,독서,Everyday,2,학교·직장,reading
+ROSTER,명단,Everyday,2,학교·직장,roster
+SENIOR,4학년,Everyday,1,학교·직장,senior
+SOPHOMORE,2학년,Everyday,3,학교·직장,sophomore
+SUBSTITUTE,대체 교사,Everyday,3,학교·직장,substitute
+TENURE,종신 재직권,Everyday,2,학교·직장,tenure
+TUTORING,개인 지도,Everyday,2,학교·직장,tutoring
+VISITING,방문의,Everyday,2,학교·직장,visiting
+WORKLOAD,업무량,Everyday,2,학교·직장,workload
+WORKSHOP,워크숍,Everyday,1,학교·직장,workshop
+AGENCY,대행사,Everyday,2,학교·직장,agency
+APPLICANT,지원자,Everyday,2,학교·직장,applicant
+AUDITOR,감사,Everyday,2,학교·직장,auditor
+BENEFIT,혜택,Everyday,2,학교·직장,benefit
+BRIEFING,브리핑,Everyday,2,학교·직장,briefing
+CLERK WORK,사무 업무,Everyday,3,학교·직장,clerk work
+COMMISSION,수수료,Everyday,2,학교·직장,commission
+CONFERENCE,회의,Everyday,3,학교·직장,conference
+CONSULTANT,컨설턴트,Everyday,3,학교·직장,consultant
+DIRECTORY,명부,Everyday,3,학교·직장,directory
+DISMISSAL,해고,Everyday,3,학교·직장,dismissal
+HEADCOUNT,인원수,Everyday,3,학교·직장,headcount
+LAYOFF,정리 해고,Everyday,2,학교·직장,layoff
+MINUTES,회의록,Everyday,2,학교·직장,minutes
+ONBOARDING,신입 적응,Everyday,3,학교·직장,onboarding
+PAYSLIP,급여 명세,Everyday,2,학교·직장,payslip
+RECRUITER,채용 담당자,Everyday,3,학교·직장,recruiter
+SEVERANCE,퇴직금,Everyday,3,학교·직장,severance
+SHIFTS,교대,Everyday,2,학교·직장,shifts
+STAFFING,인력 배치,Everyday,2,학교·직장,staffing
+STAND-UP,짧은 회의,Everyday,2,학교·직장,stand-up
+TIMESHEET,근무 시간표,Everyday,3,학교·직장,timesheet
+TRAINER,트레이너,Everyday,1,학교·직장,trainer
+WORKDAY,근무일,Everyday,2,학교·직장,workday
+WORKFORCE,노동력,Everyday,1,학교·직장,workforce
+TOUR GUIDE,관광 가이드,Travel,3,관광·여가·날씨,tour guide
+ENTRANCE,입구,Travel,1,관광·여가·날씨,entrance
+ADMISSION,입장,Travel,3,관광·여가·날씨,admission
+BROCHURE,안내 책자,Travel,1,관광·여가·날씨,brochure
+MUSEUM,박물관,Travel,2,관광·여가·날씨,museum
+EXHIBIT,전시,Travel,3,관광·여가·날씨,exhibit
+EXHIBITION,전시회,Travel,1,관광·여가·날씨,exhibition
+THEME PARK,놀이공원,Travel,3,관광·여가·날씨,theme park
+AQUARIUM,수족관,Travel,2,관광·여가·날씨,aquarium
+CAMPGROUND,캠핑장,Travel,1,관광·여가·날씨,campground
+CAMPSITE,야영지,Travel,1,관광·여가·날씨,campsite
+TRAILHEAD,등산로 입구,Travel,3,관광·여가·날씨,trailhead
+SCENIC,경치가 좋은,Travel,1,관광·여가·날씨,scenic
+VIEWPOINT,전망대,Travel,3,관광·여가·날씨,viewpoint
+OVERLOOK,전망 포인트,Travel,2,관광·여가·날씨,overlook
+SKYLINE,스카이라인,Travel,1,관광·여가·날씨,skyline
+WATERFRONT,해안가,Travel,1,관광·여가·날씨,waterfront
+BOARDWALK,해변 산책로,Travel,2,관광·여가·날씨,boardwalk
+BEACH,해변,Travel,1,관광·여가·날씨,beach
+SHORE,해안,Travel,1,관광·여가·날씨,shore
+LIFEGUARD,인명구조원,Travel,1,관광·여가·날씨,lifeguard
+UMBRELLA,우산,Travel,2,관광·여가·날씨,umbrella
+SWIMSUIT,수영복,Travel,2,관광·여가·날씨,swimsuit
+SNORKELING,스노클링,Travel,3,관광·여가·날씨,snorkeling
+KAYAK,카약,Travel,1,관광·여가·날씨,kayak
+SURFING,서핑,Travel,2,관광·여가·날씨,surfing
+FISHING,낚시,Travel,2,관광·여가·날씨,fishing
+SKI RESORT,스키장,Travel,3,관광·여가·날씨,ski resort
+SKI LIFT,스키 리프트,Travel,2,관광·여가·날씨,ski lift
+SNOWBOARD,스노보드,Travel,3,관광·여가·날씨,snowboard
+SLOPE,슬로프,Travel,1,관광·여가·날씨,slope
+MUSICAL,뮤지컬,Travel,2,관광·여가·날씨,musical
+CONCERT,콘서트,Travel,2,관광·여가·날씨,concert
+THEATER,극장,Travel,2,관광·여가·날씨,theater
+BOX OFFICE,매표소,Travel,3,관광·여가·날씨,box office
+FRONT ROW,앞줄,Travel,2,관광·여가·날씨,front row
+MATINEE,낮 공연,Travel,2,관광·여가·날씨,matinee
+SHOWTIME,상영 시간,Travel,2,관광·여가·날씨,showtime
+POPCORN,팝콘,Travel,2,관광·여가·날씨,popcorn
+TRAILER,예고편,Travel,2,관광·여가·날씨,trailer
+STADIUM,경기장,Travel,1,관광·여가·날씨,stadium
+CHEER,응원하다,Travel,1,관광·여가·날씨,cheer
+POSTCARD,엽서,Travel,1,관광·여가·날씨,postcard
+PHOTO SPOT,사진 명소,Travel,3,관광·여가·날씨,photo spot
+TRIPOD,삼각대,Travel,2,관광·여가·날씨,tripod
+CROWDED,붐비는,Travel,2,관광·여가·날씨,crowded
+PACKED,가득 찬,Travel,2,관광·여가·날씨,packed
+QUEUE,줄을 서다,Travel,1,관광·여가·날씨,queue
+NIGHTLIFE,밤 문화,Travel,1,관광·여가·날씨,nightlife
+BOUNCER,경호원,Travel,2,관광·여가·날씨,bouncer
+ID CHECK,신분증 검사,Travel,2,관광·여가·날씨,ID check
+FIREWORKS,불꽃놀이,Travel,3,관광·여가·날씨,fireworks
+PARADE,퍼레이드,Travel,2,관광·여가·날씨,parade
+FESTIVAL,축제,Travel,1,관광·여가·날씨,festival
+HOLIDAY,공휴일,Travel,2,관광·여가·날씨,holiday
+CHRISTMAS,크리스마스,Travel,3,관광·여가·날씨,Christmas
+HALLOWEEN,할로윈,Travel,3,관광·여가·날씨,Halloween
+AUTUMN,가을,Travel,2,관광·여가·날씨,autumn
+FORECAST,일기예보,Travel,3,관광·여가·날씨,forecast
+WEATHER,날씨,Travel,2,관광·여가·날씨,weather
+SUNNY,맑은,Travel,1,관광·여가·날씨,sunny
+CLOUDY,흐린,Travel,2,관광·여가·날씨,cloudy
+OVERCAST,구름 낀,Travel,2,관광·여가·날씨,overcast
+FOGGY,안개 낀,Travel,1,관광·여가·날씨,foggy
+RAINY,비 오는,Travel,1,관광·여가·날씨,rainy
+DRIZZLE,보슬비,Travel,1,관광·여가·날씨,drizzle
+DOWNPOUR,폭우,Travel,2,관광·여가·날씨,downpour
+LIGHTNING,번개,Travel,3,관광·여가·날씨,lightning
+THUNDER,천둥,Travel,2,관광·여가·날씨,thunder
+WINDY,바람 부는,Travel,1,관광·여가·날씨,windy
+BREEZE,산들바람,Travel,2,관광·여가·날씨,breeze
+GUST,돌풍,Travel,2,관광·여가·날씨,gust
+HUMID,습한,Travel,1,관광·여가·날씨,humid
+HUMIDITY,습도,Travel,1,관광·여가·날씨,humidity
+MUGGY,무더운,Travel,1,관광·여가·날씨,muggy
+SCORCHING,타는 듯이 더운,Travel,3,관광·여가·날씨,scorching
+HEAT WAVE,폭염,Travel,2,관광·여가·날씨,heat wave
+CHILLY,쌀쌀한,Travel,2,관광·여가·날씨,chilly
+FREEZING,몹시 추운,Travel,2,관광·여가·날씨,freezing
+FROST,서리,Travel,1,관광·여가·날씨,frost
+SLIPPERY,미끄러운,Travel,2,관광·여가·날씨,slippery
+SNOWFALL,강설,Travel,1,관광·여가·날씨,snowfall
+BLIZZARD,눈보라,Travel,2,관광·여가·날씨,blizzard
+SNOWSTORM,눈폭풍,Travel,3,관광·여가·날씨,snowstorm
+HAIL,우박,Travel,1,관광·여가·날씨,hail
+SLEET,진눈깨비,Travel,1,관광·여가·날씨,sleet
+FLOOD,홍수,Travel,1,관광·여가·날씨,flood
+DROUGHT,가뭄,Travel,2,관광·여가·날씨,drought
+HURRICANE,허리케인,Travel,1,관광·여가·날씨,hurricane
+TORNADO,토네이도,Travel,2,관광·여가·날씨,tornado
+EARTHQUAKE,지진,Travel,3,관광·여가·날씨,earthquake
+WILDFIRE,산불,Travel,2,관광·여가·날씨,wildfire
+EVACUATION,대피,Travel,3,관광·여가·날씨,evacuation
+SHELTER,대피소,Travel,2,관광·여가·날씨,shelter
+DEGREES,도,Travel,2,관광·여가·날씨,degrees
+FAHRENHEIT,화씨,Travel,3,관광·여가·날씨,Fahrenheit
+CELSIUS,섭씨,Travel,2,관광·여가·날씨,Celsius
+POLLEN,꽃가루,Travel,2,관광·여가·날씨,pollen
+MOSQUITO,모기,Travel,2,관광·여가·날씨,mosquito
+BUG SPRAY,벌레 퇴치제,Travel,2,관광·여가·날씨,bug spray
+POISON IVY,독담쟁이,Travel,3,관광·여가·날씨,poison ivy
+WILDLIFE,야생동물,Travel,2,관광·여가·날씨,wildlife
+SQUIRREL,다람쥐,Travel,2,관광·여가·날씨,squirrel
+RACCOON,너구리,Travel,2,관광·여가·날씨,raccoon
+AMUSEMENT,오락,Travel,3,관광·여가·날씨,amusement
+ARCADE,오락실,Travel,2,관광·여가·날씨,arcade
+BONFIRE,모닥불,Travel,2,관광·여가·날씨,bonfire
+BIKE PATH,자전거 길,Travel,2,관광·여가·날씨,bike path
+CANYON,협곡,Travel,1,관광·여가·날씨,canyon
+CAVE,동굴,Travel,1,관광·여가·날씨,cave
+CLIFF,절벽,Travel,1,관광·여가·날씨,cliff
+COAST,해안,Travel,1,관광·여가·날씨,coast
+COMPASS,나침반,Travel,1,관광·여가·날씨,compass
+DUNE,모래언덕,Travel,1,관광·여가·날씨,dune
+EXCURSION,짧은 여행,Travel,3,관광·여가·날씨,excursion
+EXPEDITION,탐험,Travel,3,관광·여가·날씨,expedition
+FJORD,피오르,Travel,1,관광·여가·날씨,fjord
+GALLERY,미술관,Travel,1,관광·여가·날씨,gallery
+GEYSER,간헐천,Travel,2,관광·여가·날씨,geyser
+GLACIER,빙하,Travel,2,관광·여가·날씨,glacier
+HARBOR,항구,Travel,1,관광·여가·날씨,harbor
+HERITAGE,유산,Travel,1,관광·여가·날씨,heritage
+HIGHLIGHT,하이라이트,Travel,3,관광·여가·날씨,highlight
+LAGOON,석호,Travel,2,관광·여가·날씨,lagoon
+LANDSCAPE,풍경,Travel,3,관광·여가·날씨,landscape
+LIGHTHOUSE,등대,Travel,3,관광·여가·날씨,lighthouse
+LOCAL,현지의,Travel,1,관광·여가·날씨,local
+MARINA,요트 정박지,Travel,2,관광·여가·날씨,marina
+MEADOW,초원,Travel,2,관광·여가·날씨,meadow
+MONUMENT,기념비,Travel,1,관광·여가·날씨,monument
+NATURE,자연,Travel,2,관광·여가·날씨,nature
+OASIS,오아시스,Travel,1,관광·여가·날씨,oasis
+OUTDOORS,야외,Travel,2,관광·여가·날씨,outdoors
+PALACE,궁전,Travel,1,관광·여가·날씨,palace
+PICNIC,소풍,Travel,2,관광·여가·날씨,picnic
+PIER,부두,Travel,1,관광·여가·날씨,pier
+PLAZA,광장,Travel,1,관광·여가·날씨,plaza
+REEF,암초,Travel,2,관광·여가·날씨,reef
+REFUGE,보호구역,Travel,2,관광·여가·날씨,refuge
+RIDGE,능선,Travel,1,관광·여가·날씨,ridge
+RUINS,유적,Travel,1,관광·여가·날씨,ruins
+SAFARI,사파리,Travel,2,관광·여가·날씨,safari
+SCENERY,경치,Travel,1,관광·여가·날씨,scenery
+SIGHTSEE,구경하다,Travel,1,관광·여가·날씨,sightsee
+SOUVENIRS,기념품,Travel,3,관광·여가·날씨,souvenirs
+TOURISM,관광업,Travel,1,관광·여가·날씨,tourism
+TRAIL,오솔길,Travel,1,관광·여가·날씨,trail
+TREK,트레킹,Travel,2,관광·여가·날씨,trek
+VISTA,전경,Travel,1,관광·여가·날씨,vista
+VOLCANO,화산,Travel,2,관광·여가·날씨,volcano
+WATERFALL,폭포,Travel,1,관광·여가·날씨,waterfall
+WILDERNESS,황야,Travel,2,관광·여가·날씨,wilderness
+BLAZING,이글거는,Travel,2,관광·여가·날씨,blazing
+BREEZY,산들바람 부는,Travel,2,관광·여가·날씨,breezy
+CLOUDLESS,구름 없는,Travel,3,관광·여가·날씨,cloudless
+DUSK,해질녘,Travel,2,관광·여가·날씨,dusk
+GLOOMY,우중충한,Travel,2,관광·여가·날씨,gloomy
+GUSTY,돌풍이 부는,Travel,1,관광·여가·날씨,gusty
+MONSOON,장마,Travel,2,관광·여가·날씨,monsoon
+SCORCHER,무더운 날,Travel,2,관광·여가·날씨,scorcher
+SULTRY,후텁지근한,Travel,2,관광·여가·날씨,sultry
+THAW,녹다,Travel,1,관광·여가·날씨,thaw
+TWISTER,회오리,Travel,2,관광·여가·날씨,twister
+EMERGENCY,응급 상황,Everyday,1,응급·안전·법,emergency
+911,응급 신고 번호,Everyday,1,응급·안전·법,911
+CALL 911,911에 전화하다,Everyday,3,응급·안전·법,call 911
+DISPATCHER,상황실 요원,Everyday,3,응급·안전·법,dispatcher
+ROBBERY,강도,Everyday,3,응급·안전·법,robbery
+BURGLARY,주거침입 절도,Everyday,3,응급·안전·법,burglary
+THEFT,절도,Everyday,1,응급·안전·법,theft
+PICKPOCKET,소매치기,Everyday,1,응급·안전·법,pickpocket
+MUGGING,노상 강도,Everyday,3,응급·안전·법,mugging
+ASSAULT,폭행,Everyday,3,응급·안전·법,assault
+HARASSMENT,괴롭힘,Everyday,3,응급·안전·법,harassment
+SUSPECT,용의자,Everyday,3,응급·안전·법,suspect
+VICTIM,피해자,Everyday,2,응급·안전·법,victim
+STOLEN,도난당한,Everyday,2,응급·안전·법,stolen
+MISSING,실종된,Everyday,3,응급·안전·법,missing
+DANGEROUS,위험한,Everyday,3,응급·안전·법,dangerous
+HAZARD,위험 요소,Everyday,1,응급·안전·법,hazard
+CAUTION,주의,Everyday,3,응급·안전·법,caution
+BEWARE,조심하다,Everyday,2,응급·안전·법,beware
+WET FLOOR,젖은 바닥,Everyday,3,응급·안전·법,wet floor
+KEEP OUT,출입 금지,Everyday,3,응급·안전·법,keep out
+EXIT SIGN,비상구 표지,Everyday,3,응급·안전·법,exit sign
+EVACUATE,대피하다,Everyday,3,응급·안전·법,evacuate
+FIRST AID,응급 처치,Everyday,3,응급·안전·법,first aid
+CPR,심폐소생술,Everyday,1,응급·안전·법,CPR
+CHOKING,질식,Everyday,3,응급·안전·법,choking
+OVERDOSE,과다 복용,Everyday,3,응급·안전·법,overdose
+POISONING,중독,Everyday,3,응급·안전·법,poisoning
+ATTORNEY,변호사,Everyday,3,응급·안전·법,attorney
+COURT,법원,Everyday,1,응급·안전·법,court
+JUDGE,판사,Everyday,1,응급·안전·법,judge
+TRIAL,재판,Everyday,1,응급·안전·법,trial
+LAWSUIT,소송,Everyday,2,응급·안전·법,lawsuit
+SUE,고소하다,Everyday,1,응급·안전·법,sue
+SETTLEMENT,합의,Everyday,3,응급·안전·법,settlement
+LIABILITY,책임,Everyday,3,응급·안전·법,liability
+NEGLIGENCE,과실,Everyday,3,응급·안전·법,negligence
+TESTIFY,증언하다,Everyday,3,응급·안전·법,testify
+SUBPOENA,소환장,Everyday,3,응급·안전·법,subpoena
+FINE PRINT,작은 글씨,Everyday,3,응급·안전·법,fine print
+BREACH,위반,Everyday,2,응급·안전·법,breach
+VOID,무효의,Everyday,1,응급·안전·법,void
+BINDING,구속력 있는,Everyday,3,응급·안전·법,binding
+WAIVER,면책 동의서,Everyday,2,응급·안전·법,waiver
+CONSENT,동의,Everyday,3,응급·안전·법,consent
+AGREEMENT,합의,Everyday,3,응급·안전·법,agreement
+DISCLAIMER,면책 조항,Everyday,3,응급·안전·법,disclaimer
+COPYRIGHT,저작권,Everyday,3,응급·안전·법,copyright
+TRADEMARK,상표,Everyday,3,응급·안전·법,trademark
+PATENT,특허,Everyday,2,응급·안전·법,patent
+ILLEGAL,불법의,Everyday,3,응급·안전·법,illegal
+LEGAL,합법적인,Everyday,3,응급·안전·법,legal
+PROHIBITED,금지된,Everyday,3,응급·안전·법,prohibited
+RESTRICTED,제한된,Everyday,3,응급·안전·법,restricted
+ALLOWED,허용된,Everyday,3,응급·안전·법,allowed
+PERMITTED,허가된,Everyday,3,응급·안전·법,permitted
+VIOLATION,위반,Everyday,2,응급·안전·법,violation
+PENALTY,처벌,Everyday,3,응급·안전·법,penalty
+ARREST,체포하다,Everyday,2,응급·안전·법,arrest
+BAIL,보석금,Everyday,1,응급·안전·법,bail
+CUSTODY,구금,Everyday,3,응급·안전·법,custody
+RACISM,인종차별,Everyday,2,응급·안전·법,racism
+HARASS,괴롭히다,Everyday,2,응급·안전·법,harass
+HATE CRIME,혐오 범죄,Everyday,3,응급·안전·법,hate crime
+HOTLINE,상담 전화,Everyday,1,응급·안전·법,hotline
+SAFE PLACE,안전한 장소,Everyday,3,응급·안전·법,safe place
+PRECAUTION,예방 조치,Everyday,3,응급·안전·법,precaution
+INSURED,보험에 든,Everyday,1,응급·안전·법,insured
+LIABLE,책임이 있는,Everyday,2,응급·안전·법,liable
+ALARM BELL,경보벨,Everyday,3,응급·안전·법,alarm bell
+ALIBI,알리바이,Everyday,1,응급·안전·법,alibi
+ARSON,방화,Everyday,1,응급·안전·법,arson
+BAIL BOND,보석 보증,Everyday,3,응급·안전·법,bail bond
+BAILIFF,법정 경위,Everyday,3,응급·안전·법,bailiff
+BARRIER,장벽,Everyday,1,응급·안전·법,barrier
+BRIBE,뇌물,Everyday,1,응급·안전·법,bribe
+BURGLAR,강도,Everyday,1,응급·안전·법,burglar
+CITATION,출두 명령,Everyday,3,응급·안전·법,citation
+CONVICT,유죄 선고하다,Everyday,3,응급·안전·법,convict
+CULPRIT,범인,Everyday,3,응급·안전·법,culprit
+CURFEW,통행금지,Everyday,2,응급·안전·법,curfew
+DEPOSITION,증언,Everyday,3,응급·안전·법,deposition
+DETECTIVE,형사,Everyday,3,응급·안전·법,detective
+EVIDENCE,증거,Everyday,1,응급·안전·법,evidence
+FORGERY,위조,Everyday,3,응급·안전·법,forgery
+GUILTY,유죄의,Everyday,2,응급·안전·법,guilty
+HAZMAT,유해 물질,Everyday,2,응급·안전·법,hazmat
+HEIST,강도질,Everyday,1,응급·안전·법,heist
+INJUNCTION,금지 명령,Everyday,3,응급·안전·법,injunction
+INNOCENT,무죄의,Everyday,3,응급·안전·법,innocent
+KIDNAP,납치하다,Everyday,2,응급·안전·법,kidnap
+LARCENY,절도,Everyday,3,응급·안전·법,larceny
+LEGAL AID,법률 구조,Everyday,3,응급·안전·법,legal aid
+LOCKDOWN,봉쇄,Everyday,3,응급·안전·법,lockdown
+MEDIATOR,중재자,Everyday,3,응급·안전·법,mediator
+OFFENDER,범죄자,Everyday,3,응급·안전·법,offender
+PAROLE,가석방,Everyday,2,응급·안전·법,parole
+PERJURY,위증,Everyday,3,응급·안전·법,perjury
+PLAINTIFF,원고,Everyday,3,응급·안전·법,plaintiff
+PROBATION,보호관찰,Everyday,3,응급·안전·법,probation
+PROSECUTOR,검사,Everyday,3,응급·안전·법,prosecutor
+RULING,판결,Everyday,2,응급·안전·법,ruling
+SAFEGUARD,보호하다,Everyday,3,응급·안전·법,safeguard
+SCAMMER,사기꾼,Everyday,3,응급·안전·법,scammer
+SIREN,사이렌,Everyday,1,응급·안전·법,siren
+SMUGGLE,밀수하다,Everyday,3,응급·안전·법,smuggle
+STALKER,스토커,Everyday,3,응급·안전·법,stalker
+STATUTE,법령,Everyday,3,응급·안전·법,statute
+SUMMONS,소환장,Everyday,3,응급·안전·법,summons
+TERRORISM,테러,Everyday,3,응급·안전·법,terrorism
+TOW AWAY,견인,Everyday,3,응급·안전·법,tow away
+TRESPASS,무단 침입,Everyday,3,응급·안전·법,trespass
+VANDALISM,기물 파손,Everyday,3,응급·안전·법,vandalism
+VICTIM AID,피해자 지원,Everyday,3,응급·안전·법,victim aid
+WARRANT,영장,Everyday,3,응급·안전·법,warrant
+WHISTLE,호루라기,Everyday,3,응급·안전·법,whistle
+GENEROUS,너그러운,Everyday,1,성격·상태 형용사(고급),generous
+THOUGHTFUL,사려 깊은,Everyday,3,성격·상태 형용사(고급),thoughtful
+PATIENT,인내심 있는,Everyday,1,성격·상태 형용사(고급),patient
+IMPATIENT,참을성 없는,Everyday,1,성격·상태 형용사(고급),impatient
+SINCERE,진실한,Everyday,3,성격·상태 형용사(고급),sincere
+RELIABLE,믿을 만한,Everyday,3,성격·상태 형용사(고급),reliable
+DILIGENT,근면한,Everyday,3,성격·상태 형용사(고급),diligent
+CREATIVE,창의적인,Everyday,3,성격·상태 형용사(고급),creative
+AMBITIOUS,야심 있는,Everyday,3,성격·상태 형용사(고급),ambitious
+CONFIDENT,자신감 있는,Everyday,3,성격·상태 형용사(고급),confident
+OUTGOING,외향적인,Everyday,3,성격·상태 형용사(고급),outgoing
+EASYGOING,느긋한,Everyday,3,성격·상태 형용사(고급),easygoing
+STUBBORN,고집 센,Everyday,3,성격·상태 형용사(고급),stubborn
+ARROGANT,거만한,Everyday,3,성격·상태 형용사(고급),arrogant
+HUMBLE,겸손한,Everyday,1,성격·상태 형용사(고급),humble
+SELFISH,이기적인,Everyday,3,성격·상태 형용사(고급),selfish
+SENSITIVE,예민한,Everyday,3,성격·상태 형용사(고급),sensitive
+NERVOUS,긴장한,Everyday,3,성격·상태 형용사(고급),nervous
+AWKWARD,어색한,Everyday,3,성격·상태 형용사(고급),awkward
+CONVENIENT,편리한,Everyday,3,성격·상태 형용사(고급),convenient
+SPACIOUS,넓은,Everyday,1,성격·상태 형용사(고급),spacious
+CRAMPED,비좁은,Everyday,2,성격·상태 형용사(고급),cramped
+LUXURIOUS,호화로운,Everyday,3,성격·상태 형용사(고급),luxurious
+SHABBY,허름한,Everyday,3,성격·상태 형용사(고급),shabby
+FILTHY,더러운,Everyday,3,성격·상태 형용사(고급),filthy
+SPOTLESS,티끌 하나 없는,Everyday,3,성격·상태 형용사(고급),spotless
+PEACEFUL,평화로운,Everyday,3,성격·상태 형용사(고급),peaceful
+LIVELY,활기찬,Everyday,3,성격·상태 형용사(고급),lively
+EXCUSE ME,실례합니다,Everyday,2,회화·구동사·숙어,excuse me
+PARDON,다시 말씀해 주세요,Everyday,2,회화·구동사·숙어,pardon
+NO WORRIES,괜찮아요,Everyday,3,회화·구동사·숙어,no worries
+THAT WORKS,그렇게 하죠,Everyday,3,회화·구동사·숙어,that works
+YOU BET,물론이죠,Everyday,2,회화·구동사·숙어,you bet
+FOR SURE,확실히,Everyday,2,회화·구동사·숙어,for sure
+NO PROBLEM,문제없어요,Everyday,3,회화·구동사·숙어,no problem
+HOLD ON,잠깐만요,Everyday,2,회화·구동사·숙어,hold on
+HANG ON,잠깐 기다려요,Everyday,2,회화·구동사·숙어,hang on
+MAKE SENSE,이해가 되다,Everyday,3,회화·구동사·숙어,make sense
+FIGURE OUT,알아내다,Everyday,3,회화·구동사·숙어,figure out
+LOOK UP,찾아보다,Everyday,2,회화·구동사·숙어,look up
+LOOK FOR,찾다,Everyday,2,회화·구동사·숙어,look for
+LOOK INTO,조사하다,Everyday,2,회화·구동사·숙어,look into
+CHECK OUT,"확인하다, 퇴실하다",Everyday,2,회화·구동사·숙어,check out
+FILL IN,채워 넣다,Everyday,2,회화·구동사·숙어,fill in
+PICK OUT,고르다,Everyday,2,회화·구동사·숙어,pick out
+SET UP,설치하다,Everyday,1,회화·구동사·숙어,set up
+TURN ON,켜다,Everyday,2,회화·구동사·숙어,turn on
+TURN OFF,끄다,Everyday,2,회화·구동사·숙어,turn off
+TURN DOWN,"줄이다, 거절하다",Everyday,2,회화·구동사·숙어,turn down
+TURN UP,올리다,Everyday,2,회화·구동사·숙어,turn up
+RUN OUT OF,~이 떨어지다,Everyday,2,회화·구동사·숙어,run out of
+END UP,결국 ~하게 되다,Everyday,1,회화·구동사·숙어,end up
+GET ALONG,잘 지내다,Everyday,2,회화·구동사·숙어,get along
+GET OVER,극복하다,Everyday,2,회화·구동사·숙어,get over
+GET BACK,돌아오다,Everyday,2,회화·구동사·숙어,get back
+GIVE UP,포기하다,Everyday,2,회화·구동사·숙어,give up
+GO OVER,검토하다,Everyday,2,회화·구동사·숙어,go over
+PASS OUT,기절하다,Everyday,2,회화·구동사·숙어,pass out
+PUT OFF,미루다,Everyday,2,회화·구동사·숙어,put off
+PUT ON,입다,Everyday,1,회화·구동사·숙어,put on
+TAKE OFF,"벗다, 이륙하다",Everyday,2,회화·구동사·숙어,take off
+TRY OUT,시험해 보다,Everyday,2,회화·구동사·숙어,try out
+WORK OUT,"해결되다, 운동하다",Everyday,2,회화·구동사·숙어,work out
+CARRY ON,계속하다,Everyday,2,회화·구동사·숙어,carry on
+DROP BY,들르다,Everyday,2,회화·구동사·숙어,drop by
+STOP BY,잠깐 들르다,Everyday,2,회화·구동사·숙어,stop by
+SHOW UP,나타나다,Everyday,2,회화·구동사·숙어,show up
+SORT OUT,정리하다,Everyday,2,회화·구동사·숙어,sort out
+SUM UP,요약하다,Everyday,1,회화·구동사·숙어,sum up
+BACK UP,백업하다,Everyday,2,회화·구동사·숙어,back up
+CALL OFF,취소하다,Everyday,2,회화·구동사·숙어,call off
+CATCH UP,따라잡다,Everyday,2,회화·구동사·숙어,catch up
+DEAL WITH,처리하다,Everyday,2,회화·구동사·숙어,deal with
+FALL APART,무너지다,Everyday,3,회화·구동사·숙어,fall apart
+HAND IN,제출하다,Everyday,2,회화·구동사·숙어,hand in
+HOLD UP,지연시키다,Everyday,2,회화·구동사·숙어,hold up
+MIX UP,혼동하다,Everyday,1,회화·구동사·숙어,mix up
+MISS OUT,놓치다,Everyday,2,회화·구동사·숙어,miss out
+OPT OUT,탈퇴하다,Everyday,2,회화·구동사·숙어,opt out
+PAY OFF,갚다,Everyday,2,회화·구동사·숙어,pay off
+POINT OUT,지적하다,Everyday,2,회화·구동사·숙어,point out
+RIP OFF,바가지 씌우다,Everyday,2,회화·구동사·숙어,rip off
+SELL OUT,매진되다,Everyday,2,회화·구동사·숙어,sell out
+SIGN OFF,서명하다,Everyday,2,회화·구동사·숙어,sign off
+STICK TO,고수하다,Everyday,2,회화·구동사·숙어,stick to
+TAKE OVER,인수하다,Everyday,2,회화·구동사·숙어,take over
+THROW AWAY,버리다,Everyday,3,회화·구동사·숙어,throw away
+WEAR OUT,닳다,Everyday,2,회화·구동사·숙어,wear out
+WRAP UP,마무리하다,Everyday,2,회화·구동사·숙어,wrap up
+BY THE WAY,그런데,Everyday,2,회화·구동사·숙어,by the way
+IN ADVANCE,미리,Everyday,3,회화·구동사·숙어,in advance
+ON PURPOSE,일부러,Everyday,3,회화·구동사·숙어,on purpose
+ON TIME,제시간에,Everyday,2,회화·구동사·숙어,on time
+IN A HURRY,서둘러,Everyday,2,회화·구동사·숙어,in a hurry
+IN CASE,~의 경우에 대비해,Everyday,2,회화·구동사·숙어,in case
+AT LEAST,적어도,Everyday,2,회화·구동사·숙어,at least
+AT MOST,기껏해야,Everyday,2,회화·구동사·숙어,at most
+ON THE WAY,가는 도중에,Everyday,2,회화·구동사·숙어,on the way
+ALL SET,준비 완료,Everyday,2,회화·구동사·숙어,all set
+MY BAD,내 잘못이야,Everyday,1,회화·구동사·숙어,my bad
+HEADS UP,미리 알림,Everyday,2,회화·구동사·숙어,heads up
+IT DEPENDS,상황에 따라 달라요,Everyday,3,회화·구동사·숙어,it depends
+I'M GOOD,괜찮아요,Everyday,2,회화·구동사·숙어,I'm good
+CHEERS,"건배, 고마워요",Everyday,2,회화·구동사·숙어,cheers
+A LOT,많이,Everyday,1,회화·구동사·숙어,a lot
+AWESOME,굉장한,Everyday,2,회화·구동사·숙어,awesome
+SKETCHY,수상쩍은,Everyday,2,회화·구동사·숙어,sketchy
+LEGIT,믿을 만한,Everyday,1,회화·구동사·숙어,legit
+PRICY,비싼,Everyday,1,회화·구동사·숙어,pricy
+BUCKS,달러,Everyday,1,회화·구동사·숙어,bucks
+HIT UP,연락하다,Everyday,1,회화·구동사·숙어,hit up
